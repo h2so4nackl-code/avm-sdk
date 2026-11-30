@@ -1,0 +1,607 @@
+{
+  "format": "avm-sdk067-qualification-status/v1",
+  "recorded_at": "2026-11-30T16:54:39.285250+00:00",
+  "sdk_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+  "sdk_archive_sha256": "3b48dba2e9be22ec2072dc75a26b289724e6facf2f11ea7513e9e89ec23372eb",
+  "tools": {
+    "avm-contract-build": "1c3e5d43ca3bf636fa18ac29d2111950ed7fd1806ba7269599ff1ad48294cb43",
+    "avm-local-stand": "a8d098ea30656de27ef86a3a8c6fe4fad8566138f9467d6cad8e9c9b7277d910"
+  },
+  "local_builds_passed": 5,
+  "shellnet_deployments_completed": 0,
+  "rows": [
+    {
+      "project": "bounty-escrow",
+      "application_baseline": "9bf47b7c6c5ac7c6bdb7488ebe9afb84f9ea2a51",
+      "source_repository": "h2so4nackl-code/avm-bounty-escrow",
+      "source_path": ".",
+      "native_tests_passed": null,
+      "native_and_build_status": "needs_migration",
+      "shellnet_status": "not_qualified",
+      "remaining_work": "Removed value_main API is used by principal accounting and callbacks; requires an ECC migration with regression coverage.",
+      "checks": [
+        {
+          "command": [
+            "cargo",
+            "test",
+            "--locked",
+            "--workspace",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/bounty-escrow/project/Cargo.toml"
+          ],
+          "exit_code": 101,
+          "elapsed_seconds": 0.817,
+          "log": "bounty-escrow-native.log",
+          "log_sha256": "425b4f83c4042f7c295508b4c3243b3464c2f415e4ce872ce35e0539f52d1f49"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/bounty-escrow/project/contracts/escrow/Cargo.toml"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.004,
+          "log": "bounty-escrow-escrow-build.log",
+          "log_sha256": "666a63f18175c12f36d5ae0f175d644d081b355a10d82f591b39dd0161d33d63",
+          "contract": "contracts/escrow"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/bounty-escrow/project/contracts/receiver/Cargo.toml"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.001,
+          "log": "bounty-escrow-receiver-build.log",
+          "log_sha256": "666a63f18175c12f36d5ae0f175d644d081b355a10d82f591b39dd0161d33d63",
+          "contract": "contracts/receiver"
+        }
+      ]
+    },
+    {
+      "project": "revenue-hub",
+      "application_baseline": "8ecfd240afea03d175978ef2570e632f6376f9db",
+      "source_repository": "h2so4nackl-code/avm-revenue-hub",
+      "source_path": ".",
+      "native_tests_passed": null,
+      "native_and_build_status": "needs_migration",
+      "shellnet_status": "not_qualified",
+      "remaining_work": "Removed value_main API is used by vault/audit paths; requires an ECC migration with regression coverage.",
+      "checks": [
+        {
+          "command": [
+            "cargo",
+            "test",
+            "--locked",
+            "--workspace",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/revenue-hub/project/Cargo.toml"
+          ],
+          "exit_code": 101,
+          "elapsed_seconds": 0.669,
+          "log": "revenue-hub-native.log",
+          "log_sha256": "bd48cb17ffe4154ec1ad10a3b8fed241033add289f8eaf353f7a2422f676ebc0"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/revenue-hub/project/contracts/vault/Cargo.toml"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.004,
+          "log": "revenue-hub-vault-build.log",
+          "log_sha256": "666a63f18175c12f36d5ae0f175d644d081b355a10d82f591b39dd0161d33d63",
+          "contract": "contracts/vault"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/revenue-hub/project/contracts/receiver/Cargo.toml"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.002,
+          "log": "revenue-hub-receiver-build.log",
+          "log_sha256": "666a63f18175c12f36d5ae0f175d644d081b355a10d82f591b39dd0161d33d63",
+          "contract": "contracts/receiver"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/revenue-hub/project/contracts/audit/Cargo.toml"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.001,
+          "log": "revenue-hub-audit-build.log",
+          "log_sha256": "666a63f18175c12f36d5ae0f175d644d081b355a10d82f591b39dd0161d33d63",
+          "contract": "contracts/audit"
+        }
+      ]
+    },
+    {
+      "project": "vesting-streams",
+      "application_baseline": "0cfbdeed0ed856e6d453d937f9640be29f963899",
+      "source_repository": "h2so4nackl-code/avm-vesting-streams",
+      "source_path": ".",
+      "native_tests_passed": null,
+      "native_and_build_status": "needs_migration",
+      "shellnet_status": "not_qualified",
+      "remaining_work": "Removed value_main API is used by principal accounting and callbacks; requires an ECC migration with regression coverage.",
+      "checks": [
+        {
+          "command": [
+            "cargo",
+            "test",
+            "--locked",
+            "--workspace",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/vesting-streams/project/Cargo.toml"
+          ],
+          "exit_code": 101,
+          "elapsed_seconds": 0.666,
+          "log": "vesting-streams-native.log",
+          "log_sha256": "f0436f29489d159f4940c7ec118cae6f49c94f653388520b54312689f3350260"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/vesting-streams/project/contracts/vesting/Cargo.toml"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.004,
+          "log": "vesting-streams-vesting-build.log",
+          "log_sha256": "666a63f18175c12f36d5ae0f175d644d081b355a10d82f591b39dd0161d33d63",
+          "contract": "contracts/vesting"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/vesting-streams/project/contracts/receiver/Cargo.toml"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.001,
+          "log": "vesting-streams-receiver-build.log",
+          "log_sha256": "666a63f18175c12f36d5ae0f175d644d081b355a10d82f591b39dd0161d33d63",
+          "contract": "contracts/receiver"
+        }
+      ]
+    },
+    {
+      "project": "procurement-council",
+      "application_baseline": "214fd8420f17fb40bae8089f4068375fe5c9d6c7",
+      "source_repository": "h2so4nackl-code/avm-procurement-council",
+      "source_path": ".",
+      "native_tests_passed": 81,
+      "native_and_build_status": "passed",
+      "shellnet_status": "not_qualified",
+      "remaining_work": "Build/init pass in the adapted consumer. Ordinary external status call is rejected with AccountKeyNotAllowed; multisigner/wallet routing is unqualified.",
+      "checks": [
+        {
+          "command": [
+            "cargo",
+            "test",
+            "--locked",
+            "--workspace",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r2/procurement-council/project/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.474,
+          "log": "procurement-council-native.log",
+          "log_sha256": "e70300d74d81f26011d854acbfa153f7cb28f3874133fadec28653c88cdbad57"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r2/procurement-council/project/contracts/council/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.788,
+          "log": "procurement-council-council-build.log",
+          "log_sha256": "548ea66f816d3e467dd59d35fe77d1038fc8ba287737c125c1fe84b93842cdd5",
+          "contract": "contracts/council",
+          "explicit_unmeasured_resource_probe": true,
+          "artifacts": {
+            "contract.wasm": {
+              "sha256": "504247ac9ccd49294db55df7ef9133fa7ad3ef60e7be321c48f2627e2bc5a00e",
+              "bytes": 61309
+            },
+            "contract.acab": {
+              "sha256": "9afe1f9993296c7ca7837ec29285ce3275f27cb962e7d4c0ab8ffda15de4caf6",
+              "bytes": 1267
+            },
+            "contract.descriptor": {
+              "sha256": "9d435ffebf0a9999ee43473fda35cf2677d45ecb664ece1ef7726631b9097025",
+              "bytes": 66
+            }
+          },
+          "deployment_marker_absent": true
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r2/procurement-council/project/contracts/receiver/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 2.091,
+          "log": "procurement-council-receiver-build.log",
+          "log_sha256": "ab7dea507b21e5c1517825930c31f0f03ca98ab7e38b0c6084746025ec79bd71",
+          "contract": "contracts/receiver",
+          "explicit_unmeasured_resource_probe": true,
+          "artifacts": {
+            "contract.wasm": {
+              "sha256": "445848f4693cbb0ae7238f0291ebbd39ec160dab6f189c1bb4ba551279597677",
+              "bytes": 45205
+            },
+            "contract.acab": {
+              "sha256": "b0d2fcf779209b821b2aa0559ab560b8419ad445a2667b590ce3d4954a744edb",
+              "bytes": 407
+            },
+            "contract.descriptor": {
+              "sha256": "6c5abead468115d16e5151f48e623176d1a7a37c5a0137e5a125142040be6464",
+              "bytes": 66
+            }
+          },
+          "deployment_marker_absent": true
+        }
+      ],
+      "local_runtime_probe": "procurement-runtime-smoke.json"
+    },
+    {
+      "project": "subscription-hub",
+      "application_baseline": "5ec97bccc7635638e906227837edd7ae2eebb73a",
+      "source_repository": "h2so4nackl-code/avm-subscription-hub",
+      "source_path": ".",
+      "native_tests_passed": 122,
+      "native_and_build_status": "passed",
+      "shellnet_status": "not_qualified",
+      "remaining_work": "Build passes in adapted consumer. Constructor returns 4000 because the current root deployment creates a new DApp while the config requires a pre-existing treasury in the same DApp.",
+      "checks": [
+        {
+          "command": [
+            "cargo",
+            "test",
+            "--locked",
+            "--workspace",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r4/subscription-hub/project/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.476,
+          "log": "subscription-hub-native.log",
+          "log_sha256": "b45fa7752312d4d408651a33f333e48a66c610cc2e7960b7ae6272389c040dd0"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r4/subscription-hub/project/contracts/hub/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.57,
+          "log": "subscription-hub-hub-build.log",
+          "log_sha256": "14e472fa50a3a94bc8ef4382a87fd1b14c5ded1f2791183c1fd1326d755b25f9",
+          "contract": "contracts/hub",
+          "explicit_unmeasured_resource_probe": true,
+          "artifacts": {
+            "contract.wasm": {
+              "sha256": "c612fd138f18650559564949a5887165a5226c9ff400c97d051499d828d21a3e",
+              "bytes": 81240
+            },
+            "contract.acab": {
+              "sha256": "5a9f0ded4ef6f89965f1f6541991deeb324fe3cf003deee98cf6bccb133970aa",
+              "bytes": 1793
+            },
+            "contract.descriptor": {
+              "sha256": "ca16fc14a8abb659a2d26287edce101565b5adbe87e18d0f659125db906d77b8",
+              "bytes": 66
+            }
+          },
+          "deployment_marker_absent": true
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r4/subscription-hub/project/contracts/receiver/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.519,
+          "log": "subscription-hub-receiver-build.log",
+          "log_sha256": "f24d5fddef5b6f1644fb5249b753b948cac3b71ae3b46fc3b7536df477894264",
+          "contract": "contracts/receiver",
+          "explicit_unmeasured_resource_probe": true,
+          "artifacts": {
+            "contract.wasm": {
+              "sha256": "095d97d27130ad08883f0140453ad65726fa5c37883e8f8712d7d6585709261a",
+              "bytes": 46086
+            },
+            "contract.acab": {
+              "sha256": "3fbf4b6cc4b3a16cc340cb778d3f8784bac6be889295ac5fde494baae46447bc",
+              "bytes": 434
+            },
+            "contract.descriptor": {
+              "sha256": "c597d66ea9823a1c93611a5c45f0b3dc257937b992088dcd5447f72b4b44c6fb",
+              "bytes": 66
+            }
+          },
+          "deployment_marker_absent": true
+        }
+      ],
+      "local_runtime_probe": "subscription-hub-runtime-smoke.json"
+    },
+    {
+      "project": "vault-amm",
+      "application_baseline": "b9505e8cee4d930c8be777c98e1ab3f3f26844c4",
+      "source_repository": "h2so4nackl-code/avm-sdk",
+      "source_path": "examples/vault-amm",
+      "native_tests_passed": 58,
+      "native_and_build_status": "passed",
+      "shellnet_status": "not_qualified",
+      "remaining_work": "Build/init pass in the adapted consumer. Ordinary external status call is rejected with AccountKeyNotAllowed; wallet routing and two funded assets remain unqualified.",
+      "checks": [
+        {
+          "command": [
+            "cargo",
+            "test",
+            "--locked",
+            "--workspace",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/vault-amm/examples/vault-amm/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.672,
+          "log": "vault-amm-native.log",
+          "log_sha256": "f6db30b3aa98c9b48c6b6c17b18dba8c9f49c721844cf0a832d73a53ad43f9cd"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/vault-amm/examples/vault-amm/contracts/amm/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.87,
+          "log": "vault-amm-amm-build.log",
+          "log_sha256": "63d9f1ae6ded5f9a8aad2163613ca044574698a1028c5caf28c6480dd7ce868c",
+          "contract": "contracts/amm",
+          "explicit_unmeasured_resource_probe": true,
+          "artifacts": {
+            "contract.wasm": {
+              "sha256": "5708d5db505a945b5e965d31962722ededf9ac3c97a3bcad7a16301dd985356c",
+              "bytes": 69364
+            },
+            "contract.acab": {
+              "sha256": "39779337fda16e84ef4f9b290ff981d64ce239cbf53bd6d21205d141af7a159d",
+              "bytes": 2103
+            },
+            "contract.descriptor": {
+              "sha256": "0add77170a20142d136a4ae351cf9bf5c8b02f9bf4bf78b8bd2a815e6e2e7302",
+              "bytes": 66
+            }
+          },
+          "deployment_marker_absent": true
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/vault-amm/examples/vault-amm/contracts/receiver/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.272,
+          "log": "vault-amm-receiver-build.log",
+          "log_sha256": "df8222784532f435b99d3987203f5a85d79b99ea51cc79db03917b7b5bc68547",
+          "contract": "contracts/receiver",
+          "explicit_unmeasured_resource_probe": true,
+          "artifacts": {
+            "contract.wasm": {
+              "sha256": "2c7aace9dfae79cffc0372f78009ef1b643b0408da159f89c76d8cce4e94730f",
+              "bytes": 43207
+            },
+            "contract.acab": {
+              "sha256": "3d11ab1d66e9067018bfca7138e23f38cdafcb58bd93cfbd759a0c5b86cfd222",
+              "bytes": 361
+            },
+            "contract.descriptor": {
+              "sha256": "c99c1425ec94f66d668812c1b766c342dc232b6e33100f6949aa0e09df7d0dd4",
+              "bytes": 66
+            }
+          },
+          "deployment_marker_absent": true
+        }
+      ],
+      "local_runtime_probe": "vault-amm-runtime-smoke.json"
+    },
+    {
+      "project": "multisig-treasury",
+      "application_baseline": "021dc5e5b7c1fb602aecd5524d3d9d1f1e5393c1",
+      "source_repository": "h2so4nackl-code/avm-sdk",
+      "source_path": "examples/multisig-treasury",
+      "native_tests_passed": 49,
+      "native_and_build_status": "passed",
+      "shellnet_status": "not_qualified",
+      "remaining_work": "Build/init pass in the adapted consumer. Ordinary external freeze call is rejected with AccountKeyNotAllowed; multisigner/wallet routing remains unqualified.",
+      "checks": [
+        {
+          "command": [
+            "cargo",
+            "test",
+            "--locked",
+            "--workspace",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/multisig-treasury/examples/multisig-treasury/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.925,
+          "log": "multisig-treasury-native.log",
+          "log_sha256": "a16c49510786402e0549129a20076f9cd9eb736062025c6b4c7cb984af9b3247"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/multisig-treasury/examples/multisig-treasury/contracts/treasury/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.818,
+          "log": "multisig-treasury-treasury-build.log",
+          "log_sha256": "00544facdd2e75d50f005d927135713743ed6bb59e5a4bb427366c91930203b8",
+          "contract": "contracts/treasury",
+          "explicit_unmeasured_resource_probe": true,
+          "artifacts": {
+            "contract.wasm": {
+              "sha256": "7a0ba102f1e579bc8674cf43f14b3d44f685eaadcf75de1b339768e7cbb14993",
+              "bytes": 69911
+            },
+            "contract.acab": {
+              "sha256": "faeac9e774a45afd1c4cce2ceb77673f6c32aa764f6832027a79018ca5c3871f",
+              "bytes": 2427
+            },
+            "contract.descriptor": {
+              "sha256": "b56702e47a043b78f250864d16cf139e10832e552aee3182236b62844887dc4d",
+              "bytes": 66
+            }
+          },
+          "deployment_marker_absent": true
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/multisig-treasury/examples/multisig-treasury/contracts/payee/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.222,
+          "log": "multisig-treasury-payee-build.log",
+          "log_sha256": "588c9b5a38305deba250fc5771a9b57d2af67d9ef5af868a6813b7653deb6b47",
+          "contract": "contracts/payee",
+          "explicit_unmeasured_resource_probe": true,
+          "artifacts": {
+            "contract.wasm": {
+              "sha256": "af049aa8d25a869be5f993f325b137909f4ef8238853908c983507e1874243fe",
+              "bytes": 43183
+            },
+            "contract.acab": {
+              "sha256": "880d86dabf5bdc514385fb408b40294fdaec0603b03a9e4ae2b5d357dc311c80",
+              "bytes": 355
+            },
+            "contract.descriptor": {
+              "sha256": "d8930674a507de296595a436c22819fc380df7f93144f8f68d0122197d5ca2f7",
+              "bytes": 66
+            }
+          },
+          "deployment_marker_absent": true
+        }
+      ],
+      "local_runtime_probe": "multisig-treasury-runtime-smoke.json"
+    },
+    {
+      "project": "lending-market",
+      "application_baseline": "8bb783e37de5d99a24acb3e89d13bdc56ac23d7d",
+      "source_repository": "h2so4nackl-code/avm-sdk",
+      "source_path": "examples/lending-market",
+      "native_tests_passed": 49,
+      "native_and_build_status": "passed",
+      "shellnet_status": "not_qualified",
+      "remaining_work": "49 native tests, market/payee/wallet builds and five local-stand journeys pass. Shellnet unavailable from this environment; two non-SHELL assets require a supported test-funding route.",
+      "checks": [
+        {
+          "command": [
+            "cargo",
+            "test",
+            "--locked",
+            "--workspace",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/lending-market/examples/lending-market/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 6.634,
+          "log": "lending-market-native.log",
+          "log_sha256": "fc2371d17c525aa88a9c7408bfcd0f80161afe177a3e4dbc8611f63a82ce9788"
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/lending-market/examples/lending-market/contracts/lending/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.925,
+          "log": "lending-market-lending-build.log",
+          "log_sha256": "0f660524206a905a159799037cd9d745803e2b9593d83b1a5f34dd0c56bc96d9",
+          "contract": "contracts/lending",
+          "artifacts": {
+            "contract.wasm": {
+              "sha256": "ac58a432e28ae59674d47489fc938a4c4388d523daae74c51fcac25a762da731",
+              "bytes": 72451
+            },
+            "contract.acab": {
+              "sha256": "564cf4c072dcb74e20b6f9e5af267736344fb8bc71d9bd311f0b99358e3b467f",
+              "bytes": 1886
+            },
+            "contract.descriptor": {
+              "sha256": "c2e98bdbac04ca6ff45aaac8ff95228e51eb28ee55af6441d78a51d512752c5c",
+              "bytes": 70
+            }
+          },
+          "deployment_marker_absent": true
+        },
+        {
+          "command": [
+            "/workspace/scratch/3c5f21858e9d/qualification-tools/sdk/releases/avm-dev-9771f1638e96-sdk-6adc85f1ff37/avm-sdk-linux-x86_64/bin/avm-contract-build",
+            "build",
+            "--manifest-path",
+            "/workspace/scratch/3c5f21858e9d/qualification-consumers/lending-market/examples/lending-market/contracts/payee/Cargo.toml"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.419,
+          "log": "lending-market-payee-build.log",
+          "log_sha256": "663382ff202217e7426e2b1c7a872dad10c6076fe823164824f17e9684ebab12",
+          "contract": "contracts/payee",
+          "artifacts": {
+            "contract.wasm": {
+              "sha256": "95d49c01b13238f0173825ce057fc9db98909c56b879396c3e0b4268f1be9baa",
+              "bytes": 42773
+            },
+            "contract.acab": {
+              "sha256": "ece21bd4f0200bf0a7e5bbaed533b29b9af976c894367c1bede5aa07b0205dec",
+              "bytes": 343
+            },
+            "contract.descriptor": {
+              "sha256": "0587cb6da5d72d4e1e6f849d5a9eaeb17d591e887948f7f0d54a05507955413f",
+              "bytes": 70
+            }
+          },
+          "deployment_marker_absent": true
+        }
+      ]
+    }
+  ],
+  "resource_note": "Non-lending builds use explicit unmeasured stack=32768, arena=262144, max-memory=524288. Macro arena overrides are reported by the builder. These are compiler probes, not completed resource qualification.",
+  "scope": "Disposable consumers against pinned SDK; original project main branches and historical evidence unchanged."
+}

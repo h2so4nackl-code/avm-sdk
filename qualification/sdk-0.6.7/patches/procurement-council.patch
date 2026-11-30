@@ -1,0 +1,32 @@
+--- a/rust-toolchain.toml
++++ b/rust-toolchain.toml
+@@ -1,5 +1,3 @@
+ [toolchain]
+-channel = "1.93.0"
+-components = ["clippy", "rustfmt"]
+-targets = ["wasm32-unknown-unknown"]
+-profile = "minimal"
++channel="1.99.1"
++profile="minimal"
+--- a/contracts/receiver/avm-contract.toml
++++ b/contracts/receiver/avm-contract.toml
+@@ -58,3 +58,8 @@
+ status_code = 3102
+ name = "receiver_rejected"
+ message = "receiver rejected"
++
++[build]
++stack_bytes = 32768
++arena_bytes = 262144
++max_memory_bytes = 524288
+--- a/contracts/council/avm-contract.toml
++++ b/contracts/council/avm-contract.toml
+@@ -202,3 +202,8 @@
+ status_code = 3012
+ name = "duplicate_vote"
+ message = "duplicate vote"
++
++[build]
++stack_bytes = 32768
++arena_bytes = 262144
++max_memory_bytes = 524288

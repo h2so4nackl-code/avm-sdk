@@ -1,0 +1,107 @@
+{
+  "format": "avm067-local-admission-probe/v1",
+  "project": "subscription-hub",
+  "init_passed": false,
+  "call_exit_code": null,
+  "owner_call_passed": false,
+  "records": [
+    {
+      "action": "init",
+      "options": {
+        "dapp_id": "1111111111111111111111111111111111111111111111111111111111111111"
+      },
+      "exit_code": 0,
+      "result": {
+        "account_state_root": "1ec6da787a1e52c24932f7386db9400340b70ed0e8c35db0d1a9f2a069bf18ea",
+        "command": "init",
+        "dapp_id": "1111111111111111111111111111111111111111111111111111111111111111",
+        "identities": {
+          "developer": "76f48f615a68c083539b34f670e3aba11fc04a9f99f67cc76ce5e1d28115e4c1",
+          "package_owner": "b65df76308bc38f955ad79d8d0f0ed230dd9f4319599a0be70355f6f22b9aee6",
+          "user": "18efc983d4fdeb03ccfc66c0f58a137643ac805182c9a6fb62babdd8ef73be73"
+        },
+        "registry_root": "8008359e8a1a85639191a4b81480fa60ee30ad4e91ac32427b3a85762a60d2dd",
+        "state_path": "/tmp/avm067-init-glee6f35/state",
+        "state_version": 9,
+        "status": "ok"
+      },
+      "stderr": ""
+    },
+    {
+      "action": "deploy",
+      "options": {
+        "quote_address": "True",
+        "wasm": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r4/subscription-hub/project/contracts/hub/target/avm/contract.wasm",
+        "acab": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r4/subscription-hub/project/contracts/hub/target/avm/contract.acab",
+        "descriptor": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r4/subscription-hub/project/contracts/hub/target/avm/contract.descriptor",
+        "salt_hex": "ab",
+        "owner_id": "76f48f615a68c083539b34f670e3aba11fc04a9f99f67cc76ce5e1d28115e4c1",
+        "init_json": "\"0x76f48f615a68c083539b34f670e3aba11fc04a9f99f67cc76ce5e1d28115e4c1111111111111111111111111111111111111111111111111111111111111111122222222222222222222222222222222222222222222222222222222222222220000000007000000fa0010270000000000000000000000000000\"",
+        "block_time": "1800000000",
+        "created_at": "1800000000",
+        "expire_at": "1800003600",
+        "fuel_fee_shells": "100000"
+      },
+      "exit_code": 0,
+      "result": {
+        "address": "400e8f155ac81745aa256c85c80358a5c551c058d97f8a8b27296993f0640ba0:400e8f155ac81745aa256c85c80358a5c551c058d97f8a8b27296993f0640ba0",
+        "next": "fund this exact address with fund-user, then repeat deploy without --quote-address",
+        "package_id": "2bbc6b095987391fb8e9bb67fd927db65642c25b6533c63a551d25902581c5ca",
+        "quoted": true,
+        "selected_code_id": "a7d53bccd88bd55c03b67aeac5195a91e204d042efbac867abc8dde1b3d5a6a1"
+      },
+      "stderr": ""
+    },
+    {
+      "action": "fund-user",
+      "options": {
+        "address": "400e8f155ac81745aa256c85c80358a5c551c058d97f8a8b27296993f0640ba0:400e8f155ac81745aa256c85c80358a5c551c058d97f8a8b27296993f0640ba0",
+        "shells": "100000000"
+      },
+      "exit_code": 0,
+      "result": {
+        "account_state_root": "172fb9a015428e943861c939ccd939a4f82ffb332f8a583a3e2530b1c381489d",
+        "address": "400e8f155ac81745aa256c85c80358a5c551c058d97f8a8b27296993f0640ba0:400e8f155ac81745aa256c85c80358a5c551c058d97f8a8b27296993f0640ba0",
+        "command": "fund-user",
+        "registry_root": "8008359e8a1a85639191a4b81480fa60ee30ad4e91ac32427b3a85762a60d2dd",
+        "shells": "100000000",
+        "status": "ok"
+      },
+      "stderr": ""
+    },
+    {
+      "action": "deploy",
+      "options": {
+        "wasm": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r4/subscription-hub/project/contracts/hub/target/avm/contract.wasm",
+        "acab": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r4/subscription-hub/project/contracts/hub/target/avm/contract.acab",
+        "descriptor": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r4/subscription-hub/project/contracts/hub/target/avm/contract.descriptor",
+        "salt_hex": "ab",
+        "owner_id": "76f48f615a68c083539b34f670e3aba11fc04a9f99f67cc76ce5e1d28115e4c1",
+        "init_json": "\"0x76f48f615a68c083539b34f670e3aba11fc04a9f99f67cc76ce5e1d28115e4c1111111111111111111111111111111111111111111111111111111111111111122222222222222222222222222222222222222222222222222222222222222220000000007000000fa0010270000000000000000000000000000\"",
+        "block_time": "1800000000",
+        "created_at": "1800000000",
+        "expire_at": "1800003600",
+        "fuel_fee_shells": "100000"
+      },
+      "exit_code": 2,
+      "result": {
+        "command": "deploy",
+        "detail": "deploy execution failed: constructor returned status_code 4000; success requires 0; admitted transaction bfe1787954507354eb16f0944932de2d4cb3e6cde98e902b0bea029dc19e19b3 committed with 102011 SHELL charged",
+        "error": "execution_failed",
+        "receipt": {
+          "account_state_root": "9a959674ae27059e3bbdd7c84240e5c13e2cc505ecd2914a6a4806d60b6b8494",
+          "charged_shells": "102011",
+          "cumulative_fee_shells": "102011",
+          "height": 1,
+          "message_id": "bfe1787954507354eb16f0944932de2d4cb3e6cde98e902b0bea029dc19e19b3",
+          "registry_root": "8008359e8a1a85639191a4b81480fa60ee30ad4e91ac32427b3a85762a60d2dd"
+        },
+        "state_committed": true,
+        "status": "error",
+        "status_code": 4000
+      },
+      "stderr": "usage: avm-local-stand <command> --state <path> --wasmtime-profile <path> [command options]\ncommands: init, fund-user, deploy, call, publish-version, set-default, deprecate, upgrade, delete-account, compact-library, inspect, events, replay\ndeploy --quote-address: use the intended deploy options to derive the address without submitting; fund-user that address, then repeat deploy without --quote-address\ninspect --account <dapp_id:account_id>: read raw and ABI-decoded state without executing a call\n"
+    }
+  ],
+  "scope": "init and one admission probe only; no network or financial-flow qualification"
+}

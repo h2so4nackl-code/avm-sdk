@@ -1,0 +1,71 @@
+   Compiling avm-contract-sdk v0.1.1 (/workspace/scratch/3c5f21858e9d/qualification-consumers/bounty-escrow/project/vendor/avm-contract-sdk)
+   Compiling avm-bounty-escrow v0.1.0 (/workspace/scratch/3c5f21858e9d/qualification-consumers/bounty-escrow/project/contracts/escrow)
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+   --> contracts/escrow/src/lib.rs:327:26
+    |
+327 |         if input.message.value_main() != 0
+    |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+   --> contracts/escrow/src/lib.rs:353:26
+    |
+353 |         if input.message.value_main() != state.config.total || !input.message.extra().is_empty() {
+    |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0609]: no field `balance_main` on type `MessageInput<'_>`
+   --> contracts/escrow/src/lib.rs:356:18
+    |
+356 |         if input.balance_main < state.config.total {
+    |                  ^^^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `context`, `caller`, `destination`, `selected_code_id`, `required_state_output_mode` ... and 4 others
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+   --> contracts/escrow/src/lib.rs:360:66
+    |
+360 |         return finish(state, "escrow.funded", 255, input.message.value_main());
+    |                                                                  ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0609]: no field `balance_main` on type `MessageInput<'_>`
+   --> contracts/escrow/src/lib.rs:454:14
+    |
+454 |     if input.balance_main < state.funded - state.paid - state.refunded {
+    |              ^^^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `context`, `caller`, `destination`, `selected_code_id`, `required_state_output_mode` ... and 4 others
+
+error[E0560]: struct `OutboundIntent` has no field named `value_main`
+   --> contracts/escrow/src/lib.rs:482:9
+    |
+482 |         value_main: amount,
+    |         ^^^^^^^^^^ `OutboundIntent` does not have this field
+    |
+    = note: all struct fields are already assigned
+
+error[E0609]: no field `value_main` on type `InternalMessage<'_>`
+   --> contracts/escrow/src/lib.rs:524:20
+    |
+524 |         if message.value_main != 0 || message.body != payment_body(p) {
+    |                    ^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `flags`, `method_id`, `fuel_fee_shells`, `created_lt`, `created_at` ... and 8 others
+
+error[E0609]: no field `value_main` on type `InternalMessage<'_>`
+   --> contracts/escrow/src/lib.rs:538:23
+    |
+538 |     } else if message.value_main != p.amount || !message.body.is_empty() {
+    |                       ^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `flags`, `method_id`, `fuel_fee_shells`, `created_lt`, `created_at` ... and 8 others
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+   --> contracts/escrow/src/lib.rs:610:22
+    |
+610 |     if input.message.value_main() != 0 || !input.message.extra().is_empty() {
+    |                      ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+Some errors have detailed explanations: E0560, E0599, E0609.
+For more information about an error, try `rustc --explain E0560`.
+error: could not compile `avm-bounty-escrow` (lib) due to 9 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `avm-bounty-escrow` (lib test) due to 9 previous errors

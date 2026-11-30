@@ -1,0 +1,126 @@
+{
+  "format": "avm067-local-admission-probe/v1",
+  "project": "multisig-treasury",
+  "init_passed": true,
+  "call_exit_code": 2,
+  "owner_call_passed": false,
+  "records": [
+    {
+      "action": "init",
+      "options": {
+        "dapp_id": "1111111111111111111111111111111111111111111111111111111111111111"
+      },
+      "exit_code": 0,
+      "result": {
+        "account_state_root": "1ec6da787a1e52c24932f7386db9400340b70ed0e8c35db0d1a9f2a069bf18ea",
+        "command": "init",
+        "dapp_id": "1111111111111111111111111111111111111111111111111111111111111111",
+        "identities": {
+          "developer": "126dc6b6b5584413a69965228a1cc17c601faec3f22f6ee318f878738186b98a",
+          "package_owner": "a3874f7cce35af3825756ab48fc7cc253a085d16a8292d7f7644abce029f1e7d",
+          "user": "3728eddc61a2505d7bc5f4413798a1b7830eeaea240e0f45c656043454f00027"
+        },
+        "registry_root": "8008359e8a1a85639191a4b81480fa60ee30ad4e91ac32427b3a85762a60d2dd",
+        "state_path": "/tmp/avm067-init-msk3kolt/state",
+        "state_version": 9,
+        "status": "ok"
+      },
+      "stderr": ""
+    },
+    {
+      "action": "deploy",
+      "options": {
+        "quote_address": "True",
+        "wasm": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/multisig-treasury/examples/multisig-treasury/contracts/treasury/target/avm/contract.wasm",
+        "acab": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/multisig-treasury/examples/multisig-treasury/contracts/treasury/target/avm/contract.acab",
+        "descriptor": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/multisig-treasury/examples/multisig-treasury/contracts/treasury/target/avm/contract.descriptor",
+        "salt_hex": "ab",
+        "owner_id": "126dc6b6b5584413a69965228a1cc17c601faec3f22f6ee318f878738186b98a",
+        "init_json": "\"0x02033c000000100e00008051010010270000000000000000000000000000126dc6b6b5584413a69965228a1cc17c601faec3f22f6ee318f878738186b98aa3874f7cce35af3825756ab48fc7cc253a085d16a8292d7f7644abce029f1e7d3728eddc61a2505d7bc5f4413798a1b7830eeaea240e0f45c656043454f00027\"",
+        "block_time": "1800000000",
+        "created_at": "1800000000",
+        "expire_at": "1800003600",
+        "fuel_fee_shells": "100000"
+      },
+      "exit_code": 0,
+      "result": {
+        "address": "c2a0120cab2e1d823d8710831245091ce93ab7f575dcb768da321eac71521cb6:c2a0120cab2e1d823d8710831245091ce93ab7f575dcb768da321eac71521cb6",
+        "next": "fund this exact address with fund-user, then repeat deploy without --quote-address",
+        "package_id": "0a2d3ca7d84502875886245abb7c0e5cb3540541db6e7b30ee2d49ab469e7345",
+        "quoted": true,
+        "selected_code_id": "3a1cd881c81510140549f2292019590852ea668602002b976310b39a006ded7c"
+      },
+      "stderr": ""
+    },
+    {
+      "action": "fund-user",
+      "options": {
+        "address": "c2a0120cab2e1d823d8710831245091ce93ab7f575dcb768da321eac71521cb6:c2a0120cab2e1d823d8710831245091ce93ab7f575dcb768da321eac71521cb6",
+        "shells": "100000000"
+      },
+      "exit_code": 0,
+      "result": {
+        "account_state_root": "47497f33567046ebd25d9b1a224b96ff5fe249be07117270c41a9f3d0a89b73b",
+        "address": "c2a0120cab2e1d823d8710831245091ce93ab7f575dcb768da321eac71521cb6:c2a0120cab2e1d823d8710831245091ce93ab7f575dcb768da321eac71521cb6",
+        "command": "fund-user",
+        "registry_root": "8008359e8a1a85639191a4b81480fa60ee30ad4e91ac32427b3a85762a60d2dd",
+        "shells": "100000000",
+        "status": "ok"
+      },
+      "stderr": ""
+    },
+    {
+      "action": "deploy",
+      "options": {
+        "wasm": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/multisig-treasury/examples/multisig-treasury/contracts/treasury/target/avm/contract.wasm",
+        "acab": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/multisig-treasury/examples/multisig-treasury/contracts/treasury/target/avm/contract.acab",
+        "descriptor": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/multisig-treasury/examples/multisig-treasury/contracts/treasury/target/avm/contract.descriptor",
+        "salt_hex": "ab",
+        "owner_id": "126dc6b6b5584413a69965228a1cc17c601faec3f22f6ee318f878738186b98a",
+        "init_json": "\"0x02033c000000100e00008051010010270000000000000000000000000000126dc6b6b5584413a69965228a1cc17c601faec3f22f6ee318f878738186b98aa3874f7cce35af3825756ab48fc7cc253a085d16a8292d7f7644abce029f1e7d3728eddc61a2505d7bc5f4413798a1b7830eeaea240e0f45c656043454f00027\"",
+        "block_time": "1800000000",
+        "created_at": "1800000000",
+        "expire_at": "1800003600",
+        "fuel_fee_shells": "100000"
+      },
+      "exit_code": 0,
+      "result": {
+        "command": "deploy",
+        "queue": {
+          "after": 0,
+          "before": 0
+        },
+        "receipt": {
+          "account_state_root": "c2cca7b8a50c15c4052fecebe90ddc417fd01c5aefdec2d21f590c21e3c1fb80",
+          "charged_shells": "102011",
+          "cumulative_fee_shells": "102011",
+          "height": 1,
+          "message_id": "30e74e2a7a61e576cb6dff658f7eea535b6f44467f0e422390730e73f387611c",
+          "registry_root": "bab9c2980fac18f372b4cb9b22f8441a214aeb2e0712ccda689507e5578d76c4"
+        },
+        "status": "ok"
+      },
+      "stderr": ""
+    },
+    {
+      "action": "call",
+      "options": {
+        "address": "c2a0120cab2e1d823d8710831245091ce93ab7f575dcb768da321eac71521cb6:c2a0120cab2e1d823d8710831245091ce93ab7f575dcb768da321eac71521cb6",
+        "method": "treasury.freeze",
+        "args_json": "null",
+        "identity": "developer",
+        "block_time": "1800000001",
+        "created_at": "1800000001",
+        "expire_at": "1800003601",
+        "fuel_fee_shells": "100000"
+      },
+      "exit_code": 2,
+      "result": {
+        "error": "call rejected canonical operation: local external ingress rejection: AccountKeyNotAllowed",
+        "status": "error"
+      },
+      "stderr": "usage: avm-local-stand <command> --state <path> --wasmtime-profile <path> [command options]\ncommands: init, fund-user, deploy, call, publish-version, set-default, deprecate, upgrade, delete-account, compact-library, inspect, events, replay\ndeploy --quote-address: use the intended deploy options to derive the address without submitting; fund-user that address, then repeat deploy without --quote-address\ninspect --account <dapp_id:account_id>: read raw and ABI-decoded state without executing a call\n"
+    }
+  ],
+  "scope": "init and one admission probe only; no network or financial-flow qualification"
+}

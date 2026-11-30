@@ -1,0 +1,91 @@
+   Compiling avm-contract-sdk v0.1.1 (/workspace/scratch/3c5f21858e9d/qualification-consumers/vesting-streams/project/vendor/avm-contract-sdk)
+   Compiling avm-stream-core v0.1.0 (/workspace/scratch/3c5f21858e9d/qualification-consumers/vesting-streams/project/core)
+   Compiling avm-stream-receiver v0.1.0 (/workspace/scratch/3c5f21858e9d/qualification-consumers/vesting-streams/project/contracts/receiver)
+   Compiling avm-stream-vesting v0.1.0 (/workspace/scratch/3c5f21858e9d/qualification-consumers/vesting-streams/project/contracts/vesting)
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+  --> contracts/vesting/src/lib.rs:17:22
+   |
+17 |     if input.message.value_main() != 0 || !input.message.extra().is_empty() {
+   |                      ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+  --> contracts/vesting/src/lib.rs:60:26
+   |
+60 |         if input.message.value_main() != 0
+   |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+  --> contracts/vesting/src/lib.rs:81:26
+   |
+81 |         if input.message.value_main() != total || !input.message.extra().is_empty() {
+   |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0609]: no field `balance_main` on type `MessageInput<'_>`
+  --> contracts/vesting/src/lib.rs:84:18
+   |
+84 |         if input.balance_main < total {
+   |                  ^^^^^^^^^^^^ unknown field
+   |
+   = note: available fields are: `context`, `caller`, `destination`, `selected_code_id`, `required_state_output_mode` ... and 4 others
+
+error[E0609]: no field `balance_main` on type `MessageInput<'_>`
+   --> contracts/vesting/src/lib.rs:146:14
+    |
+146 |     if input.balance_main < s.held()?
+    |              ^^^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `context`, `caller`, `destination`, `selected_code_id`, `required_state_output_mode` ... and 4 others
+
+error[E0560]: struct `OutboundIntent` has no field named `value_main`
+   --> contracts/vesting/src/lib.rs:172:9
+    |
+172 |         value_main: amount,
+    |         ^^^^^^^^^^ `OutboundIntent` does not have this field
+    |
+    = note: all struct fields are already assigned
+
+error[E0609]: no field `value_main` on type `InternalMessage<'_>`
+   --> contracts/vesting/src/lib.rs:222:16
+    |
+222 |         if msg.value_main != 0
+    |                ^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `flags`, `method_id`, `fuel_fee_shells`, `created_lt`, `created_at` ... and 8 others
+
+error[E0609]: no field `value_main` on type `InternalMessage<'_>`
+   --> contracts/vesting/src/lib.rs:234:19
+    |
+234 |     } else if msg.value_main != lane.pending || !msg.body.is_empty() {
+    |                   ^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `flags`, `method_id`, `fuel_fee_shells`, `created_lt`, `created_at` ... and 8 others
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+  --> contracts/receiver/src/lib.rs:40:26
+   |
+40 |         || input.message.value_main() != 0
+   |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+Some errors have detailed explanations: E0560, E0599, E0609.
+For more information about an error, try `rustc --explain E0560`.
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+  --> contracts/receiver/src/lib.rs:60:26
+   |
+60 |         if input.message.value_main() != 0 || !input.message.extra().is_empty() {
+   |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error: could not compile `avm-stream-vesting` (lib) due to 8 previous errors
+warning: build failed, waiting for other jobs to finish...
+error[E0609]: no field `value_main` on type `InternalMessage<'_>`
+   --> contracts/receiver/src/lib.rs:109:26
+    |
+109 |         || amount != msg.value_main
+    |                          ^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `flags`, `method_id`, `fuel_fee_shells`, `created_lt`, `created_at` ... and 8 others
+
+Some errors have detailed explanations: E0599, E0609.
+For more information about an error, try `rustc --explain E0599`.
+error: could not compile `avm-stream-receiver` (lib) due to 3 previous errors
+error: could not compile `avm-stream-vesting` (lib test) due to 8 previous errors
+error: could not compile `avm-stream-receiver` (lib test) due to 3 previous errors

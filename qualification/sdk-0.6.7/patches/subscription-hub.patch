@@ -1,0 +1,68 @@
+--- a/rust-toolchain.toml
++++ b/rust-toolchain.toml
+@@ -1,5 +1,3 @@
+ [toolchain]
+-channel = "1.93.0"
+-components = ["clippy", "rustfmt"]
+-targets = ["wasm32-unknown-unknown"]
+-profile = "minimal"
++channel="1.99.1"
++profile="minimal"
+--- a/contracts/receiver/avm-contract.toml
++++ b/contracts/receiver/avm-contract.toml
+@@ -65,3 +65,8 @@
+ status_code = 4102
+ name = "receiver_rejected"
+ message = "receiver rejected"
++
++[build]
++stack_bytes = 32768
++arena_bytes = 262144
++max_memory_bytes = 524288
+--- a/contracts/hub/avm-contract.toml
++++ b/contracts/hub/avm-contract.toml
+@@ -272,3 +272,8 @@
+ status_code = 4011
+ name = "stale_reference"
+ message = "stale reference"
++
++[build]
++stack_bytes = 32768
++arena_bytes = 262144
++max_memory_bytes = 524288
+--- a/contracts/receiver/src/lib.rs
++++ b/contracts/receiver/src/lib.rs
+@@ -1,5 +1,4 @@
+ #![forbid(unsafe_code)]
+-#![cfg_attr(target_arch = "wasm32", no_std)]
+ extern crate alloc;
+ use alloc::vec;
+ use avm_contract_sdk::{
+@@ -145,11 +144,3 @@
+ #[cfg(target_arch = "wasm32")]
+ avm_contract_sdk::export_message_contract!(Receiver, arena_bytes = 131072);
+ 
+-#[cfg(target_arch = "wasm32")]
+-#[global_allocator]
+-static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
+-#[cfg(target_arch = "wasm32")]
+-#[panic_handler]
+-fn panic(_info: &core::panic::PanicInfo) -> ! {
+-    core::arch::wasm32::unreachable()
+-}
+--- a/contracts/hub/src/lib.rs
++++ b/contracts/hub/src/lib.rs
+@@ -1,13 +1,4 @@
+ #![forbid(unsafe_code)]
+-#![cfg_attr(target_arch = "wasm32", no_std)]
+ pub use avm_subscription_core::*;
+ #[cfg(all(target_arch = "wasm32", feature = "guest"))]
+ avm_contract_sdk::export_message_contract!(Hub, arena_bytes = 131072);
+-#[cfg(all(target_arch = "wasm32", feature = "guest"))]
+-#[global_allocator]
+-static ALLOCATOR: dlmalloc::GlobalDlmalloc = dlmalloc::GlobalDlmalloc;
+-#[cfg(all(target_arch = "wasm32", feature = "guest"))]
+-#[panic_handler]
+-fn panic(_info: &core::panic::PanicInfo) -> ! {
+-    core::arch::wasm32::unreachable()
+-}

@@ -1,0 +1,134 @@
+   Compiling avm-contract-sdk v0.1.1 (/workspace/scratch/3c5f21858e9d/qualification-consumers/revenue-hub/project/vendor/avm-contract-sdk)
+   Compiling avm-revenue-core v0.1.0 (/workspace/scratch/3c5f21858e9d/qualification-consumers/revenue-hub/project/core)
+   Compiling avm-revenue-vault v0.1.0 (/workspace/scratch/3c5f21858e9d/qualification-consumers/revenue-hub/project/contracts/vault)
+   Compiling avm-revenue-audit v0.1.0 (/workspace/scratch/3c5f21858e9d/qualification-consumers/revenue-hub/project/contracts/audit)
+   Compiling avm-revenue-receiver v0.1.0 (/workspace/scratch/3c5f21858e9d/qualification-consumers/revenue-hub/project/contracts/receiver)
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+  --> contracts/vault/src/lib.rs:48:26
+   |
+48 |         if input.message.value_main() != 0
+   |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+  --> contracts/receiver/src/lib.rs:30:26
+   |
+30 |         || input.message.value_main() != 0
+   |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+  --> contracts/vault/src/lib.rs:73:36
+   |
+73 |         let amount = input.message.value_main();
+   |                                    ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0609]: no field `balance_main` on type `MessageInput<'_>`
+  --> contracts/vault/src/lib.rs:79:39
+   |
+79 |             .is_none_or(|v| v > input.balance_main)
+   |                                       ^^^^^^^^^^^^ unknown field
+   |
+   = note: available fields are: `context`, `caller`, `destination`, `selected_code_id`, `required_state_output_mode` ... and 4 others
+
+error[E0609]: no field `balance_main` on type `MessageInput<'_>`
+   --> contracts/vault/src/lib.rs:111:22
+    |
+111 |             if input.balance_main < s.held()?
+    |                      ^^^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `context`, `caller`, `destination`, `selected_code_id`, `required_state_output_mode` ... and 4 others
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+  --> contracts/receiver/src/lib.rs:70:26
+   |
+70 |         if input.message.value_main() != 0 || !input.message.extra().is_empty() {
+   |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0560]: struct `OutboundIntent` has no field named `value_main`
+   --> contracts/vault/src/lib.rs:131:17
+    |
+131 |                 value_main: amount,
+    |                 ^^^^^^^^^^ `OutboundIntent` does not have this field
+    |
+    = note: all struct fields are already assigned
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+  --> contracts/receiver/src/lib.rs:79:26
+   |
+79 |         if input.message.value_main() != 0 || !input.message.extra().is_empty() {
+   |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0609]: no field `value_main` on type `InternalMessage<'_>`
+   --> contracts/vault/src/lib.rs:243:20
+    |
+243 |         if message.value_main != 0 || message.body != payment_body(i as u8, m.nonce, m.pending) {
+    |                    ^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `flags`, `method_id`, `fuel_fee_shells`, `created_lt`, `created_at` ... and 8 others
+
+error[E0609]: no field `value_main` on type `InternalMessage<'_>`
+   --> contracts/receiver/src/lib.rs:121:30
+    |
+121 |         || amount != message.value_main
+    |                              ^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `flags`, `method_id`, `fuel_fee_shells`, `created_lt`, `created_at` ... and 8 others
+
+error[E0609]: no field `value_main` on type `InternalMessage<'_>`
+   --> contracts/vault/src/lib.rs:249:20
+    |
+249 |         if message.value_main != m.pending || !message.body.is_empty() {
+    |                    ^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `flags`, `method_id`, `fuel_fee_shells`, `created_lt`, `created_at` ... and 8 others
+
+error[E0560]: struct `OutboundIntent` has no field named `value_main`
+   --> contracts/receiver/src/lib.rs:145:9
+    |
+145 |         value_main: 0,
+    |         ^^^^^^^^^^ `OutboundIntent` does not have this field
+    |
+    = note: all struct fields are already assigned
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+   --> contracts/vault/src/lib.rs:272:22
+    |
+272 |     if input.message.value_main() != 0 || !input.message.extra().is_empty() {
+    |                      ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+Some errors have detailed explanations: E0560, E0599, E0609.
+For more information about an error, try `rustc --explain E0560`.
+error: could not compile `avm-revenue-receiver` (lib) due to 5 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `avm-revenue-vault` (lib) due to 8 previous errors
+error: could not compile `avm-revenue-vault` (lib test) due to 8 previous errors
+error: could not compile `avm-revenue-receiver` (lib test) due to 5 previous errors
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+  --> contracts/audit/src/lib.rs:62:26
+   |
+62 |         || input.message.value_main() != 0
+   |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0609]: no field `value_main` on type `InternalMessage<'_>`
+   --> contracts/audit/src/lib.rs:187:14
+    |
+187 |         || m.value_main != 0
+    |              ^^^^^^^^^^ unknown field
+    |
+    = note: available fields are: `flags`, `method_id`, `fuel_fee_shells`, `created_lt`, `created_at` ... and 8 others
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+   --> contracts/audit/src/lib.rs:217:26
+    |
+217 |         if input.message.value_main() != 0 || !input.message.extra().is_empty() {
+    |                          ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+error[E0599]: no method named `value_main` found for enum `CanonicalMessage<'a>` in the current scope
+   --> contracts/audit/src/lib.rs:233:30
+    |
+233 |             || input.message.value_main() != 0
+    |                              ^^^^^^^^^^ method not found in `CanonicalMessage<'_>`
+
+Some errors have detailed explanations: E0599, E0609.
+For more information about an error, try `rustc --explain E0599`.
+error: could not compile `avm-revenue-audit` (lib test) due to 4 previous errors
+error: could not compile `avm-revenue-audit` (lib) due to 4 previous errors

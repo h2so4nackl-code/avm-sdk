@@ -1,0 +1,126 @@
+{
+  "format": "avm067-local-admission-probe/v1",
+  "project": "vault-amm",
+  "init_passed": true,
+  "call_exit_code": 2,
+  "owner_call_passed": false,
+  "records": [
+    {
+      "action": "init",
+      "options": {
+        "dapp_id": "1111111111111111111111111111111111111111111111111111111111111111"
+      },
+      "exit_code": 0,
+      "result": {
+        "account_state_root": "1ec6da787a1e52c24932f7386db9400340b70ed0e8c35db0d1a9f2a069bf18ea",
+        "command": "init",
+        "dapp_id": "1111111111111111111111111111111111111111111111111111111111111111",
+        "identities": {
+          "developer": "804aa041c6cb9041bf8d9836dbb1d6b7a43bbd5d365da5ccde76887c012647c2",
+          "package_owner": "8cb28dceb7e7aa725824470e207b56ea69cbd4aaed3933133bfdb20b1724edce",
+          "user": "f4662e5146e8117ee171d2d40857b8bb7fb30bb503f0b55706805da8f037f88c"
+        },
+        "registry_root": "8008359e8a1a85639191a4b81480fa60ee30ad4e91ac32427b3a85762a60d2dd",
+        "state_path": "/tmp/avm067-init-nv18spp6/state",
+        "state_version": 9,
+        "status": "ok"
+      },
+      "stderr": ""
+    },
+    {
+      "action": "deploy",
+      "options": {
+        "quote_address": "True",
+        "wasm": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/vault-amm/examples/vault-amm/contracts/amm/target/avm/contract.wasm",
+        "acab": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/vault-amm/examples/vault-amm/contracts/amm/target/avm/contract.acab",
+        "descriptor": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/vault-amm/examples/vault-amm/contracts/amm/target/avm/contract.descriptor",
+        "salt_hex": "ab",
+        "owner_id": "804aa041c6cb9041bf8d9836dbb1d6b7a43bbd5d365da5ccde76887c012647c2",
+        "init_json": "\"0x804aa041c6cb9041bf8d9836dbb1d6b7a43bbd5d365da5ccde76887c012647c200000000070000001e0000000000000010270000000000000000000000000000\"",
+        "block_time": "1800000000",
+        "created_at": "1800000000",
+        "expire_at": "1800003600",
+        "fuel_fee_shells": "100000"
+      },
+      "exit_code": 0,
+      "result": {
+        "address": "3232f2b21a0259b4bfd441d39d26fe602bb8acfeded31e00131de5b2fdf1690f:3232f2b21a0259b4bfd441d39d26fe602bb8acfeded31e00131de5b2fdf1690f",
+        "next": "fund this exact address with fund-user, then repeat deploy without --quote-address",
+        "package_id": "6919825bd8130e2dbb732c5a84374dce9d7616117664bfd168451a6023b0f823",
+        "quoted": true,
+        "selected_code_id": "c1869258bb6aa5fedafca7a7cfb1eb395ca4528fa29c85d060f7548ddf3da5a2"
+      },
+      "stderr": ""
+    },
+    {
+      "action": "fund-user",
+      "options": {
+        "address": "3232f2b21a0259b4bfd441d39d26fe602bb8acfeded31e00131de5b2fdf1690f:3232f2b21a0259b4bfd441d39d26fe602bb8acfeded31e00131de5b2fdf1690f",
+        "shells": "100000000"
+      },
+      "exit_code": 0,
+      "result": {
+        "account_state_root": "df63b09c4bfde3a3e7a18948e1cd2d98e49394a247b97322bc4698708d046fb6",
+        "address": "3232f2b21a0259b4bfd441d39d26fe602bb8acfeded31e00131de5b2fdf1690f:3232f2b21a0259b4bfd441d39d26fe602bb8acfeded31e00131de5b2fdf1690f",
+        "command": "fund-user",
+        "registry_root": "8008359e8a1a85639191a4b81480fa60ee30ad4e91ac32427b3a85762a60d2dd",
+        "shells": "100000000",
+        "status": "ok"
+      },
+      "stderr": ""
+    },
+    {
+      "action": "deploy",
+      "options": {
+        "wasm": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/vault-amm/examples/vault-amm/contracts/amm/target/avm/contract.wasm",
+        "acab": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/vault-amm/examples/vault-amm/contracts/amm/target/avm/contract.acab",
+        "descriptor": "/workspace/scratch/3c5f21858e9d/qualification-consumers-r3/vault-amm/examples/vault-amm/contracts/amm/target/avm/contract.descriptor",
+        "salt_hex": "ab",
+        "owner_id": "804aa041c6cb9041bf8d9836dbb1d6b7a43bbd5d365da5ccde76887c012647c2",
+        "init_json": "\"0x804aa041c6cb9041bf8d9836dbb1d6b7a43bbd5d365da5ccde76887c012647c200000000070000001e0000000000000010270000000000000000000000000000\"",
+        "block_time": "1800000000",
+        "created_at": "1800000000",
+        "expire_at": "1800003600",
+        "fuel_fee_shells": "100000"
+      },
+      "exit_code": 0,
+      "result": {
+        "command": "deploy",
+        "queue": {
+          "after": 0,
+          "before": 0
+        },
+        "receipt": {
+          "account_state_root": "96db17a791f78e7c281927c827d399f4f4fa9147352c2a67ed9971e06c57760c",
+          "charged_shells": "102011",
+          "cumulative_fee_shells": "102011",
+          "height": 1,
+          "message_id": "b50ab9659a60f48e988b749c79302f3ded4e6427f4b7f244214e88caaa88bfbb",
+          "registry_root": "25dbc24833a768e5a595ddc5bae52fb9c06415537dd174857f68779db651ff61"
+        },
+        "status": "ok"
+      },
+      "stderr": ""
+    },
+    {
+      "action": "call",
+      "options": {
+        "address": "3232f2b21a0259b4bfd441d39d26fe602bb8acfeded31e00131de5b2fdf1690f:3232f2b21a0259b4bfd441d39d26fe602bb8acfeded31e00131de5b2fdf1690f",
+        "method": "vault.amm.status",
+        "args_json": "null",
+        "identity": "developer",
+        "block_time": "1800000001",
+        "created_at": "1800000001",
+        "expire_at": "1800003601",
+        "fuel_fee_shells": "100000"
+      },
+      "exit_code": 2,
+      "result": {
+        "error": "call rejected canonical operation: local external ingress rejection: AccountKeyNotAllowed",
+        "status": "error"
+      },
+      "stderr": "usage: avm-local-stand <command> --state <path> --wasmtime-profile <path> [command options]\ncommands: init, fund-user, deploy, call, publish-version, set-default, deprecate, upgrade, delete-account, compact-library, inspect, events, replay\ndeploy --quote-address: use the intended deploy options to derive the address without submitting; fund-user that address, then repeat deploy without --quote-address\ninspect --account <dapp_id:account_id>: read raw and ABI-decoded state without executing a call\n"
+    }
+  ],
+  "scope": "init and one admission probe only; no network or financial-flow qualification"
+}
