@@ -1,0 +1,14 @@
+[
+  {
+    "relative_path": "bin/avm-contract-build",
+    "sha256": "1c3e5d43ca3bf636fa18ac29d2111950ed7fd1806ba7269599ff1ad48294cb43"
+  },
+  {
+    "relative_path": "bin/avm-local-stand",
+    "sha256": "a8d098ea30656de27ef86a3a8c6fe4fad8566138f9467d6cad8e9c9b7277d910"
+  },
+  {
+    "relative_path": "profiles/wasmtime-release-profile.v1",
+    "sha256": "624bf6badeb1559bebdc50b11cadac4c8aa7cc8636521ffa26276e0759bad4db"
+  }
+]

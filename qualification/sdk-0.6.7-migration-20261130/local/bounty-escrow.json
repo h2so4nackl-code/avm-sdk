@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "accounting": {
+    "funded": 1000,
+    "paid": 700,
+    "refunded": 300,
+    "pending": 0,
+    "attempts": 5,
+    "phases": [
+      3,
+      3,
+      4
+    ]
+  },
+  "replay": {
+    "accepted_input_count": 84,
+    "account_state_root": "a7e50e84138031f4dc0ff19f7b022ed269067abd53353318e1dbb03134b152a6",
+    "command": "replay",
+    "cumulative_fee_shells": "8626083",
+    "receipt_count": 84,
+    "registry_root": "5cf9bfa74474cfa31fa55d1a55c7c5b2078faed0c77313fe9acf8b67e7ec05e1",
+    "status": "ok"
+  },
+  "sdk_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+  "execution": "actual local-stand WASM; not Shellnet",
+  "measured_memory_peaks_by_code": {
+    "17acd72fbe4c23f0ec0350f032d7b2580f17b0b2a370912dece96545f27670f1": 196608,
+    "b64fdb0d40912e53a33b99886f309153fe37d5faf0de5abc8b508f05fc2d7323": 196608
+  },
+  "evidence_sha256": "dd26af0e5b6c31e629b131f22cf749d4dd7790c50d04f458008503da24e49291",
+  "identity_delegation": [
+    {
+      "status": "PASS",
+      "initial_bindings": 64,
+      "final_active_bindings": 2,
+      "business_state_unchanged": true,
+      "public_member_key": "4c4e86d3b4cc42eeeba4c9a14e94090c4be0fcf14e77ebecc9d7001bb3c6d9fd",
+      "cases": [
+        {
+          "case": "valid signature for nonmember does not grant application role",
+          "actual_status": 6700,
+          "expected_status": 6700
+        },
+        {
+          "case": "signature for another DApp is rejected",
+          "actual_status": 6700,
+          "expected_status": 6700
+        },
+        {
+          "case": "expired delegation is rejected",
+          "actual_status": 6700,
+          "expected_status": 6700
+        },
+        {
+          "case": "delegation cannot initialize or alter controller",
+          "actual_status": 6700,
+          "expected_status": 6700
+        },
+        {
+          "case": "member delegates exact full wallet identity",
+          "actual_status": 0,
+          "expected_status": 0
+        },
+        {
+          "case": "same delegation is idempotent",
+          "actual_status": 0,
+          "expected_status": 0
+        }
+      ]
+    }
+  ]
+}

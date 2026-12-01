@@ -1,0 +1,5 @@
+contract resources: stack=32768 bytes, arena=262144 bytes; larger production inputs can exhaust these limits and stop the call; measure the largest state and inputs or raise build.stack_bytes/build.arena_bytes explicitly
+deployment memory maximum=524288 bytes; tests must cover the largest state and inputs. Exceeding this maximum rejects growth and can fail the call; raise build.max_memory_bytes explicitly when needed
+contract.wasm b64fdb0d40912e53a33b99886f309153fe37d5faf0de5abc8b508f05fc2d7323
+contract.acab d795278f2cd40f048f1cdc80a6a57632d842efb66b67deadb9e839d375cd5956
+contract.descriptor aded4e217798860069b374979a660e6e2e67be0991ab59f206833bc9c872585f

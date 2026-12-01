@@ -1,0 +1,222 @@
+   Compiling avm-stream-vesting v0.1.0 (/root/h2so4-sdk067-build-20261130/avm-vesting-streams/contracts/vesting)
+   Compiling avm-stream-tests v0.1.0 (/root/h2so4-sdk067-build-20261130/avm-vesting-streams/tests)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 27.62s
+     Running unittests src/lib.rs (target/debug/deps/avm_contract_sdk-84cc4a9a1f2fdd32)
+
+running 4 tests
+test output::work::checked_sizes_reject_arithmetic_overflow ... ok
+test output::writer_tests::batch_output_preserves_count_mode_and_failed_index_checks ... ok
+test output::writer_tests::direct_message_output_writes_once_without_the_vec_growth_path ... ok
+test output::writer_tests::ten_thousand_wallet_sized_outputs_remove_observed_vec_growth_and_copy ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.86s
+
+     Running tests/canonical_io.rs (target/debug/deps/canonical_io-7968ca17785433b9)
+
+running 3 tests
+test malformed_or_noncanonical_frames_fail_closed ... ok
+test acbi_decode_and_acbo_encode_preserve_indexes_and_statuses ... ok
+test output_bytes_and_error_precedence_are_frozen ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/crypto.rs (target/debug/deps/crypto-6b57884af5975da3)
+
+running 4 tests
+test contract_crypto_public_types_are_safe_and_fixed ... ok
+test native_blake3_fails_explicitly - should panic ... ok
+test native_ed25519_fails_explicitly - should panic ... ok
+test native_sha256_fails_explicitly - should panic ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/deploy_accessors.rs (target/debug/deps/deploy_accessors-9932acd45998f3d5)
+
+running 5 tests
+test constructor_accessors_borrow_only_the_requested_payload_for_both_callers ... ok
+test code_deploy_init_reads_its_constructor_with_a_nonzero_function_count ... ok
+test deploy_accessor_requires_the_deploy_flag ... ok
+test malformed_header_flags_keys_and_lengths_fail_closed ... ok
+test every_truncated_envelope_and_a_trailing_byte_are_rejected ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/ecc_only.rs (target/debug/deps/ecc_only-bf3d5b9783ae9864)
+
+running 4 tests
+test ecc_only_batch_frame_has_no_unnamed_balance_slot ... ok
+test ecc_only_message_frames_preserve_every_currency_and_wire_field ... ok
+test ecc_only_frames_reject_truncation_duplicate_currency_and_reserved_bytes ... ok
+test ecc_only_outbound_bytes_keep_fee_and_each_transferred_ecc_distinct ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/internal_event_reads.rs (target/debug/deps/internal_event_reads-2e8de54af5b3fc71)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mint_output.rs (target/debug/deps/mint_output-04541c657337f088)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/outbound_event_reads.rs (target/debug/deps/outbound_event_reads-7afeb63a9f3c53ff)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/owner_key.rs (target/debug/deps/owner_key-aadc6d4cbd66f046)
+
+running 4 tests
+test reads_the_key_at_the_declared_offset_including_at_the_end_of_data ... ok
+test an_out_of_range_overflowing_or_zero_slot_is_no_key ... ok
+test set_rejects_a_slot_outside_the_data_and_changes_nothing ... ok
+test set_writes_only_the_slot_and_rotates_the_key ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running unittests src/lib.rs (target/debug/deps/avm_stream_core-eee8e8dc1fa3a096)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/debug/deps/avm_stream_receiver-5d5cbdd9cbdcb6a1)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/debug/deps/avm_stream_tests-fffccaf91a1fa443)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/regressions.rs (target/debug/deps/regressions-82f8d99121845562)
+
+running 61 tests
+test all_payment_sources_must_be_distinct ... ok
+test accounting_and_reserved_corruption_is_rejected ... ok
+test all_truncated_config_and_state_frames_fail ... ok
+test allocation_sum_overflow_is_rejected ... ok
+test beneficiary_can_only_claim_own_stream ... ok
+test blocked_lane_does_not_block_other_streams ... ok
+test all_sixteen_lanes_at_u128_max_settle_in_reverse ... ok
+test both_lanes_are_independent_and_each_blocks_duplicate_dispatch ... ok
+test callback_source_handler_and_extras_are_authenticated ... ok
+test cancel_while_beneficiary_payment_pending_preserves_it ... ok
+test cancellation_before_cliff_returns_everything ... ok
+test cancellation_freezes_earned_rights ... ok
+test cancellation_is_owner_only_and_once ... ok
+test config_and_state_roundtrip ... ok
+test deploy_envelope_bounds_are_checked ... ok
+test failed_refund_restores_only_unvested_right ... ok
+test failure_requires_exact_principal_and_empty_body ... ok
+test fee_reserve_and_principal_insolvency_block_dispatch ... ok
+test full_u128_half_and_last_tick ... ok
+test funding_is_exact_and_once ... ok
+test funding_refuses_extras_and_insolvent_input ... ok
+test funding_requires_owner_and_time_before_first_start ... ok
+test hundred_failed_transfers_restore_full_entitlement_then_retry ... ok
+test inactive_rows_and_reserved_bytes_are_canonical ... ok
+test init_refuses_attached_principal_and_extras ... ok
+test init_refuses_cross_dapp_and_self_recipient ... ok
+test init_refuses_past_start_and_repeat ... ok
+test init_requires_configured_owner ... ok
+test invalid_counts_are_rejected ... ok
+test invalid_identity_and_address_are_rejected ... ok
+test invalid_schedule_is_rejected ... ok
+test invalid_schedules_in_config_are_rejected ... ok
+test irrevocable_and_completed_streams_cannot_cancel ... ok
+test linear_cliff_and_end_boundaries ... ok
+test malformed_arguments_and_unexpected_value_have_no_effects ... ok
+test nonce_exhaustion_is_fail_closed ... ok
+test nothing_is_claimable_before_cliff ... ok
+test observed_time_never_regresses ... ok
+test only_shell_is_accepted_as_operating_topup ... ok
+test ordinary_or_external_calls_cannot_impersonate_callback ... ok
+test owner_cannot_refund_active_or_earned_balance ... ok
+test python_bigint_oracle_1200_cases ... ok
+test receiver_enforces_configured_role_index_and_amount ... ok
+test receiver_is_bound_by_owner_once ... ok
+test receiver_rejection_has_no_credit_effect ... ok
+test receiver_rejects_unexpected_currency_and_overflow ... ok
+test receiver_requires_bound_source_and_callback_request ... ok
+test receiver_success_credits_once_and_echoes_exact_receipt ... ok
+test repeated_claims_pay_only_new_accrual ... ok
+test same_beneficiary_can_receive_two_separate_grants ... ok
+test sdk_unused_shell_refunds_never_become_vesting_principal ... ok
+test stale_hash_and_creation_time_cannot_settle_new_attempt ... ok
+test step_does_not_release_fractional_interval ... ok
+test stepped_release_and_partial_final_interval ... ok
+test success_echo_must_match_every_payment_field ... ok
+test success_settles_once_and_replay_has_no_effect ... ok
+test terminal_cliff_defers_everything ... ok
+test tiny_amount_waits_for_rounding ... ok
+test unfunded_streams_cannot_claim_cancel_or_refund ... ok
+test zero_hash_and_wrong_cause_address_are_rejected ... ok
+test generated_sequences_conserve_principal_and_preserve_earned_rights ... ok
+
+test result: ok. 61 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.64s
+
+     Running unittests src/lib.rs (target/debug/deps/avm_stream_vesting-c4e8e65d1a7a22e0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/debug/deps/avm_wallet_gateway-a9ac3f47cd0e1149)
+
+running 9 tests
+test tests::bootstrap_blocks_application_and_foreign_setup ... ok
+test tests::child_setup_rejects_other_dapp_and_inline_publication ... ok
+test tests::failed_business_call_does_not_write_gateway ... ok
+test tests::full_wallet_identity ... ok
+test tests::initialize_exactly_once_preserves_owner_and_bindings ... ok
+test tests::patch_offset_cannot_modify_control_header ... ok
+test tests::preserve_owner_and_bindings_on_full_update ... ok
+test tests::reject_duplicate_key_or_wallet ... ok
+test tests::reject_zero_and_capacity ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+   Doc-tests avm_contract_sdk
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests avm_stream_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests avm_stream_receiver
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests avm_stream_tests
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests avm_stream_vesting
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests avm_wallet_gateway
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s

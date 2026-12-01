@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-01T04:45:53.438889+00:00",
+  "workflow_id": "sdk067-migration-qualification",
+  "run_id": "19f8ba2e",
+  "status": "completed",
+  "current_step_id": "verification",
+  "current_step_index": 6,
+  "scope": "Read-only requirements/specification/plan/tasks/implementation/native-evidence/verification gates. Local evidence passes; full Shellnet financial qualification remains false."
+}

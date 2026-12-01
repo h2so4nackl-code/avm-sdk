@@ -1,0 +1,50 @@
+[
+  {
+    "project": "bounty-escrow",
+    "exit_code": 0,
+    "seconds": 296.23,
+    "log": "bounty-escrow-final-native.log"
+  },
+  {
+    "project": "revenue-hub",
+    "exit_code": 0,
+    "seconds": 497.03,
+    "log": "revenue-hub-final-native.log"
+  },
+  {
+    "project": "vault-amm",
+    "exit_code": 0,
+    "seconds": 120.55,
+    "log": "vault-amm-final-native.log"
+  },
+  {
+    "project": "multisig-treasury",
+    "exit_code": 0,
+    "seconds": 10.25,
+    "log": "multisig-treasury-final-native.log"
+  },
+  {
+    "project": "lending-market",
+    "exit_code": 0,
+    "seconds": 17.51,
+    "log": "lending-market-final-native.log"
+  },
+  {
+    "project": "subscription-hub",
+    "exit_code": 0,
+    "seconds": 6.35,
+    "log": "subscription-hub-callback-optimized-native.log"
+  },
+  {
+    "project": "procurement-council",
+    "exit_code": 0,
+    "seconds": 3.69,
+    "log": "procurement-council-callback-optimized-native.log"
+  },
+  {
+    "project": "vesting-streams",
+    "exit_code": 0,
+    "seconds": 54.54,
+    "log": "vesting-streams-callback-optimized-native.log"
+  }
+]

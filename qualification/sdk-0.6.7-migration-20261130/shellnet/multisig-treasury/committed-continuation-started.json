@@ -1,0 +1,8 @@
+{
+  "network": "Shellnet",
+  "same_address": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac:7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac",
+  "same_existing_task_key": true,
+  "new_mint": false,
+  "original_publish_not_replayed": true,
+  "supported_mode": "committed, proven by existing Active account code hash"
+}

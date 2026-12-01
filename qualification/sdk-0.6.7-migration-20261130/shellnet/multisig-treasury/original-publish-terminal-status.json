@@ -1,0 +1,9 @@
+{
+  "exit_code": 2,
+  "stdout": "{\n  \"command\": \"network-status\",\n  \"outcome\": {\n    \"error\": {\n      \"code\": \"404 Not Found\",\n      \"data\": null,\n      \"message\": \"This node does not know the message (never queued here, or forgotten)\"\n    },\n    \"http_status\": 404,\n    \"message_hash\": \"497e96d81343d9477451a4b963e91e7bf9055e46316a8a5fbe03b278b8e92e18\",\n    \"status\": \"failed\",\n    \"url\": \"http://94.156.178.12:8602/v2/avm/messages/497e96d81343d9477451a4b963e91e7bf9055e46316a8a5fbe03b278b8e92e18\"\n  }\n}\n",
+  "stderr": "",
+  "no_retry_of_publication": true,
+  "existing_code_proven_by": "e5278ab39f21a58b98d1f5bca306503211d62f570fa624709d4e966f712aaccb:0889656306aacc57458f03aabf0a80e62c0a0e0e90b25d4017765e26487c66de",
+  "original_balance_unchanged": true,
+  "cause_of_no_code": "Not directly exposed by consumed status; code was already published, and documented supported path is committed deploy. No claim of an observed VM error code."
+}

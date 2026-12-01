@@ -1,0 +1,6 @@
+Hi Mitja — I migrated the actual sources of all eight Rust examples to pinned AVM SDK 0.6.7. All eight native suites and real local WASM journeys pass, all 17 deployment artifact triples build, and the final commits have successful GitHub CI runs.
+
+On Shellnet, I confirmed final-code application operations and state/events for Procurement (2-of-2 pause/resume), Vault AMM (fee parameters/pause), Multisig (fee deposit, quorum, timelock and unfreeze), Subscription (wallet/merchant/plan creation), and Lending (price update).
+
+Complete financial settlement is not yet demonstrated: Bounty, Revenue and Vesting need owner-authorized test NACKL; the other financial scenarios need an official free funding route and denomination confirmation for their configured ECC0/7/9 assets. Local synthetic currencies are not being presented as Shellnet funding. Public source branches, builds, exact addresses and scoped evidence:
+https://github.com/h2so4nackl-code/avm-sdk/tree/qualification/sdk067-migrated-20261130/qualification/sdk-0.6.7-migration-20261130

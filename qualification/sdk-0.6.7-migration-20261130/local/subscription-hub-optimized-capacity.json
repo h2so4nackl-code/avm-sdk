@@ -1,0 +1,185 @@
+{
+  "status": "PASS",
+  "maximum_receipts": 128,
+  "peak_subscriptions": 16,
+  "peak_plans": 8,
+  "peak_merchants": 4,
+  "stand_wallets": 3,
+  "accounting": {
+    "deposited": [
+      10000,
+      0
+    ],
+    "withdrawn": [
+      10000,
+      0
+    ],
+    "fees": [
+      0,
+      0
+    ],
+    "next_id": 17,
+    "attempts": 128,
+    "paused": false,
+    "pending": false,
+    "wallets": [
+      {
+        "owner": "4ba605dd5b81a20f1173547a467b238c32b6753fa5229c41ab540eaf1dbfb75b",
+        "destination": "1d2a0b7518a152d5cf85ba22373f21b969fb7c8e8c88cb65cda46e5dc21ed785f581543dc6d891f2308e68f8d16461a1207b7bf06471d057c87874a10406955f",
+        "credit": [
+          0,
+          0
+        ]
+      },
+      {
+        "owner": "b9565b32a66917750f66f2fabcb98d90e12c116d1cf6b3b52febe331a5b8e31b",
+        "destination": "1d2a0b7518a152d5cf85ba22373f21b969fb7c8e8c88cb65cda46e5dc21ed785f581543dc6d891f2308e68f8d16461a1207b7bf06471d057c87874a10406955f",
+        "credit": [
+          0,
+          0
+        ]
+      },
+      {
+        "owner": "59cd05a37c137eeab50569c1bff64e22474b2ccd255619abf47d538c92ebe523",
+        "destination": "1d2a0b7518a152d5cf85ba22373f21b969fb7c8e8c88cb65cda46e5dc21ed785f581543dc6d891f2308e68f8d16461a1207b7bf06471d057c87874a10406955f",
+        "credit": [
+          0,
+          0
+        ]
+      }
+    ],
+    "merchants": [
+      {
+        "owner": "59cd05a37c137eeab50569c1bff64e22474b2ccd255619abf47d538c92ebe523",
+        "destination": "1d2a0b7518a152d5cf85ba22373f21b969fb7c8e8c88cb65cda46e5dc21ed7856e9960bffeee21cb2156a00418734d59f8e2a4cd1a8d9c48ee105c41244c3e56",
+        "credit": [
+          0,
+          0
+        ]
+      },
+      {
+        "owner": "7171717171717171717171717171717171717171717171717171717171717171",
+        "destination": "1d2a0b7518a152d5cf85ba22373f21b969fb7c8e8c88cb65cda46e5dc21ed7856e9960bffeee21cb2156a00418734d59f8e2a4cd1a8d9c48ee105c41244c3e56",
+        "credit": [
+          0,
+          0
+        ]
+      },
+      {
+        "owner": "7272727272727272727272727272727272727272727272727272727272727272",
+        "destination": "1d2a0b7518a152d5cf85ba22373f21b969fb7c8e8c88cb65cda46e5dc21ed7856e9960bffeee21cb2156a00418734d59f8e2a4cd1a8d9c48ee105c41244c3e56",
+        "credit": [
+          0,
+          0
+        ]
+      },
+      {
+        "owner": "7373737373737373737373737373737373737373737373737373737373737373",
+        "destination": "1d2a0b7518a152d5cf85ba22373f21b969fb7c8e8c88cb65cda46e5dc21ed7856e9960bffeee21cb2156a00418734d59f8e2a4cd1a8d9c48ee105c41244c3e56",
+        "credit": [
+          0,
+          0
+        ]
+      }
+    ],
+    "plans": [
+      {
+        "merchant": 0,
+        "asset": 0,
+        "version": 1,
+        "price": 1,
+        "period": 1000000,
+        "active": true
+      },
+      {
+        "merchant": 0,
+        "asset": 0,
+        "version": 1,
+        "price": 1,
+        "period": 1000000,
+        "active": true
+      },
+      {
+        "merchant": 0,
+        "asset": 0,
+        "version": 1,
+        "price": 1,
+        "period": 1000000,
+        "active": true
+      },
+      {
+        "merchant": 0,
+        "asset": 0,
+        "version": 1,
+        "price": 1,
+        "period": 1000000,
+        "active": true
+      },
+      {
+        "merchant": 0,
+        "asset": 0,
+        "version": 1,
+        "price": 1,
+        "period": 1000000,
+        "active": true
+      },
+      {
+        "merchant": 0,
+        "asset": 0,
+        "version": 1,
+        "price": 1,
+        "period": 1000000,
+        "active": true
+      },
+      {
+        "merchant": 0,
+        "asset": 0,
+        "version": 1,
+        "price": 1,
+        "period": 1000000,
+        "active": true
+      },
+      {
+        "merchant": 0,
+        "asset": 0,
+        "version": 1,
+        "price": 1,
+        "period": 1000000,
+        "active": true
+      }
+    ],
+    "subs": [],
+    "receipt_count": 128,
+    "liabilities": [
+      0,
+      0
+    ]
+  },
+  "replay": {
+    "accepted_input_count": 806,
+    "account_state_root": "9a3cb7763199ee6808c61194f4dd6196d0163cb08612cd80bf84f6b6b5692b64",
+    "command": "replay",
+    "cumulative_fee_shells": "43154341",
+    "receipt_count": 806,
+    "registry_root": "bb754945951c04653c08b736c91211d2f673e90232941bcb40fc394306eaf502",
+    "status": "ok"
+  },
+  "sdk_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+  "execution": "actual local-stand WASM; not Shellnet",
+  "measured_memory_peaks_by_code": {
+    "5b66dfd8d17ef2420a1c44740a024d86dffe99f616348185d44d9fd3fe408c66": 196608,
+    "4c07cc967e5a7c88451fcd6accfead91eaf87f73066cee545e91d999039f26c2": 196608
+  },
+  "tested_artifact_sha256": {
+    "hub": {
+      "contract.wasm": "b349aeef862722cd35bf3f0d342f1f290023545170b4d517c70843d902e55561",
+      "contract.acab": "787ee83137bf52f686ab64ffe8794ac23c54122ab832df6ffd1456dcb949d155",
+      "contract.descriptor": "5de69ae3bec3d6aff50d03179dff4e41d60d6a381891bf946c261d75f13bb4f5"
+    },
+    "receiver": {
+      "contract.wasm": "e677b95d79285381ab114e90b03826950569a6cf80036f7e07d8ce3181effd48",
+      "contract.acab": "6a172d4cd6f402f96adef33d4efff739004f3067e6722c85d4fc1a8bc44763ca",
+      "contract.descriptor": "5fc696268a843bfe675b5b57bd1d5d93d30d2b9b811674f746fdab7a53e6bc2b"
+    }
+  }
+}

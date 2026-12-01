@@ -1,0 +1,184 @@
+[
+  {
+    "project": "bounty-escrow",
+    "checks": [
+      {
+        "check": "exact SDK and vendored guest pins",
+        "exit_code": 0,
+        "stdout": "PASS: SDK 0.6.7 executable, profile and exact guest-source pins\n",
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax install-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check.sh",
+        "exit_code": 0,
+        "stderr": ""
+      }
+    ]
+  },
+  {
+    "project": "revenue-hub",
+    "checks": [
+      {
+        "check": "exact SDK and vendored guest pins",
+        "exit_code": 0,
+        "stdout": "PASS: SDK 0.6.7 executable, profile and exact guest-source pins\n",
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax install-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check.sh",
+        "exit_code": 0,
+        "stderr": ""
+      }
+    ]
+  },
+  {
+    "project": "vesting-streams",
+    "checks": [
+      {
+        "check": "exact SDK and vendored guest pins",
+        "exit_code": 0,
+        "stdout": "PASS: SDK 0.6.7 executable, profile and exact guest-source pins\n",
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax install-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check.sh",
+        "exit_code": 0,
+        "stderr": ""
+      }
+    ]
+  },
+  {
+    "project": "procurement-council",
+    "checks": [
+      {
+        "check": "exact SDK and vendored guest pins",
+        "exit_code": 0,
+        "stdout": "PASS: SDK 0.6.7 executable, profile and exact guest-source pins\n",
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax install-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check.sh",
+        "exit_code": 0,
+        "stderr": ""
+      }
+    ]
+  },
+  {
+    "project": "subscription-hub",
+    "checks": [
+      {
+        "check": "exact SDK and vendored guest pins",
+        "exit_code": 0,
+        "stdout": "PASS: SDK 0.6.7 executable, profile and exact guest-source pins\n",
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax install-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check.sh",
+        "exit_code": 0,
+        "stderr": ""
+      }
+    ]
+  },
+  {
+    "project": "vault-amm",
+    "checks": [
+      {
+        "check": "exact SDK and vendored guest pins",
+        "exit_code": 0,
+        "stdout": "PASS: SDK 0.6.7 executable, profile and exact guest-source pins\n",
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax install-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check.sh",
+        "exit_code": 0,
+        "stderr": ""
+      }
+    ]
+  },
+  {
+    "project": "multisig-treasury",
+    "checks": [
+      {
+        "check": "exact SDK and vendored guest pins",
+        "exit_code": 0,
+        "stdout": "PASS: SDK 0.6.7 executable, profile and exact guest-source pins\n",
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax install-sdk067.sh",
+        "exit_code": 0,
+        "stderr": ""
+      },
+      {
+        "check": "bash syntax check.sh",
+        "exit_code": 0,
+        "stderr": ""
+      }
+    ]
+  }
+]

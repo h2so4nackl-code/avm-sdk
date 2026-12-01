@@ -1,0 +1,8 @@
+{
+  "exit_code": 2,
+  "result": {
+    "unparsed_stdout": "",
+    "stderr": "ACAB method \"amm.set_params\" is absent\nusage: avm-local-stand network-call|network-deploy|network-status --endpoint <http://host:port> [--token-file <path>] [options]\nnetwork-call --wasmtime-profile <path> [--network-id <hex>] [--bm-endpoint <http://host:port>] --key <path> --address <dapp_id:account_id> --acab <path> --method <name> --args-json <json> --fuel-fee-shells <n> [--nonce <n>] [--created-at <s>] [--expire-at <s>]\nnetwork-deploy --wasmtime-profile <path> [--network-id <hex>] [--bm-endpoint <http://host:port>] --key <path> --wasm <path> --acab <path> --descriptor <path> (--package-owner-key <path> | --committed) --salt-hex <hex> --init-json <json> [--owner-id <hex>] --fuel-fee-shells <n> [--created-at <s>] [--expire-at <s>] [--quote-address]\nnetwork-status --message-hash <hex>\n",
+    "ambiguous": true
+  }
+}

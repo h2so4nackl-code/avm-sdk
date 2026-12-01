@@ -1,0 +1,49 @@
+{
+  "status": "APPLICATION_PRICE_UPDATE_CONFIRMED",
+  "network": "Shellnet",
+  "address": "ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8:ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8",
+  "code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57",
+  "before": {
+    "paused": 0,
+    "price": 0,
+    "price_ts": 0,
+    "cash": 0,
+    "reserves": 0,
+    "shares": 0,
+    "scaled": 0,
+    "index": 1000000000000000000,
+    "accrual": 1796077402,
+    "collateral": 0,
+    "ops": 1,
+    "seq": 0,
+    "accounts": {},
+    "pending": 0
+  },
+  "after": {
+    "paused": 0,
+    "price": 2000000000000000000,
+    "price_ts": 1796077405,
+    "cash": 0,
+    "reserves": 0,
+    "shares": 0,
+    "scaled": 0,
+    "index": 1000000000000000000,
+    "accrual": 1796077405,
+    "collateral": 0,
+    "ops": 2,
+    "seq": 0,
+    "accounts": {},
+    "pending": 0
+  },
+  "balances": {
+    "2": "9784227"
+  },
+  "events": [],
+  "financial_scenarios_demonstrated": false,
+  "blocker": "Collateral ECC7 and debt ECC9 require a documented Shellnet funding route",
+  "artifact_sha256": {
+    "contract.acab": "564cf4c072dcb74e20b6f9e5af267736344fb8bc71d9bd311f0b99358e3b467f",
+    "contract.descriptor": "c2e98bdbac04ca6ff45aaac8ff95228e51eb28ee55af6441d78a51d512752c5c",
+    "contract.wasm": "ac58a432e28ae59674d47489fc938a4c4388d523daae74c51fcac25a762da731"
+  }
+}

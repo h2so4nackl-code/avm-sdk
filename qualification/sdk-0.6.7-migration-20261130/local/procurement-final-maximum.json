@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "accounting": {
+    "deposited": 100,
+    "spent": 1,
+    "reserved": 31,
+    "attempts": 64,
+    "paused": false,
+    "orders": 8,
+    "receipts": 64,
+    "pending": false
+  },
+  "replay": {
+    "accepted_input_count": 234,
+    "account_state_root": "a1183bfe5a6dc6c5a358272aaf2e6e9ef2b1a72e880840025772827a8b5d6386",
+    "command": "replay",
+    "cumulative_fee_shells": "12549129",
+    "receipt_count": 234,
+    "registry_root": "404ce8fe16330f44e752a93a464dab73c6adeaa0e5e590dcdd48d16d18ef55a3",
+    "status": "ok"
+  },
+  "sdk_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+  "execution": "actual local-stand WASM; not Shellnet",
+  "measured_memory_peaks_by_code": {
+    "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009": 196608,
+    "cddbb15ad6284c54ffd64a1098beeed18b30ad0446b94f69edeea4ff19dc9943": 196608
+  },
+  "tested_artifact_sha256": {
+    "council": {
+      "contract.wasm": "70585f12d202105b8b124ba126cde09a8aae18e77e191eb40d9425eb7272f735",
+      "contract.acab": "42caf8f18dd2c6863bf2f448ff79b60249c0b9598fbf6fccf80d0a866249c371",
+      "contract.descriptor": "41d8840da3c1c33b6893b48490a413bf94b48f6a3212295610b46af8e6bf39b2"
+    },
+    "receiver": {
+      "contract.wasm": "b28655d44d973df8f2b72eb669692af80e183594a355c39e2790003c8cba2052",
+      "contract.acab": "c85279f8d94fe906c693cebbcb602eeafaed194c0d74eb8b86b5920e62da265e",
+      "contract.descriptor": "f822eedb860c87996d503d97701870fc15d83041b72996de72eee8274bd798db"
+    }
+  },
+  "maximum_configuration_fixture": {
+    "members": 5,
+    "distinct_vendors": 8,
+    "full_wallet_bindings": 13,
+    "synthetic_unexecuted_bindings": 10,
+    "note": "Only the original three stand signing identities execute; additional configured roles test maximum decoding/validation work and do not claim independent signed actions."
+  }
+}

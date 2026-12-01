@@ -1,0 +1,7 @@
+{
+  "address": "bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127:bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127",
+  "name": "wallet.callback",
+  "exit_code": 0,
+  "stdout": "[\n  {\n    \"chain_order\": \"76b0e4d0c0067000000000000000000000000000000000000000000000000000000000000000000004cf87100\",\n    \"time\": 1796099340,\n    \"kind\": \"EXTERNAL\",\n    \"event_name\": \"wallet.callback\",\n    \"event_class\": \"11220642207492267559\",\n    \"src_dapp_id\": \"bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127\",\n    \"src_account\": \"bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127\",\n    \"topics\": [\n      \"7ee2f1cda78fb21777e810127f6e8e186d43f0a6b38e33439bf066786d973a36\"\n    ],\n    \"fields\": [\n      {\n        \"name\": \"extra\",\n        \"type\": \"data\",\n        \"value\": \"020000009f860100000000000000000000000000\"\n      },\n      {\n        \"name\": \"status_code\",\n        \"type\": \"u64\",\n        \"value\": \"0\"\n      }\n    ]\n  }\n]\n",
+  "stderr": ""
+}

@@ -1,0 +1,7 @@
+{
+  "address": "a49c66be280b8fe7a13e9a42df096c696fc16c7539eeda37533214db33ae0574:abd86ff873081508d80238e16259237290734da26ab40d864e00fd80bc631238",
+  "name": "amm.params_changed",
+  "exit_code": 0,
+  "stdout": "[\n  {\n    \"chain_order\": \"76b0dfba90067000000000000000000000000000000000000000000000000000000000000000000004c01fd00\",\n    \"time\": 1796078505,\n    \"kind\": \"EXTERNAL\",\n    \"event_name\": \"amm.params_changed\",\n    \"event_class\": \"7617186821251650928\",\n    \"src_dapp_id\": \"a49c66be280b8fe7a13e9a42df096c696fc16c7539eeda37533214db33ae0574\",\n    \"src_account\": \"abd86ff873081508d80238e16259237290734da26ab40d864e00fd80bc631238\",\n    \"topics\": [\n      \"d991342ebfe94a19524fcf821eac422e694733d45dec75c68c2fdc5d78bbe9b0\"\n    ],\n    \"fields\": [\n      {\n        \"name\": \"fee_bps\",\n        \"type\": \"u64\",\n        \"value\": \"31\"\n      },\n      {\n        \"name\": \"paused\",\n        \"type\": \"u64\",\n        \"value\": \"1\"\n      },\n      {\n        \"name\": \"protocol_bps\",\n        \"type\": \"u64\",\n        \"value\": \"5\"\n      }\n    ]\n  }\n]\n",
+  "stderr": ""
+}

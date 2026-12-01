@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "final": {
+    "threshold": 2,
+    "frozen": 0,
+    "delay": 60,
+    "ops": 78,
+    "next_id": 20,
+    "owners": [
+      "5e78ef466151f0afdeba3b4d188483bfddb1f6236588c1ee1b5fa9f84d1d1cef",
+      "13f6363a163a6e30424046291013e68e888186efc02be98e3081d53eaf540a1f",
+      "9f5588fc9799be5fdba5b9d3fd1695d4ff8a1d38a39d0d0c89f67360b206323b",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "balances": {
+      "2": 880000,
+      "7": 977199,
+      "9": 499993
+    },
+    "policies": {
+      "7": {
+        "secs": 600,
+        "fast": 5000,
+        "limit": 20000,
+        "start": 1800001404,
+        "spent": 3000
+      }
+    },
+    "proposals": [],
+    "pending": 0
+  },
+  "fuel_reserve_needed_shells": [],
+  "events_seen": [
+    "msig.approved",
+    "msig.cancelled",
+    "msig.created",
+    "msig.delay_changed",
+    "msig.deposited",
+    "msig.frozen",
+    "msig.owner_added",
+    "msig.owner_removed",
+    "msig.policy_set",
+    "msig.proposed",
+    "msig.queued",
+    "msig.revoked",
+    "msig.threshold_changed",
+    "msig.transfer_failed",
+    "msig.transfer_pending",
+    "msig.transfer_settled",
+    "msig.unfrozen"
+  ],
+  "replay": {
+    "accepted_input_count": 247,
+    "account_state_root": "049ebdd9003314bea39f1b6d7b8008007ff28ea4b6da5c657fc0838211829ba6",
+    "command": "replay",
+    "cumulative_fee_shells": "61696130",
+    "receipt_count": 247,
+    "registry_root": "46e951c45c6450d1346e4391be3c017061bc9fc78cfd172e0da90449b8be5a16",
+    "status": "ok"
+  },
+  "sdk_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+  "execution": "actual local-stand WASM; not Shellnet",
+  "measured_memory_peaks_by_code": {
+    "747be9bb7cb236e576f86ac37f6df9b3b010d204af4ce6e80f4a6a6d111ea659": 196608,
+    "f08581833233316670770feee8e0c5f9eaccabcba160b3217b77adfb96e21ea9": 196608
+  },
+  "evidence_sha256": "8f485e5269cae6e277c873fc935773cc90260370413331dc48d2cb46971ea24c"
+}

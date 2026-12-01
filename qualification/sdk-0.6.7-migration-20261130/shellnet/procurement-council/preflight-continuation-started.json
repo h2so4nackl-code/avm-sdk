@@ -1,0 +1,5 @@
+{
+  "reason": "Absent account is valid fresh destination; no previous submit, only quote and account GET. Same three existing protected task keys and quoted address retained.",
+  "network": "Shellnet",
+  "no_external_retry": true
+}

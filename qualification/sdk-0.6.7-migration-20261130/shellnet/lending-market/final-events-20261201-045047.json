@@ -1,0 +1,7 @@
+{
+  "address": "ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8:ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8",
+  "name": "lend.price",
+  "exit_code": 0,
+  "stdout": "[\n  {\n    \"chain_order\": \"76b0df75d0067000000000000000000000000000000000000000000000000000000000000000000004bf4f900\",\n    \"time\": 1796077405,\n    \"kind\": \"EXTERNAL\",\n    \"event_name\": \"lend.price\",\n    \"event_class\": \"10584927390160995185\",\n    \"src_dapp_id\": \"ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8\",\n    \"src_account\": \"ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8\",\n    \"topics\": [\n      \"d991342ebfe94a19524fcf821eac422e694733d45dec75c68c2fdc5d78bbe9b0\"\n    ],\n    \"fields\": [\n      {\n        \"name\": \"price\",\n        \"type\": \"u128\",\n        \"value\": \"2000000000000000000\"\n      },\n      {\n        \"name\": \"ts\",\n        \"type\": \"u64\",\n        \"value\": \"1796077405\"\n      }\n    ]\n  }\n]\n",
+  "stderr": ""
+}

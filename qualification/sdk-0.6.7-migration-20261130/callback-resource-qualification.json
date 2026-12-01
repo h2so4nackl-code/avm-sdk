@@ -1,0 +1,32 @@
+[
+  {
+    "project": "procurement-council",
+    "capacity_evidence": "procurement-final-maximum.json",
+    "successful_callback_count": 64,
+    "maximum_observed_callback_fuel": 953121,
+    "fixed_callback_fuel_cap": 1000000,
+    "fuel_margin_excludes_memory_payment": 46879,
+    "measured_memory_peaks_by_code": {
+      "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009": 196608,
+      "cddbb15ad6284c54ffd64a1098beeed18b30ad0446b94f69edeea4ff19dc9943": 196608
+    },
+    "rejected_memory_growths": 0,
+    "callback_classification": "Repeated application destination within the known payout/callback pipeline; these scenarios contain no ordinary self calls. Final accounting/receipt assertions prove commits.",
+    "scope": "Measured fixed-profile scenarios; not an exhaustive proof for every numeric parameter or network profile."
+  },
+  {
+    "project": "subscription-hub",
+    "capacity_evidence": "subscription-hub-optimized-capacity.json",
+    "successful_callback_count": 128,
+    "maximum_observed_callback_fuel": 906216,
+    "fixed_callback_fuel_cap": 1000000,
+    "fuel_margin_excludes_memory_payment": 93784,
+    "measured_memory_peaks_by_code": {
+      "5b66dfd8d17ef2420a1c44740a024d86dffe99f616348185d44d9fd3fe408c66": 196608,
+      "4c07cc967e5a7c88451fcd6accfead91eaf87f73066cee545e91d999039f26c2": 196608
+    },
+    "rejected_memory_growths": 0,
+    "callback_classification": "Repeated application destination within the known payout/callback pipeline; these scenarios contain no ordinary self calls. Final accounting/receipt assertions prove commits.",
+    "scope": "Measured fixed-profile scenarios; not an exhaustive proof for every numeric parameter or network profile."
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "project": "bounty-escrow",
+    "contract": "escrow",
+    "exit_code": 0,
+    "log": "bounty-escrow-final-build-escrow.log",
+    "artifacts": {
+      "contract.wasm": "b7a97756b78394692ce8b53849ce48f423e26db91536f4dd093a6bbb9e35382c",
+      "contract.acab": "ea910be2a6dc55939e9d29522af04d790e5edaa2c11d896aeea77bb90c93a4ec",
+      "contract.descriptor": "b8f3ae8dd72593ebf32826f418a43484356e47f0900199ea4aabc42f01cd350e"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "bounty-escrow",
+    "contract": "receiver",
+    "exit_code": 0,
+    "log": "bounty-escrow-final-build-receiver.log",
+    "artifacts": {
+      "contract.wasm": "ebe456f84cfc45724256d562b9962d79593e7e7ad4100ac0a3b70643ce11d6bc",
+      "contract.acab": "21048af2458b3f8361543c8c48d363ec02097ade75c6315f7e2b4af214737bfe",
+      "contract.descriptor": "6604e77d0e7b731b8a8789ecd8a8f899facbefc21254c5f3c7fd6eb50076feca"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "revenue-hub",
+    "contract": "vault",
+    "exit_code": 0,
+    "log": "revenue-hub-final-build-vault.log",
+    "artifacts": {
+      "contract.wasm": "f9bc66af5d1977ed1f68ccab4154c1d812ed55aeb37a3cfbe5f859716d0ad569",
+      "contract.acab": "23b843cd571b45363c0de0d4b361bae4fdd646fa52d5132d832345863a944a97",
+      "contract.descriptor": "eb38d02d401452eaca135769d1ceb9ea2006a0adca57ae14103047eaf116b6a3"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "revenue-hub",
+    "contract": "receiver",
+    "exit_code": 0,
+    "log": "revenue-hub-final-build-receiver.log",
+    "artifacts": {
+      "contract.wasm": "3760bf4fd0aeeeb02c704088bbc261f95595f15b606546175ac5017f78f3d805",
+      "contract.acab": "326d48918b96a1707b97426a6fa8c36d1d7a9c5ba2885bb24176345b01260566",
+      "contract.descriptor": "325b0ea89c523d3b999938bce4ef252a0140d33cf15e8eea38f568d57d7fb565"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "revenue-hub",
+    "contract": "audit",
+    "exit_code": 0,
+    "log": "revenue-hub-final-build-audit.log",
+    "artifacts": {
+      "contract.wasm": "3e70850c36440d9b9d6111fd9f5a668193c1d5c752c806ca0b6c35d22d10b843",
+      "contract.acab": "524be6b12803437ba44f988d3c5d8fc57f6ec9c6a0e81ce7291985b9628fd84f",
+      "contract.descriptor": "700f00d487f89dd154c623e3302aefec67fa0db4f0af77599e1fbfd3454d34eb"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "vesting-streams",
+    "contract": "receiver",
+    "exit_code": 0,
+    "log": "vesting-streams-final-build-receiver.log",
+    "artifacts": {
+      "contract.wasm": "fb22792467489cfbf5db22120b9745af79e6fdf3ccf63911ca6ba19915863678",
+      "contract.acab": "6c3ded56271ea6a0ec31f69d8bd947cf98a05b3b36c58d71fa92de4e251e1182",
+      "contract.descriptor": "fd60943d4fd7e8500b27de722d70b425dac1bb29c42919c47984d85650360109"
+    },
+    "wasm_matches_guest_tested_artifact": true,
+    "guest_validation": [
+      "vesting-final-cli.json"
+    ]
+  },
+  {
+    "project": "procurement-council",
+    "contract": "receiver",
+    "exit_code": 0,
+    "log": "procurement-council-final-build-receiver.log",
+    "artifacts": {
+      "contract.wasm": "b28655d44d973df8f2b72eb669692af80e183594a355c39e2790003c8cba2052",
+      "contract.acab": "c85279f8d94fe906c693cebbcb602eeafaed194c0d74eb8b86b5920e62da265e",
+      "contract.descriptor": "f822eedb860c87996d503d97701870fc15d83041b72996de72eee8274bd798db"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "subscription-hub",
+    "contract": "receiver",
+    "exit_code": 0,
+    "log": "subscription-hub-final-build-receiver.log",
+    "artifacts": {
+      "contract.wasm": "e677b95d79285381ab114e90b03826950569a6cf80036f7e07d8ce3181effd48",
+      "contract.acab": "6a172d4cd6f402f96adef33d4efff739004f3067e6722c85d4fc1a8bc44763ca",
+      "contract.descriptor": "5fc696268a843bfe675b5b57bd1d5d93d30d2b9b811674f746fdab7a53e6bc2b"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "lending-market",
+    "contract": "lending",
+    "exit_code": 0,
+    "log": "lending-market-final-build-lending.log",
+    "artifacts": {
+      "contract.wasm": "ac58a432e28ae59674d47489fc938a4c4388d523daae74c51fcac25a762da731",
+      "contract.acab": "564cf4c072dcb74e20b6f9e5af267736344fb8bc71d9bd311f0b99358e3b467f",
+      "contract.descriptor": "c2e98bdbac04ca6ff45aaac8ff95228e51eb28ee55af6441d78a51d512752c5c"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "lending-market",
+    "contract": "payee",
+    "exit_code": 0,
+    "log": "lending-market-final-build-payee.log",
+    "artifacts": {
+      "contract.wasm": "95d49c01b13238f0173825ce057fc9db98909c56b879396c3e0b4268f1be9baa",
+      "contract.acab": "ece21bd4f0200bf0a7e5bbaed533b29b9af976c894367c1bede5aa07b0205dec",
+      "contract.descriptor": "0587cb6da5d72d4e1e6f849d5a9eaeb17d591e887948f7f0d54a05507955413f"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "vault-amm",
+    "contract": "amm",
+    "exit_code": 0,
+    "log": "vault-amm-final-build-amm.log",
+    "artifacts": {
+      "contract.wasm": "57c591f653b562041c6333acd6a209ad6a8c2f552f6ca257b631af75ab78c982",
+      "contract.acab": "5969c043e2d8340aa51f55a8451966dfde3aef15b1889f742677d90e225d903b",
+      "contract.descriptor": "cffe9e66bf0417427fdaf456b7a0679dd10e89cb59781f7d37c709ecc1b4a723"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "vault-amm",
+    "contract": "receiver",
+    "exit_code": 0,
+    "log": "vault-amm-final-build-receiver.log",
+    "artifacts": {
+      "contract.wasm": "1ae2aee9eba88d80063198f7fd15fa2049235ea6bc1b6991fd430b98de37cd9e",
+      "contract.acab": "989268b927fa604beb07fa307b0fcc5eafca4b5afc829afeb31f3b4e0ed7e696",
+      "contract.descriptor": "6f34aa3be1dd9ac7c7fde37a94a2e79726f94502312d7bdd2d160a14ec157092"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "multisig-treasury",
+    "contract": "treasury",
+    "exit_code": 0,
+    "log": "multisig-treasury-final-build-treasury.log",
+    "artifacts": {
+      "contract.wasm": "9c218e3a7793b129f4e8ec5a8db951ee327cb8df3f874b1006041d618e9158dc",
+      "contract.acab": "c4de9314e176d6aaec3ff53f5811f875c715997ffb4942131fcbb4f302ccb57a",
+      "contract.descriptor": "465764c231722010f3fc8e01c78d184d24a3bfe6fdb56b08bac8ead109552ff2"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "multisig-treasury",
+    "contract": "payee",
+    "exit_code": 0,
+    "log": "multisig-treasury-final-build-payee.log",
+    "artifacts": {
+      "contract.wasm": "54e7ab7d52cbcd612d16ca85f7f3a2f990143a638b40c6d4af4f2fca370b1ec3",
+      "contract.acab": "fe53ca44e449fb567359115ef56f0af8accbeb866370d168445444781915518d",
+      "contract.descriptor": "d25c85079b632b4b90e0fc5ec5a38e34243419a55805d78622044d37c195d99b"
+    },
+    "wasm_matches_guest_tested_artifact": true
+  },
+  {
+    "project": "subscription-hub",
+    "contract": "hub",
+    "exit_code": 0,
+    "log": "subscription-hub-callback-optimized-build.log",
+    "artifacts": {
+      "contract.wasm": "b349aeef862722cd35bf3f0d342f1f290023545170b4d517c70843d902e55561",
+      "contract.acab": "787ee83137bf52f686ab64ffe8794ac23c54122ab832df6ffd1456dcb949d155",
+      "contract.descriptor": "5de69ae3bec3d6aff50d03179dff4e41d60d6a381891bf946c261d75f13bb4f5"
+    },
+    "wasm_matches_guest_tested_artifact": true,
+    "guest_validation": [
+      "subscription-hub-optimized-cli.json",
+      "subscription-hub-optimized-capacity.json"
+    ]
+  },
+  {
+    "project": "procurement-council",
+    "contract": "council",
+    "exit_code": 0,
+    "log": "procurement-council-callback-optimized-build.log",
+    "artifacts": {
+      "contract.wasm": "70585f12d202105b8b124ba126cde09a8aae18e77e191eb40d9425eb7272f735",
+      "contract.acab": "42caf8f18dd2c6863bf2f448ff79b60249c0b9598fbf6fccf80d0a866249c371",
+      "contract.descriptor": "41d8840da3c1c33b6893b48490a413bf94b48f6a3212295610b46af8e6bf39b2"
+    },
+    "wasm_matches_guest_tested_artifact": true,
+    "guest_validation": [
+      "procurement-final-cli.json",
+      "procurement-final-maximum.json"
+    ]
+  },
+  {
+    "project": "vesting-streams",
+    "contract": "vesting",
+    "exit_code": 0,
+    "log": "vesting-streams-callback-optimized-build.log",
+    "artifacts": {
+      "contract.wasm": "cf4490d498318c3530a4579c2106b2fbc76114cdcadf95ac14c8fa3d6a8e91e5",
+      "contract.acab": "07d677881274e86aff0f62ef84a1cc73cbf00769ea637a9b6bc0c052fe13f7a6",
+      "contract.descriptor": "c6f611765470f2326968f972c1bdd767507c5232654cf2dc91d33d94c9abd83b"
+    },
+    "wasm_matches_guest_tested_artifact": true,
+    "guest_validation": [
+      "vesting-final-cli.json"
+    ]
+  }
+]

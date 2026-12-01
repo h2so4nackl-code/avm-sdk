@@ -1,0 +1,48 @@
+{
+  "status": "APPLICATION_OPERATIONS_CONFIRMED",
+  "network": "Shellnet",
+  "address": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac:93f242cf34d8cb04cfabc71d1b82c0b526589cfe75d300d516569cb7d9fd3baf",
+  "factory": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac:7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac",
+  "code_hash": "747be9bb7cb236e576f86ac37f6df9b3b010d204af4ce6e80f4a6a6d111ea659",
+  "operations": [
+    "deposit 1,000,000 free test SHELL as fee reserve, not payout principal",
+    "freeze",
+    "UNFREEZE proposal",
+    "second independent wallet approval",
+    "real 60-second timelock",
+    "execution and unfrozen state"
+  ],
+  "before_sha256": "b7ddcfc733b40d109c52d627d5859b963c0ce9ddb4ed5bae09c13b376ce602a1",
+  "after_sha256": "d9ecfdaba0d6469956687a828838cea63b70c2320e91931d46ca55df018b36c2",
+  "final_balances": {
+    "2": "100352873"
+  },
+  "events": [
+    {
+      "chain_order": "76b0e51b80067000000000000000000000000000000000000000000000000000000000000000000004d069600",
+      "time": 1796100536,
+      "kind": "EXTERNAL",
+      "event_name": "msig.unfrozen",
+      "event_class": "13661641438100065713",
+      "src_dapp_id": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac",
+      "src_account": "93f242cf34d8cb04cfabc71d1b82c0b526589cfe75d300d516569cb7d9fd3baf",
+      "topics": [
+        "eff8adaf0e68fd60e69b63a5c4623285d638c64dfccdaa3590008baa4f92a4ca"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "u64",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "financial_scenario_demonstrated": false,
+  "remaining_blocker": "No documented public Shellnet funding route for the configured non-SHELL principal assets",
+  "artifact_sha256": {
+    "contract.acab": "c4de9314e176d6aaec3ff53f5811f875c715997ffb4942131fcbb4f302ccb57a",
+    "contract.descriptor": "465764c231722010f3fc8e01c78d184d24a3bfe6fdb56b08bac8ead109552ff2",
+    "contract.wasm": "9c218e3a7793b129f4e8ec5a8db951ee327cb8df3f874b1006041d618e9158dc"
+  }
+}

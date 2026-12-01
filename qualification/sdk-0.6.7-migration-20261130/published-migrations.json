@@ -1,0 +1,58 @@
+[
+  {
+    "project": "bounty-escrow",
+    "branch": "migration/sdk067-shellnet-20261130",
+    "commit": "9c3c127e3a9f83e506f6e4f0a0d67d4efbdfc3dc",
+    "remote": "https://github.com/h2so4nackl-code/avm-bounty-escrow.git",
+    "verified_remote_commit": "9c3c127e3a9f83e506f6e4f0a0d67d4efbdfc3dc"
+  },
+  {
+    "project": "revenue-hub",
+    "branch": "migration/sdk067-shellnet-20261130",
+    "commit": "781127a4f40ad621d5bd87d3e82f731f49721466",
+    "remote": "https://github.com/h2so4nackl-code/avm-revenue-hub.git",
+    "verified_remote_commit": "781127a4f40ad621d5bd87d3e82f731f49721466"
+  },
+  {
+    "project": "vesting-streams",
+    "branch": "migration/sdk067-shellnet-20261130",
+    "commit": "e416c58372a3b2146f2101ad3b0b069f91d6aade",
+    "remote": "https://github.com/h2so4nackl-code/avm-vesting-streams.git",
+    "verified_remote_commit": "e416c58372a3b2146f2101ad3b0b069f91d6aade"
+  },
+  {
+    "project": "procurement-council",
+    "branch": "migration/sdk067-shellnet-20261130",
+    "commit": "afee96510b558e38ed7c18da6885c625325367c3",
+    "remote": "https://github.com/h2so4nackl-code/avm-procurement-council.git",
+    "verified_remote_commit": "afee96510b558e38ed7c18da6885c625325367c3"
+  },
+  {
+    "project": "subscription-hub",
+    "branch": "migration/sdk067-shellnet-20261130",
+    "commit": "339ba163ea9cb7643f6271f1d4c6ae1abd3f512b",
+    "remote": "https://github.com/h2so4nackl-code/avm-subscription-hub.git",
+    "verified_remote_commit": "339ba163ea9cb7643f6271f1d4c6ae1abd3f512b"
+  },
+  {
+    "project": "vault-amm",
+    "branch": "migration/sdk067-shellnet-20261130-vault-amm",
+    "commit": "e243b4d5acc11d01ee3c4787a8b82204a97f9851",
+    "remote": "https://github.com/h2so4nackl-code/avm-sdk.git",
+    "verified_remote_commit": "e243b4d5acc11d01ee3c4787a8b82204a97f9851"
+  },
+  {
+    "project": "multisig-treasury",
+    "branch": "migration/sdk067-shellnet-20261130-multisig-treasury",
+    "commit": "5166bd248e5e2d47876045eba04fbb9ea6603f32",
+    "remote": "https://github.com/h2so4nackl-code/avm-sdk.git",
+    "verified_remote_commit": "5166bd248e5e2d47876045eba04fbb9ea6603f32"
+  },
+  {
+    "project": "lending-market",
+    "branch": "migration/sdk067-shellnet-20261130-lending-market",
+    "commit": "e379652e8b2cfcbbabd8b05e756b4a0f9e86a1d8",
+    "remote": "https://github.com/h2so4nackl-code/avm-sdk.git",
+    "verified_remote_commit": "e379652e8b2cfcbbabd8b05e756b4a0f9e86a1d8"
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "final": {
+    "reserve": [
+      515443,
+      485065
+    ],
+    "fees": [
+      0,
+      0
+    ],
+    "lp_total": 500000,
+    "last_ts": 1800001031,
+    "cumulative": [
+      18572825341232785121188,
+      19324251932271719871456
+    ],
+    "ops": 36,
+    "seq": 13,
+    "receipts": 13,
+    "accounts": {
+      "740ae91bb551fc55b30e81aea74e2aa787562d8751258c7f20ec999bdf94a773": [
+        [
+          594557,
+          505064
+        ],
+        499000
+      ]
+    },
+    "pending": 0
+  },
+  "fuel_reserve_needed_shells": [],
+  "replay": {
+    "accepted_input_count": 121,
+    "account_state_root": "852c360ad92ca8e6c202e7ab45f7ff87b7b568bc44fa23dacf5bc423d73a2174",
+    "command": "replay",
+    "cumulative_fee_shells": "24565910",
+    "receipt_count": 121,
+    "registry_root": "5c405665c92db2e98e1d92967aee1cbfc8bb001ba6b07400985ba7ededa86543",
+    "status": "ok"
+  },
+  "sdk_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+  "execution": "actual local-stand WASM; not Shellnet",
+  "measured_memory_peaks_by_code": {
+    "635238c60362700358a93955a8bba742386bb3e4cda01a4bd0d39210720ea835": 196608,
+    "8ed6f229658d4a2a56180b3d092a999582eba5c94cab4852a73262f5a3359aac": 196608
+  },
+  "evidence_sha256": "d4a8e61e9d194190442c3d3bbed77660537226039242bb33547d38451aa1af37"
+}

@@ -1,0 +1,8 @@
+{
+  "address": "4587717e1829d162fe18ce9620e44e329acb44fcf732a6f77e32fa573f8ce34c:a532cf11c69deee8a7f127f6148812fb851f74737fe8273396571e2d887af24f",
+  "factory": "4587717e1829d162fe18ce9620e44e329acb44fcf732a6f77e32fa573f8ce34c:4587717e1829d162fe18ce9620e44e329acb44fcf732a6f77e32fa573f8ce34c",
+  "co_wallet": "11bfd5f4f1a1949ee31bd28ecfcf84a42d89e8c0f684ea592ffb969bd62406cf:11bfd5f4f1a1949ee31bd28ecfcf84a42d89e8c0f684ea592ffb969bd62406cf",
+  "code_hash": "19dfc13cf19773fc31739e42cd3edce9dfa9a0add2c026d1208ad094591fff93",
+  "economic_currency": 0,
+  "principal_funding": "not attempted; no documented Shellnet currency-0 minter"
+}

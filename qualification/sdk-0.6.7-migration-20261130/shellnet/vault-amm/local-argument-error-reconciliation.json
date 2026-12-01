@@ -1,0 +1,8 @@
+{
+  "old_receipt": "set-parameters-once.json",
+  "classification": "local ACAB method resolution failed; no submitted message hash or outcome was produced",
+  "old_name": "amm.set_params",
+  "correct_name": "vault.amm.set_params",
+  "readback_parameters_hex": "1e000000",
+  "scope": "one correctly named request on the existing app; no deploy, mint or automatic retry"
+}

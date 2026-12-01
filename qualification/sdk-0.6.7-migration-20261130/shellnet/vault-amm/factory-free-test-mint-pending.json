@@ -1,0 +1,32 @@
+{
+  "at": "2026-11-30T22:35:30.744212+00:00",
+  "command": [
+    "/root/h2so4-sdk067-build-20261130/sdk/bin/avm-local-stand",
+    "network-call",
+    "--endpoint",
+    "http://94.156.178.12:8602",
+    "--bm-endpoint",
+    "http://shellnet.ackinacki.org:80",
+    "--wasmtime-profile",
+    "/mnt/f/H2SO4/avm-sdk067-shellnet-20261130/sdk/avm-sdk-linux-x86_64/profiles/wasmtime-release-profile.v1",
+    "--key",
+    "<private dedicated test key>",
+    "--address",
+    "51f87c509122d9596d67f96e05f84bfdeb506ffa7cd70426a2d9109be3409896:51f87c509122d9596d67f96e05f84bfdeb506ffa7cd70426a2d9109be3409896",
+    "--acab",
+    "/mnt/f/H2SO4/avm-sdk067-shellnet-20261130/sdk/avm-sdk-linux-x86_64/examples/wallet/shellnet-shell-minter.acab",
+    "--method",
+    "shellnet.mint",
+    "--args-json",
+    "{\"destination\": \"a49c66be280b8fe7a13e9a42df096c696fc16c7539eeda37533214db33ae0574:a49c66be280b8fe7a13e9a42df096c696fc16c7539eeda37533214db33ae0574\", \"amount\": 10000000, \"fuel_fee_shells\": 1, \"method_id\": 6078889363790058313}",
+    "--fuel-fee-shells",
+    "100000",
+    "--nonce",
+    "1796078130724",
+    "--created-at",
+    "1796078130",
+    "--expire-at",
+    "1796078430"
+  ],
+  "no_automatic_retry": true
+}

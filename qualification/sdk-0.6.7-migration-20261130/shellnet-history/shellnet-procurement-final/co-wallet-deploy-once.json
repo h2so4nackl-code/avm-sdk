@@ -1,0 +1,25 @@
+{
+  "exit_code": 0,
+  "result": {
+    "address": "11bfd5f4f1a1949ee31bd28ecfcf84a42d89e8c0f684ea592ffb969bd62406cf:11bfd5f4f1a1949ee31bd28ecfcf84a42d89e8c0f684ea592ffb969bd62406cf",
+    "code_hash": "19dfc13cf19773fc31739e42cd3edce9dfa9a0add2c026d1208ad094591fff93",
+    "command": "network-deploy",
+    "confirmation": {
+      "reads": 2,
+      "status": "desired_state_active"
+    },
+    "expire_at": 1796095549,
+    "message_hash": "f7895d72c3ff285b019d15e727ebf60a390cd798497a40a8c09059251bae907a",
+    "outcome": {
+      "error": null,
+      "http_status": 200,
+      "message_hash": "f7895d72c3ff285b019d15e727ebf60a390cd798497a40a8c09059251bae907a",
+      "polls": 2,
+      "posts": 1,
+      "status": "consumed",
+      "url": "http://94.156.178.12:8602/v2/avm/messages"
+    },
+    "package_id": "38aec54c9165e4da3d9409d3ce8236c0c3825abde6ac16a919e6acbf0c26bb2e",
+    "selected_code_id": "79a59634a68513995777e60b9033b397a843fc3534fe5cfde1d301cf163ef8b8"
+  }
+}
