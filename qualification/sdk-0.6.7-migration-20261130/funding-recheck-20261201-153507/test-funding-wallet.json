@@ -1,0 +1,27 @@
+{
+  "name": "test-funding-wallet",
+  "address": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150:754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+  "at_utc": "2026-12-01T15:35:09.856874+00:00",
+  "operation": "GET account via pinned official SDK reader; no authentication or submit",
+  "account": {
+    "state": "active",
+    "account_hash": "237910daa7d7c92fc5c746016f3aa138c835d61435531992ce12f7807e03217a",
+    "account_id": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+    "balances": {
+      "2": "99678219"
+    },
+    "code_hash": "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009",
+    "last_trans_lt": 1712795,
+    "storage_bytes": 6251,
+    "storage_last_paid": 1796099319,
+    "storage_due_payment": null,
+    "data_bytes": 6192,
+    "data_sha256": "e7a0b9aca130fe0fb1dc2cbace58179b4736bc467e66109c6fff36e2e1e5171f"
+  },
+  "required_asset_balances": {
+    "0": "0",
+    "1": "0",
+    "7": "0",
+    "9": "0"
+  }
+}

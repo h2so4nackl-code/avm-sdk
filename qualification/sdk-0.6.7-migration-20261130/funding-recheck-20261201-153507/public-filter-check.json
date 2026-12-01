@@ -1,0 +1,29 @@
+{
+  "at_utc": "2026-12-01T15:46:17.915203+00:00",
+  "scope": "Only this dated funding recheck plus three aggregate reports; previous full public scan retained in commit 526a754f97972ae48b619af3260eaba5b823ee71",
+  "files_checked_this_update": 18,
+  "paths": [
+    "qualification/sdk-0.6.7-migration-20261130/README.md",
+    "qualification/sdk-0.6.7-migration-20261130/matrix.json",
+    "qualification/sdk-0.6.7-migration-20261130/shellnet-test-asset-request.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/co-wallet-credit-correction.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/fixture-principal-budget.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/lending.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/multisig-treasury.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/official-source-recheck.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/old-co-wallet-unconfirmed-mint.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/procurement.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/reconcile-test-credit-readonly.py",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/REPORT.md",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/subscription-hub.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/summary.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/system-NACKL-minter.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/system-SHELL-minter.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/test-funding-wallet.json",
+    "qualification/sdk-0.6.7-migration-20261130/funding-recheck-20261201-153507/vault-amm.json"
+  ],
+  "exact_task_private_seed_matches": 0,
+  "private_files_included": false,
+  "original_public_history_preserved": true,
+  "on_chain_submissions": 0
+}

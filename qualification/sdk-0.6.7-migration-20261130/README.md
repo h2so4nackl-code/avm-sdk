@@ -63,7 +63,7 @@ The SDK-documented Shellnet node is `http://94.156.178.12:8602`; optional BM att
 
 Full settlement needs official free Shellnet NACKL/ECC0/ECC7/ECC9 funding and denomination confirmation. The official SDK docs expose a permissionless SHELL ECC2 minter, but NACKL ECC1 is owner-only and no public ECC0/7/9 route was demonstrated. Local stand synthetic currencies do not establish live assets. Do not send real funds.
 
-Earlier second-wallet calls were rejected with `the external buys no execution fuel` despite nominal balances. Accrued rent is a hypothesis, not a demonstrated root cause or proof that a top-up will solve it. A later old-wallet mint has outer consumed status but no recipient credit confirmed; it is retained and never automatically repeated.
+Earlier second-wallet calls were rejected with `the external buys no execution fuel` despite nominal balances. Accrued rent is a hypothesis, not a demonstrated root cause or proof that a top-up will solve it. Correction (2026-12-01): saved snapshots already confirm a net old-wallet credit of 117,078,736 raw ECC2 units. The requested gross amount and deductions are not independently reconciled; the difference exactly matches a conditional local-rent model. See [the dated funding recheck](funding-recheck-20261201-153507/REPORT.md). No mint was repeated.
 
 New successful fresh operations, if present in matrix.json, do not retroactively resolve old attempts. A quote-address result includes a computed message hash but the documented flag sends nothing; preflight reconciliation records the automatic-review rejection and the evidence used before continuation.
 
@@ -77,3 +77,7 @@ All references are pinned to SDK commit 6adc85f1ff3764e5735e14426f5ffd2b21a8deb2
 - https://github.com/gosh-sh/avm-sdk/blob/6adc85f1ff3764e5735e14426f5ffd2b21a8deb2/docs/contract-deploy.md
 - https://github.com/gosh-sh/avm-sdk/blob/6adc85f1ff3764e5735e14426f5ffd2b21a8deb2/docs/runtime-limits.md
 - https://github.com/gosh-sh/avm-sdk/blob/6adc85f1ff3764e5735e14426f5ffd2b21a8deb2/docs/statuses-and-errors.md
+
+## Latest funding recheck
+
+[2026-12-01 live funding check and credit-report correction](funding-recheck-20261201-153507/REPORT.md): nine accounts read; five final applications Active; no dedicated account funded in ECC0/1/7/9. Full financial qualification remains blocked.

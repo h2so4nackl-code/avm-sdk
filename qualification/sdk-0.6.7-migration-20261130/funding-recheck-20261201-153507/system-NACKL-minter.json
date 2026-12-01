@@ -1,0 +1,28 @@
+{
+  "name": "system-NACKL-minter",
+  "address": "0c645e8bb3606e494feaabc3c5b185afd572c0b60936030477fcc84cf5d2f812:0c645e8bb3606e494feaabc3c5b185afd572c0b60936030477fcc84cf5d2f812",
+  "at_utc": "2026-12-01T15:35:10.082390+00:00",
+  "operation": "GET account via pinned official SDK reader; no authentication or submit",
+  "account": {
+    "state": "active",
+    "account_hash": "bc0191aac16a84ebe59c86d9fcc100fbd467d8479e17548c3baae88db7fd3597",
+    "account_id": "0c645e8bb3606e494feaabc3c5b185afd572c0b60936030477fcc84cf5d2f812",
+    "balances": {
+      "1": "330000",
+      "2": "389831756988"
+    },
+    "code_hash": "4e35d35167d801023b1cfd6a5653a237ce75f0a2cf4d8e9546fb77192f0ed185",
+    "last_trans_lt": 1414571,
+    "storage_bytes": 176,
+    "storage_last_paid": 1796050487,
+    "storage_due_payment": null,
+    "data_bytes": 97,
+    "data_sha256": "fd2bd666d1e6cb47c90abfc3bb9412b6f163b8b58886efff50531876fde8c560"
+  },
+  "required_asset_balances": {
+    "0": "0",
+    "1": "330000",
+    "7": "0",
+    "9": "0"
+  }
+}

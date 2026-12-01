@@ -1,0 +1,29 @@
+{
+  "name": "multisig-treasury",
+  "address": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac:93f242cf34d8cb04cfabc71d1b82c0b526589cfe75d300d516569cb7d9fd3baf",
+  "expected_code_hash": "747be9bb7cb236e576f86ac37f6df9b3b010d204af4ce6e80f4a6a6d111ea659",
+  "at_utc": "2026-12-01T15:35:09.808594+00:00",
+  "operation": "GET account via pinned official SDK reader; no authentication or submit",
+  "account": {
+    "state": "active",
+    "account_hash": "797789af0f354d98aba66251b496b4fc88ebd7c0659573796a3d271469d3cda8",
+    "account_id": "93f242cf34d8cb04cfabc71d1b82c0b526589cfe75d300d516569cb7d9fd3baf",
+    "balances": {
+      "2": "100352873"
+    },
+    "code_hash": "747be9bb7cb236e576f86ac37f6df9b3b010d204af4ce6e80f4a6a6d111ea659",
+    "last_trans_lt": 1720242,
+    "storage_bytes": 9515,
+    "storage_last_paid": 1796100536,
+    "storage_due_payment": null,
+    "data_bytes": 9456,
+    "data_sha256": "07e59a8555ab872d28ec8e27c0d28a5a07b6193ab52990abc40164aeffaa9e6e"
+  },
+  "required_asset_balances": {
+    "0": "0",
+    "1": "0",
+    "7": "0",
+    "9": "0"
+  },
+  "matches_expected_code": true
+}

@@ -1,0 +1,29 @@
+{
+  "name": "subscription-hub",
+  "address": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f:9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+  "expected_code_hash": "5b66dfd8d17ef2420a1c44740a024d86dffe99f616348185d44d9fd3fe408c66",
+  "at_utc": "2026-12-01T15:35:09.845482+00:00",
+  "operation": "GET account via pinned official SDK reader; no authentication or submit",
+  "account": {
+    "state": "active",
+    "account_hash": "6ee32bde125f808d1206d008e6923e7f7e0342192772bc9f345cf3f2c70175e0",
+    "account_id": "9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+    "balances": {
+      "2": "99619152"
+    },
+    "code_hash": "5b66dfd8d17ef2420a1c44740a024d86dffe99f616348185d44d9fd3fe408c66",
+    "last_trans_lt": 1714090,
+    "storage_bytes": 18539,
+    "storage_last_paid": 1796099530,
+    "storage_due_payment": null,
+    "data_bytes": 18480,
+    "data_sha256": "3c4d5bd0159ac39eae2872cd081e3edb533a33d574271bc1d167315c8c5039f2"
+  },
+  "required_asset_balances": {
+    "0": "0",
+    "1": "0",
+    "7": "0",
+    "9": "0"
+  },
+  "matches_expected_code": true
+}

@@ -1,0 +1,11 @@
+{
+  "currency_id": 1,
+  "units": "raw AVM ECC1 ledger units, no denomination conversion",
+  "local_fixture_principal": {
+    "bounty-escrow": 1000,
+    "revenue-hub": 10010,
+    "vesting-streams": 1900
+  },
+  "total": 12910,
+  "live_funding_or_spending_authorization": false
+}

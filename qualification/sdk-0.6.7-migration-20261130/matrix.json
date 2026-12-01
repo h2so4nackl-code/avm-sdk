@@ -3,7 +3,7 @@
   "sdk_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
   "archive_sha256": "3b48dba2e9be22ec2072dc75a26b289724e6facf2f11ea7513e9e89ec23372eb",
   "full_shellnet_qualification": false,
-  "external_blocker": "Owner-only NACKL mint and no demonstrated official public ECC0/ECC7/ECC9 funding route. Historical rejected second-wallet calls and an unconfirmed mint are retained separately; new successful operations do not retroactively resolve them. No automatic replay or real funds.",
+  "external_blocker": "NACKL AVM minter is owner-key only and no supported free AVM funding route for configured ECC0/ECC7/ECC9 is demonstrated. Live recheck: dedicated accounts have zero principal assets. Old co-wallet net SHELL credit is confirmed; gross delivery and live fee breakdown remain independently unverified. No retry or real funds.",
   "projects": [
     {
       "project": "bounty-escrow",
@@ -881,5 +881,7 @@
       "full_shellnet_financial_qualification": false,
       "blocker": "Administration confirmed on Shellnet. Full financial lifecycle requires documented ECC7/ECC9 test funding."
     }
-  ]
+  ],
+  "funding_recheck": "funding-recheck-20261201-153507/summary.json",
+  "credit_report_correction": "funding-recheck-20261201-153507/co-wallet-credit-correction.json"
 }

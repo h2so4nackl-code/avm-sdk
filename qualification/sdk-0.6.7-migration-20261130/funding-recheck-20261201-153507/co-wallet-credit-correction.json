@@ -1,0 +1,36 @@
+{
+  "address": "bab3094c8f140bb1dfbe649ecd5633656b6a2e283cd65eb203fe0e9157f5748e:bab3094c8f140bb1dfbe649ecd5633656b6a2e283cd65eb203fe0e9157f5748e",
+  "currency_id": 2,
+  "units": "raw AVM ECC2 ledger units; no currency conversion",
+  "before": 9643710,
+  "after": 126722446,
+  "requested_mint": 250000000,
+  "net_balance_change": 117078736,
+  "account_lt_advanced": true,
+  "status": "NET_INCREASE_CONFIRMED",
+  "gross_delivery_verified": false,
+  "automatic_retry_authorized": false,
+  "caution": "A balance threshold below the requested gross amount is not proof of no delivery. Net balances include possible rent/fees and other flows.",
+  "conditional_rent_model": {
+    "storage_bytes": 6251,
+    "elapsed_seconds": 21264,
+    "rate": 1,
+    "price_provenance": "SDK 0.6.7 documented LOCAL STAND rate, not independently verified live configuration",
+    "model_rent": 132921264,
+    "requested_less_net_change": 132921264,
+    "arithmetic_remainder": 0,
+    "exact_arithmetic_match": true,
+    "authoritative_live_fee_breakdown": false
+  },
+  "source_snapshots": {
+    "co-wallet-before.json": "8088d31ea9f13bbbd4909192880d08c63ea40d247be5a2feb1dc7a1d7682f1f2",
+    "co-wallet-credited-1.json": "ec46d919c7207211dc563902e73e030c57e03e04f259e47d10f21e4d08b40cca",
+    "co-wallet-one-free-test-mint-pending.json": "ef39df77e9e1ca9381335af07e04c3c78e14bf3fc491d3689254aa3c987f8363"
+  },
+  "source_times": {
+    "before": "2026-12-01T03:45:10.530298+00:00",
+    "after": "2026-12-01T03:45:16.400450+00:00"
+  },
+  "original_mint_message_hash": "f95f2c351a5b84fad8163166e2ec60c21d013b5672fd041967d1f2e800cc2a02",
+  "correction": "The prior no-recipient-credit wording is incorrect: the saved after snapshot already proves a net increase. Gross delivery/fee classification needs independent transaction or live-config proof; do not mint again."
+}
