@@ -1,0 +1,32 @@
+{
+  "exit_code": 2,
+  "result": {
+    "address": "bab3094c8f140bb1dfbe649ecd5633656b6a2e283cd65eb203fe0e9157f5748e:bab3094c8f140bb1dfbe649ecd5633656b6a2e283cd65eb203fe0e9157f5748e",
+    "command": "network-call",
+    "expire_at": 1796078740,
+    "nonce": 1796078440342,
+    "outcome": {
+      "error": {
+        "code": "MESSAGE_REJECTED",
+        "data": {
+          "account_id": "",
+          "current_time": "1796078441119",
+          "dapp_id": "",
+          "exit_code": null,
+          "message_hash": "96ba8f12febae1d7ddb0c595e9864db0677b774b30530b089f78f574ffd64784",
+          "producers": [
+            "shellnet-2.testbk.ackinacki.org"
+          ],
+          "thread_id": "00000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "message": "the external buys no execution fuel"
+      },
+      "http_status": 200,
+      "message_hash": "96ba8f12febae1d7ddb0c595e9864db0677b774b30530b089f78f574ffd64784",
+      "polls": 1,
+      "posts": 1,
+      "status": "failed",
+      "url": "http://94.156.178.12:8602/v2/avm/messages"
+    }
+  }
+}

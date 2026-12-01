@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-01T03:45:10.240523+00:00",
+  "network": "documented Shellnet only",
+  "maximum_free_test_SHELL_minted": 750000000,
+  "mints": 3,
+  "real_funds": false,
+  "no_external_retry_loop": true
+}

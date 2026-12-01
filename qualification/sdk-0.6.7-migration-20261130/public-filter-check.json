@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-01T05:10:23.242830+00:00",
+  "files_checked": 584,
+  "exact_private_seed_matches": 0,
+  "private_files_included": false,
+  "stand_states_included": false,
+  "full_journals_included": false,
+  "scope": "Allowlisted public receipts/readbacks, selected local checkpoints, deployment artifacts and source/build hashes; additional report files scanned before commit."
+}

@@ -1,0 +1,7 @@
+{
+  "address": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac:93f242cf34d8cb04cfabc71d1b82c0b526589cfe75d300d516569cb7d9fd3baf",
+  "name": "msig.unfrozen",
+  "exit_code": 0,
+  "stdout": "[\n  {\n    \"chain_order\": \"76b0e51b80067000000000000000000000000000000000000000000000000000000000000000000004d069600\",\n    \"time\": 1796100536,\n    \"kind\": \"EXTERNAL\",\n    \"event_name\": \"msig.unfrozen\",\n    \"event_class\": \"13661641438100065713\",\n    \"src_dapp_id\": \"7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac\",\n    \"src_account\": \"93f242cf34d8cb04cfabc71d1b82c0b526589cfe75d300d516569cb7d9fd3baf\",\n    \"topics\": [\n      \"eff8adaf0e68fd60e69b63a5c4623285d638c64dfccdaa3590008baa4f92a4ca\"\n    ],\n    \"fields\": [\n      {\n        \"name\": \"id\",\n        \"type\": \"u64\",\n        \"value\": \"1\"\n      }\n    ]\n  }\n]\n",
+  "stderr": ""
+}

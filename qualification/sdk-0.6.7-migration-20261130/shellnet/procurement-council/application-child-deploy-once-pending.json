@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-01T04:28:37.818457+00:00",
+  "command": [
+    "/root/h2so4-sdk067-build-20261130/sdk/bin/avm-local-stand",
+    "network-call",
+    "--endpoint",
+    "http://94.156.178.12:8602",
+    "--bm-endpoint",
+    "http://shellnet.ackinacki.org:80",
+    "--wasmtime-profile",
+    "/mnt/f/H2SO4/avm-sdk067-shellnet-20261130/sdk/avm-sdk-linux-x86_64/profiles/wasmtime-release-profile.v1",
+    "--key",
+    "<private dedicated test key>",
+    "--address",
+    "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150:754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+    "--acab",
+    "/mnt/f/H2SO4/avm-sdk067-shellnet-20261130/repos/avm-procurement-council/contracts/council/target/avm/contract.acab",
+    "--method",
+    "wallet.gateway.deploy_child",
+    "--args-json",
+    "\"0x754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a23851641434450000000001880c85547524af36eebc856bca56a5c8b70a7ba61337006cbea0dbc63c44058676612bc1e1c1680bbe248b1760d5e92cc0c0f3c4e26130cd190ac58540b3da456fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009cbc95feaef03f798f93acf53143421c4c1d97ef30239997557832031123405f9754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e1508df33f8e338d7da48230770dfdaab10a557549b42acabb383344048d01bed12d0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001a00cc0000000000000000000000000000000000000070726f637572656d656e742d6170702d6d6178696d756d2d7634574346473036370002000000eff8adaf0e68fd60e69b63a5c4623285d638c64dfccdaa3590008baa4f92a4ca754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e1502d99b358ceac8b2c43607deb60de0b341cbb9ea9d57a10f1b8a656765031f5a6bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127\"",
+    "--fuel-fee-shells",
+    "100000",
+    "--nonce",
+    "1796099317816",
+    "--created-at",
+    "1796099317",
+    "--expire-at",
+    "1796099617"
+  ],
+  "no_automatic_retry": true
+}

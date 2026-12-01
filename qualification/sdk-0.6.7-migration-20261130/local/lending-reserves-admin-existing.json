@@ -1,0 +1,579 @@
+{
+  "sdk_release": {
+    "ackinacki_commit": "9771f1638e963cdeface7d00df886621c5cbd94d",
+    "ackinacki_repository": "gosh-sh/acki-nacki",
+    "build_receipt_sha256": "655fe5cf691cbda55ebf28f3ec4c11c63ce0ff16febb305c9a67711740bf46e9",
+    "bundle_version": "0.6.7",
+    "cpu": "x86-64-v3",
+    "guest_version": "0.1.1",
+    "license_scope": {
+      "dependencies": "THIRD-PARTY-NOTICES.json",
+      "guest_and_sdk": "LICENSE.md",
+      "host_tools": "licenses/Acki-Nacki-Node-LICENSE.md"
+    },
+    "platform": {
+      "avm-contract-build": {
+        "minimum_glibc": "2.39",
+        "needed": [
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ]
+      },
+      "avm-local-stand": {
+        "minimum_glibc": "2.34",
+        "needed": [
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ]
+      }
+    },
+    "release_tag": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+    "runtime_lock_sha256": "70843ecaaf8e3b17067e1a01f0e27c3d6c6be13c0ac4891835981ad2974270c4",
+    "rust_toolchain": "1.98.0",
+    "schema": "gosh.avm-sdk.release.v2",
+    "sdk_commit": "6adc85f1ff3764e5735e14426f5ffd2b21a8deb2",
+    "sdk_repository": "gosh-sh/avm-sdk",
+    "target": "x86_64-unknown-linux-gnu",
+    "third_party_notices_sha256": "d056d17143294648aae3e727875a1739fd338a792edfda45edf661e78ade09a3",
+    "wasmtime_profile_sha256": "624bf6badeb1559bebdc50b11cadac4c8aa7cc8636521ffa26276e0759bad4db"
+  },
+  "market_wasm_sha256": "ac58a432e28ae59674d47489fc938a4c4388d523daae74c51fcac25a762da731",
+  "capacity": {
+    "account_limit": 24,
+    "filler_accounts": 21,
+    "setup_accounts": 23,
+    "overflow_status": 5011
+  },
+  "admin": {
+    "previous_params": {
+      "ltv": 7000,
+      "liq": 8000,
+      "bonus": 500,
+      "reserve_factor": 1000,
+      "kink": 8000,
+      "base": 200,
+      "slope1": 800,
+      "slope2": 6000,
+      "max_move": 2000
+    },
+    "current_params": {
+      "ltv": 6900,
+      "liq": 8000,
+      "bonus": 500,
+      "reserve_factor": 1000,
+      "kink": 8000,
+      "base": 500,
+      "slope1": 800,
+      "slope2": 6000,
+      "max_move": 2000
+    },
+    "params_event": [
+      "0000000004000600bd00000000000000355f716b0000000000000000000000006cadd81e10c1c885150000000201000021000000020100002d0000000201000039000000620000003d0000000e0000004d00000047000000d9d04d24c78677b4333eb369fdce5f4497a9b2a68edc51436585bc69b8cd3d81d9d04d24c78677b4333eb369fdce5f4497a9b2a68edc51436585bc69b8cd3d81695effd5130fa5f4a759cbbbf16938d237cb38a3f6bbe81c68f1b7e62870083f6c656e642e706172616d730000000000010000000201000032183655ff72812aeaa78ef97e265e0a0c0016cf71403d54171aa62a1dbbbf0c10000000000002001d0000002a0000001c000000020000002100000022000000200000000200000025000000220000002400000002000000290000003a00000028000000010000006b696e6b000000000200000000000000401f0000000000006c697100000000000200000000000000401f0000000000006c747600000000000200000000000000f41a00000000000070617573656400000200000000000000"
+    ],
+    "collect_event": [
+      "0000000004000600c300000000000000375f716b0000000000000000000000003924d30f75f36b4d150000000201000021000000020100002d0000000201000039000000620000003d0000000e0000004d00000057000000d9d04d24c78677b4333eb369fdce5f4497a9b2a68edc51436585bc69b8cd3d81d9d04d24c78677b4333eb369fdce5f4497a9b2a68edc51436585bc69b8cd3d81d2c8c42a0adc8fba5d61def22aaf1a89674f78789cc049f354eb8b0f466889e76c656e642e616374696f6e0000000000010000000201000032183655ff72812aeaa78ef97e265e0a0c0016cf71403d54171aa62a1dbbbf0c1400000000000200250000003a0000002400000002000000290000003a000000280000000100010031000000220000003000000001000100350000003a000000340000000100010049000000320000004800000001000100616374696f6e000002000000000000000d00000000000000616d6f756e740000040000000000000000000000010000001f0000000000000061757800000000000400000000000000fcffffff00000000686f6c64657200000700000000000000010000000201000032183655ff72812aeaa78ef97e265e0a0c0016cf71403d54171aa62a1dbbbf0c6f74686572000000070000000000000001000000020100000000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "old_annual_rate_bps": 320,
+    "new_annual_rate_bps": 620,
+    "debt_at_start": 120000,
+    "debt_at_parameter_update": 120316,
+    "debt_at_collection": 120316,
+    "cash_before": 880000,
+    "cash_after": 879969,
+    "collected_ecc9": 31,
+    "reserves_before_collection": 31,
+    "reserves_after_collection": 0,
+    "admin_ecc9_before": 0,
+    "admin_ecc9_after": 31,
+    "lender_net_assets_before": 1000285,
+    "lender_net_assets_after": 1000285,
+    "lender_shares": 1000000,
+    "rejected_calls_preserved_state": true,
+    "full_registry_collection": {
+      "admin_present": true,
+      "accounts_before": 24,
+      "accounts_after": 24,
+      "status": 0,
+      "collected_ecc9": 61,
+      "reserves_before": 61,
+      "reserves_after": 0,
+      "cash_before": 879969,
+      "cash_after": 879908,
+      "admin_balance_before": 31,
+      "admin_balance_after": 92,
+      "lender_net_assets_before": 1000837,
+      "lender_net_assets_after": 1000837
+    }
+  },
+  "market_peak_including_deploy_bytes": 196608,
+  "measurements": [
+    {
+      "label": "set_price",
+      "method": "lend.set_price",
+      "status": 0,
+      "wallet_send_fuel": null,
+      "wallet_callback_fuel": null,
+      "market_compute_fuel": 184147,
+      "market_guest_input_bytes": 5098,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "lender_deposit",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 217162,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5050,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "supply",
+      "method": "lend.supply",
+      "status": 0,
+      "wallet_send_fuel": 28489,
+      "market_compute_fuel": 233038,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5046,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "borrower_deposit",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 30193,
+      "market_compute_fuel": 274157,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5090,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_3",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 224005,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_4",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 227372,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_5",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 234838,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_6",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 238631,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_7",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 242610,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_8",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 246793,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_9",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 258698,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_10",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 263307,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_11",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 268102,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_12",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 273101,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_13",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 278304,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_14",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 283711,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_15",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 289322,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_16",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 295137,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_17",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 315018,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_18",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 321259,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_19",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 327686,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_20",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 334317,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_21",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 341152,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_22",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 348191,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "fill_slot_23",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 355434,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5070,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "add_collateral",
+      "method": "lend.add_collateral",
+      "status": 0,
+      "wallet_send_fuel": 28522,
+      "market_compute_fuel": 350472,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5066,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "borrow",
+      "method": "lend.borrow",
+      "status": 0,
+      "wallet_send_fuel": 28522,
+      "market_compute_fuel": 420992,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5066,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "set_params_unauthorized",
+      "method": "lend.set_params",
+      "status": 5001,
+      "wallet_send_fuel": 28641,
+      "market_compute_fuel": 252193,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5073,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "set_params_invalid",
+      "method": "lend.set_params",
+      "status": 5000,
+      "market_compute_fuel": 249716,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_bytes": 196608,
+      "market_guest_input_bytes": 5145
+    },
+    {
+      "label": "set_params_valid",
+      "method": "lend.set_params",
+      "status": 0,
+      "market_compute_fuel": 426977,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_bytes": 196608,
+      "market_guest_input_bytes": 5145
+    },
+    {
+      "label": "collect_reserves_unauthorized",
+      "method": "lend.collect_reserves",
+      "status": 5001,
+      "wallet_send_fuel": 27608,
+      "market_compute_fuel": 253952,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5050,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "collect_reserves",
+      "method": "lend.collect_reserves",
+      "status": 0,
+      "market_compute_fuel": 445923,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_bytes": 196608,
+      "market_guest_input_bytes": 5122
+    },
+    {
+      "label": "collect_reserves_empty",
+      "method": "lend.collect_reserves",
+      "status": 5016,
+      "market_compute_fuel": 253817,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_bytes": 196608,
+      "market_guest_input_bytes": 5122
+    },
+    {
+      "label": "accrue_second_month",
+      "method": "lend.set_params",
+      "status": 0,
+      "market_compute_fuel": 433817,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_bytes": 196608,
+      "market_guest_input_bytes": 5145
+    },
+    {
+      "label": "collect_full_admin_existing",
+      "method": "lend.collect_reserves",
+      "status": 0,
+      "market_compute_fuel": 445919,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_bytes": 196608,
+      "market_guest_input_bytes": 5122
+    }
+  ],
+  "withdrawals": [],
+  "checkpoints": {
+    "supplied": {
+      "occupied_accounts": 1,
+      "available_collateral": 0,
+      "locked_collateral": 0,
+      "available_debt_asset": 0,
+      "debt": 0,
+      "cash": 1000000,
+      "total_locked_collateral": 0,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    },
+    "deposited": {
+      "occupied_accounts": 2,
+      "available_collateral": 100000,
+      "locked_collateral": 0,
+      "available_debt_asset": 100,
+      "debt": 0,
+      "cash": 1000000,
+      "total_locked_collateral": 0,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    },
+    "registry_prepared": {
+      "occupied_accounts": 23,
+      "available_collateral": 100000,
+      "locked_collateral": 0,
+      "available_debt_asset": 100,
+      "debt": 0,
+      "cash": 1000000,
+      "total_locked_collateral": 0,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    },
+    "locked": {
+      "occupied_accounts": 23,
+      "available_collateral": 0,
+      "locked_collateral": 100000,
+      "available_debt_asset": 100,
+      "debt": 0,
+      "cash": 1000000,
+      "total_locked_collateral": 100000,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    },
+    "borrowed": {
+      "occupied_accounts": 23,
+      "available_collateral": 0,
+      "locked_collateral": 100000,
+      "available_debt_asset": 120100,
+      "debt": 120000,
+      "cash": 880000,
+      "total_locked_collateral": 100000,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    }
+  },
+  "replay": {
+    "account_state_root": "3a256d321c825b42ee18175196bdaab924d4bb3db34c102e4971c44e73e7946c",
+    "registry_root": "00070a7893067fd79935ee915c9a319333a8ebb0c10e748c2d81869d50919972",
+    "cumulative_fee_shells": "24335090453",
+    "accepted_input_count": 117
+  }
+}

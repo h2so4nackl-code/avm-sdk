@@ -1,0 +1,264 @@
+{
+  "at_utc": "2026-12-01T15:35:10.311332+00:00",
+  "network": "Shellnet",
+  "read_only": true,
+  "submissions": 0,
+  "reader_source_sha256": "5f62c6d2cf5b22f884c7f829ac8346c516aa8ada0b96cd1cdc42c5820458e0bb",
+  "accounts": [
+    {
+      "name": "procurement",
+      "address": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150:cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+      "expected_code_hash": "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009",
+      "at_utc": "2026-12-01T15:35:08.561370+00:00",
+      "operation": "GET account via pinned official SDK reader; no authentication or submit",
+      "account": {
+        "state": "active",
+        "account_hash": "651a4e3f276d97130a9594e6441e1a027a5245b51f038763b9e017d85b325ecf",
+        "account_id": "cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+        "balances": {
+          "2": "99482700"
+        },
+        "code_hash": "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009",
+        "last_trans_lt": 1712922,
+        "storage_bytes": 12395,
+        "storage_last_paid": 1796099340,
+        "storage_due_payment": null,
+        "data_bytes": 12336,
+        "data_sha256": "793831ea640e337046ecd45eba6c4c4c51a0015c1a4eeeb0b390211aff45bfee"
+      },
+      "required_asset_balances": {
+        "0": "0",
+        "1": "0",
+        "7": "0",
+        "9": "0"
+      },
+      "matches_expected_code": true
+    },
+    {
+      "name": "lending",
+      "address": "ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8:ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8",
+      "expected_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57",
+      "at_utc": "2026-12-01T15:35:08.573833+00:00",
+      "operation": "GET account via pinned official SDK reader; no authentication or submit",
+      "account": {
+        "state": "active",
+        "account_hash": "017fcfbb7bda5336e63e777e396132483b0fa6c12f6ea2ce4f69ac4818878988",
+        "account_id": "ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8",
+        "balances": {
+          "2": "9784227"
+        },
+        "code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57",
+        "last_trans_lt": 1578944,
+        "storage_bytes": 4587,
+        "storage_last_paid": 1796077405,
+        "storage_due_payment": null,
+        "data_bytes": 4528,
+        "data_sha256": "6cae075075b9fe0474cbb7f32ea693166e287cb46f0e7976c53c925ac0c767a5"
+      },
+      "required_asset_balances": {
+        "0": "0",
+        "1": "0",
+        "7": "0",
+        "9": "0"
+      },
+      "matches_expected_code": true
+    },
+    {
+      "name": "vault-amm",
+      "address": "a49c66be280b8fe7a13e9a42df096c696fc16c7539eeda37533214db33ae0574:abd86ff873081508d80238e16259237290734da26ab40d864e00fd80bc631238",
+      "expected_code_hash": "635238c60362700358a93955a8bba742386bb3e4cda01a4bd0d39210720ea835",
+      "at_utc": "2026-12-01T15:35:08.583614+00:00",
+      "operation": "GET account via pinned official SDK reader; no authentication or submit",
+      "account": {
+        "state": "active",
+        "account_hash": "eb292f3bbe88e317085db8b4cdad510a1b7712834b47abcb9bd160d99cd05362",
+        "account_id": "abd86ff873081508d80238e16259237290734da26ab40d864e00fd80bc631238",
+        "balances": {
+          "2": "7616454"
+        },
+        "code_hash": "635238c60362700358a93955a8bba742386bb3e4cda01a4bd0d39210720ea835",
+        "last_trans_lt": 1585676,
+        "storage_bytes": 10627,
+        "storage_last_paid": 1796078505,
+        "storage_due_payment": null,
+        "data_bytes": 10568,
+        "data_sha256": "c4454a36620fe8762ed58cda83d2c96d9a2829dfb67bd432c62eb72801930ed6"
+      },
+      "required_asset_balances": {
+        "0": "0",
+        "1": "0",
+        "7": "0",
+        "9": "0"
+      },
+      "matches_expected_code": true
+    },
+    {
+      "name": "multisig-treasury",
+      "address": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac:93f242cf34d8cb04cfabc71d1b82c0b526589cfe75d300d516569cb7d9fd3baf",
+      "expected_code_hash": "747be9bb7cb236e576f86ac37f6df9b3b010d204af4ce6e80f4a6a6d111ea659",
+      "at_utc": "2026-12-01T15:35:09.808594+00:00",
+      "operation": "GET account via pinned official SDK reader; no authentication or submit",
+      "account": {
+        "state": "active",
+        "account_hash": "797789af0f354d98aba66251b496b4fc88ebd7c0659573796a3d271469d3cda8",
+        "account_id": "93f242cf34d8cb04cfabc71d1b82c0b526589cfe75d300d516569cb7d9fd3baf",
+        "balances": {
+          "2": "100352873"
+        },
+        "code_hash": "747be9bb7cb236e576f86ac37f6df9b3b010d204af4ce6e80f4a6a6d111ea659",
+        "last_trans_lt": 1720242,
+        "storage_bytes": 9515,
+        "storage_last_paid": 1796100536,
+        "storage_due_payment": null,
+        "data_bytes": 9456,
+        "data_sha256": "07e59a8555ab872d28ec8e27c0d28a5a07b6193ab52990abc40164aeffaa9e6e"
+      },
+      "required_asset_balances": {
+        "0": "0",
+        "1": "0",
+        "7": "0",
+        "9": "0"
+      },
+      "matches_expected_code": true
+    },
+    {
+      "name": "subscription-hub",
+      "address": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f:9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+      "expected_code_hash": "5b66dfd8d17ef2420a1c44740a024d86dffe99f616348185d44d9fd3fe408c66",
+      "at_utc": "2026-12-01T15:35:09.845482+00:00",
+      "operation": "GET account via pinned official SDK reader; no authentication or submit",
+      "account": {
+        "state": "active",
+        "account_hash": "6ee32bde125f808d1206d008e6923e7f7e0342192772bc9f345cf3f2c70175e0",
+        "account_id": "9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+        "balances": {
+          "2": "99619152"
+        },
+        "code_hash": "5b66dfd8d17ef2420a1c44740a024d86dffe99f616348185d44d9fd3fe408c66",
+        "last_trans_lt": 1714090,
+        "storage_bytes": 18539,
+        "storage_last_paid": 1796099530,
+        "storage_due_payment": null,
+        "data_bytes": 18480,
+        "data_sha256": "3c4d5bd0159ac39eae2872cd081e3edb533a33d574271bc1d167315c8c5039f2"
+      },
+      "required_asset_balances": {
+        "0": "0",
+        "1": "0",
+        "7": "0",
+        "9": "0"
+      },
+      "matches_expected_code": true
+    },
+    {
+      "name": "test-funding-wallet",
+      "address": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150:754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+      "at_utc": "2026-12-01T15:35:09.856874+00:00",
+      "operation": "GET account via pinned official SDK reader; no authentication or submit",
+      "account": {
+        "state": "active",
+        "account_hash": "237910daa7d7c92fc5c746016f3aa138c835d61435531992ce12f7807e03217a",
+        "account_id": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+        "balances": {
+          "2": "99678219"
+        },
+        "code_hash": "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009",
+        "last_trans_lt": 1712795,
+        "storage_bytes": 6251,
+        "storage_last_paid": 1796099319,
+        "storage_due_payment": null,
+        "data_bytes": 6192,
+        "data_sha256": "e7a0b9aca130fe0fb1dc2cbace58179b4736bc467e66109c6fff36e2e1e5171f"
+      },
+      "required_asset_balances": {
+        "0": "0",
+        "1": "0",
+        "7": "0",
+        "9": "0"
+      }
+    },
+    {
+      "name": "old-co-wallet-unconfirmed-mint",
+      "address": "bab3094c8f140bb1dfbe649ecd5633656b6a2e283cd65eb203fe0e9157f5748e:bab3094c8f140bb1dfbe649ecd5633656b6a2e283cd65eb203fe0e9157f5748e",
+      "at_utc": "2026-12-01T15:35:10.063249+00:00",
+      "operation": "GET account via pinned official SDK reader; no authentication or submit",
+      "account": {
+        "state": "active",
+        "account_hash": "4965a63d3c06f0a09dcfcd96da2b32d7819c2eeb9a2510ac0ffe5a3aaca6d412",
+        "account_id": "bab3094c8f140bb1dfbe649ecd5633656b6a2e283cd65eb203fe0e9157f5748e",
+        "balances": {
+          "2": "126722446"
+        },
+        "code_hash": "271bd9150f10661dde4e5dccc529ebd3c66eed379db83d8bbda169be78d56fd4",
+        "last_trans_lt": 1696864,
+        "storage_bytes": 6251,
+        "storage_last_paid": 1796096711,
+        "storage_due_payment": null,
+        "data_bytes": 6192,
+        "data_sha256": "7553c5936768d53b4c4633a04131b97db1b0801142a8c5bf17913d9e59e902ad"
+      },
+      "required_asset_balances": {
+        "0": "0",
+        "1": "0",
+        "7": "0",
+        "9": "0"
+      }
+    },
+    {
+      "name": "system-NACKL-minter",
+      "address": "0c645e8bb3606e494feaabc3c5b185afd572c0b60936030477fcc84cf5d2f812:0c645e8bb3606e494feaabc3c5b185afd572c0b60936030477fcc84cf5d2f812",
+      "at_utc": "2026-12-01T15:35:10.082390+00:00",
+      "operation": "GET account via pinned official SDK reader; no authentication or submit",
+      "account": {
+        "state": "active",
+        "account_hash": "bc0191aac16a84ebe59c86d9fcc100fbd467d8479e17548c3baae88db7fd3597",
+        "account_id": "0c645e8bb3606e494feaabc3c5b185afd572c0b60936030477fcc84cf5d2f812",
+        "balances": {
+          "1": "330000",
+          "2": "389831756988"
+        },
+        "code_hash": "4e35d35167d801023b1cfd6a5653a237ce75f0a2cf4d8e9546fb77192f0ed185",
+        "last_trans_lt": 1414571,
+        "storage_bytes": 176,
+        "storage_last_paid": 1796050487,
+        "storage_due_payment": null,
+        "data_bytes": 97,
+        "data_sha256": "fd2bd666d1e6cb47c90abfc3bb9412b6f163b8b58886efff50531876fde8c560"
+      },
+      "required_asset_balances": {
+        "0": "0",
+        "1": "330000",
+        "7": "0",
+        "9": "0"
+      }
+    },
+    {
+      "name": "system-SHELL-minter",
+      "address": "51f87c509122d9596d67f96e05f84bfdeb506ffa7cd70426a2d9109be3409896:51f87c509122d9596d67f96e05f84bfdeb506ffa7cd70426a2d9109be3409896",
+      "at_utc": "2026-12-01T15:35:10.107124+00:00",
+      "operation": "GET account via pinned official SDK reader; no authentication or submit",
+      "account": {
+        "state": "active",
+        "account_hash": "913c138e119c163a68fe0bc95faedbfc41b53e36e351ff524352add2ca0b77bb",
+        "account_id": "51f87c509122d9596d67f96e05f84bfdeb506ffa7cd70426a2d9109be3409896",
+        "balances": {
+          "2": "253404070345"
+        },
+        "code_hash": "745bbf8184dcae1bfcb940503765fa689b21da5b809dbdd164e5e1994673d16e",
+        "last_trans_lt": 1934116,
+        "storage_bytes": 59,
+        "storage_last_paid": 1796135560,
+        "storage_due_payment": null,
+        "data_bytes": 0,
+        "data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "required_asset_balances": {
+        "0": "0",
+        "1": "0",
+        "7": "0",
+        "9": "0"
+      }
+    }
+  ],
+  "non_SHELL_credit_confirmed": false
+}

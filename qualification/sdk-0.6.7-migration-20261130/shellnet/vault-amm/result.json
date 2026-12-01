@@ -1,0 +1,50 @@
+{
+  "status": "APPLICATION_PARAMETERS_CONFIRMED",
+  "network": "Shellnet",
+  "address": "a49c66be280b8fe7a13e9a42df096c696fc16c7539eeda37533214db33ae0574:abd86ff873081508d80238e16259237290734da26ab40d864e00fd80bc631238",
+  "code_hash": "635238c60362700358a93955a8bba742386bb3e4cda01a4bd0d39210720ea835",
+  "operations": [
+    "initialize configured ECC7/ECC9 pair",
+    "set swap fee 31 bps / protocol fee 5 bps and pause"
+  ],
+  "before_parameters_hex": "1e000000",
+  "after_parameters_hex": "1f000500",
+  "before_sha256": "2985f986d2e1486fd75b94027e667ec16c9a09cf67f94f510b13d2e9ddbf3dc2",
+  "after_sha256": "78382e722fd6127f01ce3cfe5886217a34774f733d2a2bc42217639aac89a006",
+  "events": [
+    {
+      "chain_order": "76b0dfba90067000000000000000000000000000000000000000000000000000000000000000000004c01fd00",
+      "time": 1796078505,
+      "kind": "EXTERNAL",
+      "event_name": "amm.params_changed",
+      "event_class": "7617186821251650928",
+      "src_dapp_id": "a49c66be280b8fe7a13e9a42df096c696fc16c7539eeda37533214db33ae0574",
+      "src_account": "abd86ff873081508d80238e16259237290734da26ab40d864e00fd80bc631238",
+      "topics": [
+        "d991342ebfe94a19524fcf821eac422e694733d45dec75c68c2fdc5d78bbe9b0"
+      ],
+      "fields": [
+        {
+          "name": "fee_bps",
+          "type": "u64",
+          "value": "31"
+        },
+        {
+          "name": "paused",
+          "type": "u64",
+          "value": "1"
+        },
+        {
+          "name": "protocol_bps",
+          "type": "u64",
+          "value": "5"
+        }
+      ]
+    }
+  ],
+  "financial_settlement_demonstrated": false,
+  "blocker": "Full liquidity/swap/withdrawal requires a documented Shellnet funding route for configured ECC7/ECC9",
+  "balances": {
+    "2": "7616454"
+  }
+}

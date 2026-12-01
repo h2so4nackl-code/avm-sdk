@@ -1,0 +1,105 @@
+{
+  "scope": "Original local logs retained unchanged. Public copies normalize CRLF and terminal blank lines only; no test content is removed.",
+  "logs": {
+    "build/bounty-escrow-final-build-escrow.log": {
+      "original_local_log_sha256": "773b0a3039fbd63beb804466c32070dec8465f0fd95074bd239d6b71e4eae1d6",
+      "public_normalized_sha256": "773b0a3039fbd63beb804466c32070dec8465f0fd95074bd239d6b71e4eae1d6"
+    },
+    "build/bounty-escrow-final-build-receiver.log": {
+      "original_local_log_sha256": "a98fe3501b959acaa4e99c4f570891c0221f84240c2dc1db89cf3175cbb1789e",
+      "public_normalized_sha256": "a98fe3501b959acaa4e99c4f570891c0221f84240c2dc1db89cf3175cbb1789e"
+    },
+    "build/lending-market-final-build-lending.log": {
+      "original_local_log_sha256": "0f660524206a905a159799037cd9d745803e2b9593d83b1a5f34dd0c56bc96d9",
+      "public_normalized_sha256": "0f660524206a905a159799037cd9d745803e2b9593d83b1a5f34dd0c56bc96d9"
+    },
+    "build/lending-market-final-build-payee.log": {
+      "original_local_log_sha256": "663382ff202217e7426e2b1c7a872dad10c6076fe823164824f17e9684ebab12",
+      "public_normalized_sha256": "663382ff202217e7426e2b1c7a872dad10c6076fe823164824f17e9684ebab12"
+    },
+    "build/multisig-treasury-final-build-payee.log": {
+      "original_local_log_sha256": "d8224c737849b080cefb3461ba4453f5bf4e6387ce9cbd7b522efedc084c0bc6",
+      "public_normalized_sha256": "d8224c737849b080cefb3461ba4453f5bf4e6387ce9cbd7b522efedc084c0bc6"
+    },
+    "build/multisig-treasury-final-build-treasury.log": {
+      "original_local_log_sha256": "22674f08ec26ebf42986c717e0a8e441b384376e970e7ffe3fdf31776f4bc863",
+      "public_normalized_sha256": "22674f08ec26ebf42986c717e0a8e441b384376e970e7ffe3fdf31776f4bc863"
+    },
+    "build/procurement-council-callback-optimized-build.log": {
+      "original_local_log_sha256": "9a3d1d6ec91b67a75054e0e2bd27e9541eebe193540acfcd5108f33aa245c48e",
+      "public_normalized_sha256": "9a3d1d6ec91b67a75054e0e2bd27e9541eebe193540acfcd5108f33aa245c48e"
+    },
+    "build/procurement-council-final-build-receiver.log": {
+      "original_local_log_sha256": "3ba82baa18ddf21f49659b2f4b0626cb4a7ca638f44a0df309b5dbb6ad7ae8ec",
+      "public_normalized_sha256": "3ba82baa18ddf21f49659b2f4b0626cb4a7ca638f44a0df309b5dbb6ad7ae8ec"
+    },
+    "build/revenue-hub-final-build-audit.log": {
+      "original_local_log_sha256": "a564c922940f972ab971599090d2481ac02531d48f69b288e178d8a151eda628",
+      "public_normalized_sha256": "a564c922940f972ab971599090d2481ac02531d48f69b288e178d8a151eda628"
+    },
+    "build/revenue-hub-final-build-receiver.log": {
+      "original_local_log_sha256": "f762d65bb17465f519cec467a2e1589204885aeeece60b1061e19963ac417ca3",
+      "public_normalized_sha256": "f762d65bb17465f519cec467a2e1589204885aeeece60b1061e19963ac417ca3"
+    },
+    "build/revenue-hub-final-build-vault.log": {
+      "original_local_log_sha256": "beb7b6ebfaee9a80ec92c0fea01d173cfeccc7132e4ab7c7c3706c034a6cdd53",
+      "public_normalized_sha256": "beb7b6ebfaee9a80ec92c0fea01d173cfeccc7132e4ab7c7c3706c034a6cdd53"
+    },
+    "build/subscription-hub-callback-optimized-build.log": {
+      "original_local_log_sha256": "2908cfd50fc2b41c7a18c06b193a31c9edcd5c82edce6b970e1d8f664399cac5",
+      "public_normalized_sha256": "2908cfd50fc2b41c7a18c06b193a31c9edcd5c82edce6b970e1d8f664399cac5"
+    },
+    "build/subscription-hub-final-build-receiver.log": {
+      "original_local_log_sha256": "eb03f90f561c2fe3c25137a1e6d51cd4a7ce7e73b6c2fddf212c5f4f6ddc5dce",
+      "public_normalized_sha256": "eb03f90f561c2fe3c25137a1e6d51cd4a7ce7e73b6c2fddf212c5f4f6ddc5dce"
+    },
+    "build/vault-amm-final-build-amm.log": {
+      "original_local_log_sha256": "b93667ae1d583106f86b5aa754d1556042ac10ea6fa612c2d3741f56d1135fc9",
+      "public_normalized_sha256": "b93667ae1d583106f86b5aa754d1556042ac10ea6fa612c2d3741f56d1135fc9"
+    },
+    "build/vault-amm-final-build-receiver.log": {
+      "original_local_log_sha256": "fd6faaa65471832fe2b008db7543b1ef7ab8ddcfab523364a1618f55ba6d1d4e",
+      "public_normalized_sha256": "fd6faaa65471832fe2b008db7543b1ef7ab8ddcfab523364a1618f55ba6d1d4e"
+    },
+    "build/vesting-streams-callback-optimized-build.log": {
+      "original_local_log_sha256": "488796a3dcab82cf93fa2f0ef472d0823740ace5c80ddce3ada31bbd784f91ea",
+      "public_normalized_sha256": "488796a3dcab82cf93fa2f0ef472d0823740ace5c80ddce3ada31bbd784f91ea"
+    },
+    "build/vesting-streams-final-build-receiver.log": {
+      "original_local_log_sha256": "2eb6f039e1ffdba3ba8679f9cb071c5272800b84c6415f4758d77d276c072064",
+      "public_normalized_sha256": "2eb6f039e1ffdba3ba8679f9cb071c5272800b84c6415f4758d77d276c072064"
+    },
+    "native/bounty-escrow-final-native.log": {
+      "original_local_log_sha256": "60b0877fc22aab41c478b1efdb86e11abdf7070a279d796429b175788e2a0001",
+      "public_normalized_sha256": "ead8255baea0756dda988ecab5a7931a52afd4fd9e3af802408b429730ba0d84"
+    },
+    "native/lending-market-final-native.log": {
+      "original_local_log_sha256": "cceb68485587d495d04d7ee56bfaab042e48032cf7225ad1fc45aba681dc075f",
+      "public_normalized_sha256": "23f8774d579749cab695166e59edd68aeb4988cc936de02a9bfd5fe9d1f0877c"
+    },
+    "native/multisig-treasury-final-native.log": {
+      "original_local_log_sha256": "8645840b8bfb17650be0ee32e286595765d9ed0397988bd5feea7f265c355cc5",
+      "public_normalized_sha256": "f0a533346c49e0dc8102564ad1547486cead6203e3816b1133ddda5f31b4f275"
+    },
+    "native/procurement-council-callback-optimized-native.log": {
+      "original_local_log_sha256": "5e3e25425a5e8d4041715a50a00eee0ecb8da0236852e6225071bac7ffe4fa5c",
+      "public_normalized_sha256": "6f6d672d7886b6cd5752360424b33251ea42862d5649ee567e969af69e323f9a"
+    },
+    "native/revenue-hub-final-native.log": {
+      "original_local_log_sha256": "518eebf032279fea8e594ad99a6f95ff8825261e6bd938b7ae960f803e8051a9",
+      "public_normalized_sha256": "270efa5590171177631d74ef43dc9c1d3020a4e29de53aac9c31ab4c746b8c62"
+    },
+    "native/subscription-hub-callback-optimized-native.log": {
+      "original_local_log_sha256": "83a223443009ea14f07f1f10b031199e31929d6ad6e2f0368ae1c8460491957e",
+      "public_normalized_sha256": "8ed37ef549dae88418db57dd2b6e580f6e8964771bf438e122f8dc6354516b5f"
+    },
+    "native/vault-amm-final-native.log": {
+      "original_local_log_sha256": "99f13b9df802ba17dcb33a293df7788b77c8fae09110d92158717e439f7ea14c",
+      "public_normalized_sha256": "9d4ec8dfc35ad8d1405c7c4dc56b4eb4e79bfeb9e2eb2e6cadac80f60f14359e"
+    },
+    "native/vesting-streams-callback-optimized-native.log": {
+      "original_local_log_sha256": "16272f2de55e5a26bcc628a803ea9e56927d6c44b54450af4090f36e53f3bb67",
+      "public_normalized_sha256": "c44a2dd46015f196cd0a4eacd53c46914f2c36435a34acf21b795d54e0d03a67"
+    }
+  }
+}

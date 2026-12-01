@@ -1,0 +1,12 @@
+{
+  "exit_code": 0,
+  "result": {
+    "address": "bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127:bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127",
+    "code_hash": "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009",
+    "command": "network-deploy",
+    "expire_at": 1796099607,
+    "message_hash": "182051c1d22e77f2996a1e987794bd9566eec13548fecfde3e714d4ec4b51582",
+    "package_id": "676612bc1e1c1680bbe248b1760d5e92cc0c0f3c4e26130cd190ac58540b3da4",
+    "selected_code_id": "1880c85547524af36eebc856bca56a5c8b70a7ba61337006cbea0dbc63c44058"
+  }
+}

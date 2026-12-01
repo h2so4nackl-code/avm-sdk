@@ -1,0 +1,18 @@
+{
+  "exit_code": 0,
+  "result": {
+    "address": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac:7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac",
+    "command": "network-call",
+    "expire_at": 1796100808,
+    "nonce": 1796100508174,
+    "outcome": {
+      "error": null,
+      "http_status": 200,
+      "message_hash": "8196acb128e23dd146f3427ae492a16c7965d1b9ffd1de68445e15babffa5429",
+      "polls": 1,
+      "posts": 1,
+      "status": "consumed",
+      "url": "http://94.156.178.12:8602/v2/avm/messages"
+    }
+  }
+}

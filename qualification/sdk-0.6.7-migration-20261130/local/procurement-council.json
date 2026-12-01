@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "sdk_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+  "accounting": {
+    "deposited": 3000,
+    "spent": 1000,
+    "reserved": 0,
+    "attempts": 4,
+    "paused": false,
+    "orders": 3,
+    "receipts": 4,
+    "pending": false
+  },
+  "receiver_received": 1000,
+  "receiver_payments": 3,
+  "replay": {
+    "accepted_input_count": 92,
+    "account_state_root": "8df2ad66268c07f7361fe91093a03c2bfcdfb490ac4ca0a02ff352a5c36ca9ac",
+    "command": "replay",
+    "cumulative_fee_shells": "132034759",
+    "receipt_count": 92,
+    "registry_root": "94979256b2ef06387ba720959d0cc1d73b74ac9162c01605ee4e2c85c4b2e718",
+    "status": "ok"
+  },
+  "execution": "actual local-stand WASM; not Shellnet",
+  "measured_memory_peaks_by_code": {
+    "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009": 196608,
+    "cddbb15ad6284c54ffd64a1098beeed18b30ad0446b94f69edeea4ff19dc9943": 196608
+  },
+  "tested_artifact_sha256": {
+    "council": {
+      "contract.wasm": "70585f12d202105b8b124ba126cde09a8aae18e77e191eb40d9425eb7272f735",
+      "contract.acab": "42caf8f18dd2c6863bf2f448ff79b60249c0b9598fbf6fccf80d0a866249c371",
+      "contract.descriptor": "41d8840da3c1c33b6893b48490a413bf94b48f6a3212295610b46af8e6bf39b2"
+    },
+    "receiver": {
+      "contract.wasm": "b28655d44d973df8f2b72eb669692af80e183594a355c39e2790003c8cba2052",
+      "contract.acab": "c85279f8d94fe906c693cebbcb602eeafaed194c0d74eb8b86b5920e62da265e",
+      "contract.descriptor": "f822eedb860c87996d503d97701870fc15d83041b72996de72eee8274bd798db"
+    }
+  },
+  "evidence_sha256": "569cc2fecc6ad7539a11fec147d69b891c1f8f683a1ad3907eff75bc5c4db39f"
+}

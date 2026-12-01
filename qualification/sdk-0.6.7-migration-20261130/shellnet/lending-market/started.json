@@ -1,0 +1,6 @@
+{
+  "network": "Shellnet",
+  "at": 1796077272.9898918,
+  "reuse": "only the fresh dedicated keys generated for this qualification",
+  "no_retry": true
+}

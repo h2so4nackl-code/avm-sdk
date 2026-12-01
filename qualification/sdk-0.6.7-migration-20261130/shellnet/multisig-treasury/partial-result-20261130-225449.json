@@ -1,0 +1,92 @@
+{
+  "project": "multisig-treasury",
+  "at": "2026-11-30T22:54:51.809976+00:00",
+  "address": "e5278ab39f21a58b98d1f5bca306503211d62f570fa624709d4e966f712aaccb:0889656306aacc57458f03aabf0a80e62c0a0e0e90b25d4017765e26487c66de",
+  "state": "active",
+  "code_hash": "747be9bb7cb236e576f86ac37f6df9b3b010d204af4ce6e80f4a6a6d111ea659",
+  "expected_code_hash": "747be9bb7cb236e576f86ac37f6df9b3b010d204af4ce6e80f4a6a6d111ea659",
+  "matches_expected_code": true,
+  "balances": {
+    "2": "4946197"
+  },
+  "application_state": {
+    "threshold": 2,
+    "frozen": 1,
+    "delay": 60,
+    "ops": 4,
+    "next_id": 2,
+    "owners": [
+      "d991342ebfe94a19524fcf821eac422e694733d45dec75c68c2fdc5d78bbe9b0",
+      "7b01d0abd742696036e86639d35c2bc973d904f53df1a6c113bb5cd14a6a20d5",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "balances": {
+      "2": 1000000
+    },
+    "policies": {},
+    "proposals": [
+      {
+        "id": 1,
+        "kind": 7,
+        "status": 1,
+        "proposer": 0,
+        "approvals": 1,
+        "created": 1796078431,
+        "eta": 0,
+        "expires": 1796164831,
+        "currency": 0,
+        "aux": 0,
+        "amount": 0
+      }
+    ],
+    "pending": 0
+  },
+  "events": [
+    {
+      "chain_order": "76b0dfb560067000000000000000000000000000000000000000000000000000000000000000000004c010100",
+      "time": 1796078422,
+      "kind": "EXTERNAL",
+      "event_name": "msig.frozen",
+      "event_class": "1460432132794833259",
+      "src_dapp_id": "e5278ab39f21a58b98d1f5bca306503211d62f570fa624709d4e966f712aaccb",
+      "src_account": "0889656306aacc57458f03aabf0a80e62c0a0e0e90b25d4017765e26487c66de",
+      "topics": [
+        "d991342ebfe94a19524fcf821eac422e694733d45dec75c68c2fdc5d78bbe9b0"
+      ],
+      "fields": [
+        {
+          "name": "by",
+          "type": "data",
+          "value": "d991342ebfe94a19524fcf821eac422e694733d45dec75c68c2fdc5d78bbe9b0"
+        }
+      ]
+    }
+  ],
+  "rejected_external_message": "96ba8f12febae1d7ddb0c595e9864db0677b774b30530b089f78f574ffd64784",
+  "status_readback": {
+    "exit_code": 2,
+    "stdout": "{\n  \"command\": \"network-status\",\n  \"outcome\": {\n    \"error\": {\n      \"code\": \"404 Not Found\",\n      \"data\": null,\n      \"message\": \"This node does not know the message (never queued here, or forgotten)\"\n    },\n    \"http_status\": 404,\n    \"message_hash\": \"96ba8f12febae1d7ddb0c595e9864db0677b774b30530b089f78f574ffd64784\",\n    \"status\": \"failed\",\n    \"url\": \"http://94.156.178.12:8602/v2/avm/messages/96ba8f12febae1d7ddb0c595e9864db0677b774b30530b089f78f574ffd64784\"\n  }\n}\n",
+    "stderr": ""
+  },
+  "error_at_submission": {
+    "code": "MESSAGE_REJECTED",
+    "data": {
+      "account_id": "",
+      "current_time": "1796078441119",
+      "dapp_id": "",
+      "exit_code": null,
+      "message_hash": "96ba8f12febae1d7ddb0c595e9864db0677b774b30530b089f78f574ffd64784",
+      "producers": [
+        "shellnet-2.testbk.ackinacki.org"
+      ],
+      "thread_id": "00000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "message": "the external buys no execution fuel"
+  },
+  "financial_settlement_demonstrated": false
+}

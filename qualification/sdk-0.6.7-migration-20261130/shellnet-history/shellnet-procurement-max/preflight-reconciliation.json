@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-01T04:26:00.480461+00:00",
+  "prior_auto_review_rejection": "Continuation rejected because quote message_hash/pending was interpreted as possible submit; required status/account reconciliation.",
+  "official_documentation": {
+    "file": "docs/cli-reference.md",
+    "sha256": "04d63b494eff13a59e22d5567f95c961f766c6c25b6969a0c38d6035cfc1a17c",
+    "lines": "161-163",
+    "excerpt": "--quote-address prints the address, package and selection ids without sending: fund the address first"
+  },
+  "saved_command_has_quote_address": true,
+  "quote_result_has_submission_outcome": false,
+  "public_message_status": "404: never queued here or forgotten; not standalone proof of no send",
+  "sdk_account_read_after_rejection": {
+    "state": "absent"
+  },
+  "conclusion": "Journal records address quotation only. No submit was invoked: stopped on absent-vs-no_code preflight assertion. Same keys/address may proceed with first mint/deploy, not replay.",
+  "other_unconfirmed_mint": "Separate old co-wallet mint f95f2c... remains unconfirmed and is not repeated or used as funding proof."
+}

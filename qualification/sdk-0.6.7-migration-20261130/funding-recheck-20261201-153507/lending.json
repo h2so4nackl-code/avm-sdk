@@ -1,0 +1,29 @@
+{
+  "name": "lending",
+  "address": "ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8:ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8",
+  "expected_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57",
+  "at_utc": "2026-12-01T15:35:08.573833+00:00",
+  "operation": "GET account via pinned official SDK reader; no authentication or submit",
+  "account": {
+    "state": "active",
+    "account_hash": "017fcfbb7bda5336e63e777e396132483b0fa6c12f6ea2ce4f69ac4818878988",
+    "account_id": "ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8",
+    "balances": {
+      "2": "9784227"
+    },
+    "code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57",
+    "last_trans_lt": 1578944,
+    "storage_bytes": 4587,
+    "storage_last_paid": 1796077405,
+    "storage_due_payment": null,
+    "data_bytes": 4528,
+    "data_sha256": "6cae075075b9fe0474cbb7f32ea693166e287cb46f0e7976c53c925ac0c767a5"
+  },
+  "required_asset_balances": {
+    "0": "0",
+    "1": "0",
+    "7": "0",
+    "9": "0"
+  },
+  "matches_expected_code": true
+}

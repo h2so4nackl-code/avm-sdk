@@ -1,0 +1,29 @@
+{
+  "name": "procurement",
+  "address": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150:cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+  "expected_code_hash": "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009",
+  "at_utc": "2026-12-01T15:35:08.561370+00:00",
+  "operation": "GET account via pinned official SDK reader; no authentication or submit",
+  "account": {
+    "state": "active",
+    "account_hash": "651a4e3f276d97130a9594e6441e1a027a5245b51f038763b9e017d85b325ecf",
+    "account_id": "cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+    "balances": {
+      "2": "99482700"
+    },
+    "code_hash": "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009",
+    "last_trans_lt": 1712922,
+    "storage_bytes": 12395,
+    "storage_last_paid": 1796099340,
+    "storage_due_payment": null,
+    "data_bytes": 12336,
+    "data_sha256": "793831ea640e337046ecd45eba6c4c4c51a0015c1a4eeeb0b390211aff45bfee"
+  },
+  "required_asset_balances": {
+    "0": "0",
+    "1": "0",
+    "7": "0",
+    "9": "0"
+  },
+  "matches_expected_code": true
+}

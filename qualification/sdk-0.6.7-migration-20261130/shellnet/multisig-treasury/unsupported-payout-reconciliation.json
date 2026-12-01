@@ -1,0 +1,30 @@
+{
+  "old_message_hash": "9f448fc74ecd18726848ea43baaaa715061b8a763944ed18de4e2cc4c072fd48",
+  "public_state": {
+    "threshold": 2,
+    "frozen": 0,
+    "delay": 60,
+    "ops": 2,
+    "next_id": 1,
+    "owners": [
+      "d991342ebfe94a19524fcf821eac422e694733d45dec75c68c2fdc5d78bbe9b0",
+      "7b01d0abd742696036e86639d35c2bc973d904f53df1a6c113bb5cd14a6a20d5",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "balances": {
+      "2": 1000000
+    },
+    "policies": {},
+    "proposals": [],
+    "pending": 0
+  },
+  "confirmed": "No payout, proposal or pending entry is present; fee-only SHELL deposit remains accounted",
+  "source_rule": "KIND_TRANSFER rejects currency == SHELL_CURRENCY_ID (2)",
+  "prior_contract_exit_status": "not exposed by consumed receipt; not asserted from source alone",
+  "new_operations": "freeze and distinct UNFREEZE governance proposal; never repeat payout"
+}

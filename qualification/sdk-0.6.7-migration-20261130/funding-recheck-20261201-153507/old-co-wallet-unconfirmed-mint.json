@@ -1,0 +1,27 @@
+{
+  "name": "old-co-wallet-unconfirmed-mint",
+  "address": "bab3094c8f140bb1dfbe649ecd5633656b6a2e283cd65eb203fe0e9157f5748e:bab3094c8f140bb1dfbe649ecd5633656b6a2e283cd65eb203fe0e9157f5748e",
+  "at_utc": "2026-12-01T15:35:10.063249+00:00",
+  "operation": "GET account via pinned official SDK reader; no authentication or submit",
+  "account": {
+    "state": "active",
+    "account_hash": "4965a63d3c06f0a09dcfcd96da2b32d7819c2eeb9a2510ac0ffe5a3aaca6d412",
+    "account_id": "bab3094c8f140bb1dfbe649ecd5633656b6a2e283cd65eb203fe0e9157f5748e",
+    "balances": {
+      "2": "126722446"
+    },
+    "code_hash": "271bd9150f10661dde4e5dccc529ebd3c66eed379db83d8bbda169be78d56fd4",
+    "last_trans_lt": 1696864,
+    "storage_bytes": 6251,
+    "storage_last_paid": 1796096711,
+    "storage_due_payment": null,
+    "data_bytes": 6192,
+    "data_sha256": "7553c5936768d53b4c4633a04131b97db1b0801142a8c5bf17913d9e59e902ad"
+  },
+  "required_asset_balances": {
+    "0": "0",
+    "1": "0",
+    "7": "0",
+    "9": "0"
+  }
+}

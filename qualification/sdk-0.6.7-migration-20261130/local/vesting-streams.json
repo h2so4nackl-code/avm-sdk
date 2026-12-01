@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "accounting": {
+    "funded": true,
+    "time": 1800000403,
+    "attempts": 10,
+    "claimed": 1100,
+    "refunded": 800,
+    "pending": 0,
+    "held": 0,
+    "streams": [
+      {
+        "cancelled": true,
+        "cutoff": 1800000260,
+        "cap": 400,
+        "claimed": 400,
+        "refunded": 600,
+        "pending": [
+          0,
+          0
+        ]
+      },
+      {
+        "cancelled": true,
+        "cutoff": 1800000350,
+        "cap": 400,
+        "claimed": 400,
+        "refunded": 200,
+        "pending": [
+          0,
+          0
+        ]
+      },
+      {
+        "cancelled": false,
+        "cutoff": 0,
+        "cap": 0,
+        "claimed": 300,
+        "refunded": 0,
+        "pending": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "receivers": [
+    [
+      400,
+      600
+    ],
+    [
+      400,
+      200
+    ],
+    [
+      300,
+      0
+    ]
+  ],
+  "replay": {
+    "accepted_input_count": 107,
+    "account_state_root": "1436ea868c36fac420e2a1491a7740b03f50bf897b6b062850dc0ae8ccd04c25",
+    "command": "replay",
+    "cumulative_fee_shells": "32240722",
+    "receipt_count": 107,
+    "registry_root": "7c5798e8de0063a9d3e21e2fc649b6b5201a1c4d0758d33e9a1080290352423b",
+    "status": "ok"
+  },
+  "sdk_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+  "execution": "actual local-stand WASM; not Shellnet",
+  "measured_memory_peaks_by_code": {
+    "3febb5da9ed87d2bb9a997bba2206f2ee262a9d29190a638c9b4025139e13427": 196608,
+    "6027f7a8d6c1509f621f43b49ace70c9fc8e4da8dda4ae48926f48c4fa382054": 196608
+  },
+  "tested_artifact_sha256": {
+    "vesting": {
+      "contract.wasm": "cf4490d498318c3530a4579c2106b2fbc76114cdcadf95ac14c8fa3d6a8e91e5",
+      "contract.acab": "07d677881274e86aff0f62ef84a1cc73cbf00769ea637a9b6bc0c052fe13f7a6",
+      "contract.descriptor": "c6f611765470f2326968f972c1bdd767507c5232654cf2dc91d33d94c9abd83b"
+    },
+    "receiver": {
+      "contract.wasm": "fb22792467489cfbf5db22120b9745af79e6fdf3ccf63911ca6ba19915863678",
+      "contract.acab": "6c3ded56271ea6a0ec31f69d8bd947cf98a05b3b36c58d71fa92de4e251e1182",
+      "contract.descriptor": "fd60943d4fd7e8500b27de722d70b425dac1bb29c42919c47984d85650360109"
+    }
+  },
+  "evidence_sha256": "1e5e5f6ad106d33274ac71b240037d0b8bb753fdd1ad33204af836a23c49d4b1"
+}

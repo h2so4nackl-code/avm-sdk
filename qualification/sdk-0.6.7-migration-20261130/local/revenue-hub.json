@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "audit_state_limits": {
+    "data_bytes": 71732,
+    "canonical_account_bytes": 71791,
+    "first_post_init_mode": "DataPatchList"
+  },
+  "accounting": {
+    "received": 10010,
+    "paid": 10010,
+    "claimable": 0,
+    "pending": 0,
+    "dust": 0,
+    "paused": false,
+    "claim_attempts": 5,
+    "members": [
+      {
+        "claimable": 0,
+        "paid": 5005,
+        "pending": 0,
+        "last_callback_lt": 126
+      },
+      {
+        "claimable": 0,
+        "paid": 3003,
+        "pending": 0,
+        "last_callback_lt": 137
+      },
+      {
+        "claimable": 0,
+        "paid": 2002,
+        "pending": 0,
+        "last_callback_lt": 151
+      }
+    ]
+  },
+  "receiver_totals": [
+    5005,
+    3003,
+    2002
+  ],
+  "audit_totals": [
+    5005,
+    3003,
+    2002
+  ],
+  "audit_counts": [
+    2,
+    1,
+    1
+  ],
+  "semantic_duplicate_audit_did_not_double_credit": true,
+  "replay": {
+    "accepted_input_count": 106,
+    "account_state_root": "2f1c437cdf4a0466d001a9add0c05050c49419b40ba0ecf3dc409bd8f77a48b5",
+    "command": "replay",
+    "cumulative_fee_shells": "17220946",
+    "receipt_count": 106,
+    "registry_root": "46d74fad3cb7229f0bbc990dead951c00ce67881d3a7cf9eb0c86611fff12d91",
+    "status": "ok"
+  },
+  "sdk_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+  "execution": "actual local-stand WASM; not Shellnet",
+  "measured_memory_peaks_by_code": {
+    "e61e167dbed005e39f9c303d5b7085c81b810d18f30f4382177f590fd65aa201": 196608,
+    "63bc141a35f17c6004b34725a8015a10afcc85d4b2ab0af07b5bc44adea3fc16": 393216,
+    "4efd783df7dd2394ddd57f9fb084af932d07f6a97b079e5d98b9e8c4223eb313": 196608
+  },
+  "evidence_sha256": "ad3be010ecc023a405239bf7b980048ad6e8f73e1cb593687ce12f957c955cb0"
+}

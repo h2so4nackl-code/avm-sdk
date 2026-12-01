@@ -1,0 +1,7 @@
+{
+  "address": "e5278ab39f21a58b98d1f5bca306503211d62f570fa624709d4e966f712aaccb:0889656306aacc57458f03aabf0a80e62c0a0e0e90b25d4017765e26487c66de",
+  "name": "msig.frozen",
+  "exit_code": 0,
+  "stdout": "[\n  {\n    \"chain_order\": \"76b0dfb560067000000000000000000000000000000000000000000000000000000000000000000004c010100\",\n    \"time\": 1796078422,\n    \"kind\": \"EXTERNAL\",\n    \"event_name\": \"msig.frozen\",\n    \"event_class\": \"1460432132794833259\",\n    \"src_dapp_id\": \"e5278ab39f21a58b98d1f5bca306503211d62f570fa624709d4e966f712aaccb\",\n    \"src_account\": \"0889656306aacc57458f03aabf0a80e62c0a0e0e90b25d4017765e26487c66de\",\n    \"topics\": [\n      \"d991342ebfe94a19524fcf821eac422e694733d45dec75c68c2fdc5d78bbe9b0\"\n    ],\n    \"fields\": [\n      {\n        \"name\": \"by\",\n        \"type\": \"data\",\n        \"value\": \"d991342ebfe94a19524fcf821eac422e694733d45dec75c68c2fdc5d78bbe9b0\"\n      }\n    ]\n  }\n]\n",
+  "stderr": ""
+}

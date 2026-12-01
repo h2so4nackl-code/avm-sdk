@@ -1,0 +1,6 @@
+{
+  "reason": "Local missing child/cfg import after factory was confirmed Active; application plan, mint and submit were never reached. Same protected task keys and confirmed factory retained.",
+  "network": "Shellnet",
+  "factory_deploy_repeated": false,
+  "automatic_external_retry": false
+}

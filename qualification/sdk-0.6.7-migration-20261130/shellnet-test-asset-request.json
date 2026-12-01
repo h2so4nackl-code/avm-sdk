@@ -1,0 +1,67 @@
+{
+  "network": "Shellnet only",
+  "at": "2026-12-01T04:38:27.604748+00:00",
+  "test_funding_recipient": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150:754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+  "recipient_role": "Fresh task-only bootstrap wallet; private signing key remains local and protected. It is not an owner existing wallet.",
+  "required_assets": [
+    {
+      "ecc_id": 1,
+      "name": "NACKL",
+      "projects": [
+        "bounty-escrow",
+        "revenue-hub",
+        "vesting-streams"
+      ],
+      "official_status": "SDK network.md documents owner-only minter. Need operator-provided test allocation or an official supported faucet route.",
+      "official_minter_address": "0c645e8bb3606e494feaabc3c5b185afd572c0b60936030477fcc84cf5d2f812:0c645e8bb3606e494feaabc3c5b185afd572c0b60936030477fcc84cf5d2f812"
+    },
+    {
+      "ecc_id": 0,
+      "name": "configured principal, denomination unconfirmed on Shellnet",
+      "projects": [
+        "procurement-council",
+        "subscription-hub"
+      ],
+      "official_status": "No public mint/funding route demonstrated; operator must confirm supported asset and units."
+    },
+    {
+      "ecc_id": 7,
+      "name": "configured C7, denomination unconfirmed on Shellnet",
+      "projects": [
+        "vault-amm",
+        "multisig-treasury",
+        "lending-market",
+        "subscription-hub"
+      ],
+      "official_status": "Local synthetic fixture does not establish a Shellnet asset; need supported issuance/funding route and units."
+    },
+    {
+      "ecc_id": 9,
+      "name": "configured C9, denomination unconfirmed on Shellnet",
+      "projects": [
+        "vault-amm",
+        "multisig-treasury",
+        "lending-market"
+      ],
+      "official_status": "Local synthetic fixture does not establish a Shellnet asset; need supported issuance/funding route and units."
+    }
+  ],
+  "no_request_for_private_keys": true,
+  "no_real_funds_required": true,
+  "next_step": "Confirm official Shellnet asset IDs/denominations and supported free funding method before assigning amounts or sending any new calls. Read and verify balances; then run guarded application settlement scenarios. Do not retry historical unconfirmed mint.",
+  "amounts": "Not asserted as available or requested as real money. Test quantities must be derived after the operator confirms the live denomination.",
+  "official_source": "https://github.com/gosh-sh/avm-sdk/blob/6adc85f1ff3764e5735e14426f5ffd2b21a8deb2/docs/network.md#shellnet",
+  "fee_isolation": "Subscription and Multisig forbid SHELL as payout principal; configuring fee currency as principal is not used to fabricate settlement coverage.",
+  "fixture_principal_budget": {
+    "currency_id": 1,
+    "raw_units_by_project": {
+      "bounty-escrow": 1000,
+      "revenue-hub": 10010,
+      "vesting-streams": 1900
+    },
+    "total_raw_units": 12910,
+    "source": "local accounting fixtures; not a live quote or UI-token conversion",
+    "funding_authorized_by_this_record": false
+  },
+  "latest_recheck": "funding-recheck-20261201-153507/summary.json"
+}

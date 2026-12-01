@@ -1,0 +1,155 @@
+{
+  "status": "APPLICATION_OPERATIONS_CONFIRMED",
+  "network": "Shellnet",
+  "address": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f:9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+  "factory": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f:38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f",
+  "code_hash": "5b66dfd8d17ef2420a1c44740a024d86dffe99f616348185d44d9fd3fe408c66",
+  "operations": [
+    "initialize ECC0/ECC7",
+    "customer wallet open",
+    "merchant registration",
+    "merchant plan created via separate full-address wallet"
+  ],
+  "before_sha256": "e4d9ada3264f5f14983cc5ef985ae9f27a86144a5a3f3e3c7c0fab3f54653798",
+  "after_sha256": "f2299823935b664f6a6339699419b93ad42f69bd19b6a80002d2e173b8dda181",
+  "final_balances": {
+    "2": "99619152"
+  },
+  "events": [
+    {
+      "chain_order": "76b0e4dc80067000000000000000000000000000000000000000000000000000000000000000000004cfaaa00",
+      "time": 1796099528,
+      "kind": "EXTERNAL",
+      "event_name": "subscriptions.changed",
+      "event_class": "15485229750200963157",
+      "src_dapp_id": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f",
+      "src_account": "9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+      "topics": [],
+      "fields": [
+        {
+          "name": "asset0_liability",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "asset1_liability",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "kind",
+          "type": "u64",
+          "value": "0"
+        },
+        {
+          "name": "subscription",
+          "type": "u64",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "chain_order": "76b0e4dc90067000000000000000000000000000000000000000000000000000000000000000000004cfaad00",
+      "time": 1796099529,
+      "kind": "EXTERNAL",
+      "event_name": "subscriptions.changed",
+      "event_class": "15485229750200963157",
+      "src_dapp_id": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f",
+      "src_account": "9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+      "topics": [],
+      "fields": [
+        {
+          "name": "asset0_liability",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "asset1_liability",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "kind",
+          "type": "u64",
+          "value": "6"
+        },
+        {
+          "name": "subscription",
+          "type": "u64",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "chain_order": "76b0e4dc90067000000000000000000000000000000000000000000000000000000000000000000004cfaae00",
+      "time": 1796099529,
+      "kind": "EXTERNAL",
+      "event_name": "subscriptions.changed",
+      "event_class": "15485229750200963157",
+      "src_dapp_id": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f",
+      "src_account": "9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+      "topics": [],
+      "fields": [
+        {
+          "name": "asset0_liability",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "asset1_liability",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "kind",
+          "type": "u64",
+          "value": "6"
+        },
+        {
+          "name": "subscription",
+          "type": "u64",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "chain_order": "76b0e4dca0067000000000000000000000000000000000000000000000000000000000000000000004cfab000",
+      "time": 1796099530,
+      "kind": "EXTERNAL",
+      "event_name": "subscriptions.changed",
+      "event_class": "15485229750200963157",
+      "src_dapp_id": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f",
+      "src_account": "9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+      "topics": [],
+      "fields": [
+        {
+          "name": "asset0_liability",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "asset1_liability",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "kind",
+          "type": "u64",
+          "value": "7"
+        },
+        {
+          "name": "subscription",
+          "type": "u64",
+          "value": "0"
+        }
+      ]
+    }
+  ],
+  "financial_scenario_demonstrated": false,
+  "remaining_blocker": "No documented public Shellnet funding route for the configured non-SHELL principal assets",
+  "artifact_sha256": {
+    "contract.acab": "787ee83137bf52f686ab64ffe8794ac23c54122ab832df6ffd1456dcb949d155",
+    "contract.descriptor": "5de69ae3bec3d6aff50d03179dff4e41d60d6a381891bf946c261d75f13bb4f5",
+    "contract.wasm": "b349aeef862722cd35bf3f0d342f1f290023545170b4d517c70843d902e55561"
+  }
+}

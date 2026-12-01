@@ -1,0 +1,276 @@
+{
+  "status": "APPLICATION_STATE_TRANSITIONS_CONFIRMED",
+  "network": "Shellnet",
+  "address": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150:cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+  "code_hash": "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009",
+  "initial": {
+    "paused": false,
+    "resume_votes": 0,
+    "deposited": 0,
+    "spent": 0,
+    "reserved": 0,
+    "data_sha256": "793831ea640e337046ecd45eba6c4c4c51a0015c1a4eeeb0b390211aff45bfee"
+  },
+  "paused": {
+    "paused": true,
+    "resume_votes": 0,
+    "deposited": 0,
+    "spent": 0,
+    "reserved": 0,
+    "data_sha256": "7bf3e81282f8014b7a682b1a66f653a32f2d856cfaec7fe3756352776cc99d7d"
+  },
+  "one_vote": {
+    "paused": true,
+    "resume_votes": 1,
+    "deposited": 0,
+    "spent": 0,
+    "reserved": 0,
+    "data_sha256": "6bd19b3673ad69035cbe1f6ebcd5bd913a0070e34c5af0a38e0d371f834965b1"
+  },
+  "quorum_resumed": {
+    "paused": false,
+    "resume_votes": 0,
+    "deposited": 0,
+    "spent": 0,
+    "reserved": 0,
+    "data_sha256": "793831ea640e337046ecd45eba6c4c4c51a0015c1a4eeeb0b390211aff45bfee"
+  },
+  "init_events": [
+    {
+      "chain_order": "76b0e4cf70067000000000000000000000000000000000000000000000000000000000000000000004cf83200",
+      "time": 1796099319,
+      "kind": "EXTERNAL",
+      "event_name": "avm.account.init",
+      "event_class": "1710354891777980240",
+      "src_dapp_id": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+      "src_account": "cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+      "topics": [],
+      "fields": [
+        {
+          "name": "account",
+          "type": "address",
+          "value": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150:cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516"
+        },
+        {
+          "name": "init_data_hash",
+          "type": "data",
+          "value": "8df33f8e338d7da48230770dfdaab10a557549b42acabb383344048d01bed12d"
+        },
+        {
+          "name": "owner",
+          "type": "data",
+          "value": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150"
+        },
+        {
+          "name": "package",
+          "type": "data",
+          "value": "676612bc1e1c1680bbe248b1760d5e92cc0c0f3c4e26130cd190ac58540b3da4"
+        },
+        {
+          "name": "salt",
+          "type": "data",
+          "value": "70726f637572656d656e742d6170702d6d6178696d756d2d7634"
+        },
+        {
+          "name": "selected_code",
+          "type": "data",
+          "value": "1880c85547524af36eebc856bca56a5c8b70a7ba61337006cbea0dbc63c44058"
+        },
+        {
+          "name": "ui_name",
+          "type": "data",
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "application_events": [
+    {
+      "chain_order": "76b0e4cfe0067000000000000000000000000000000000000000000000000000000000000000000004cf84500",
+      "time": 1796099326,
+      "kind": "EXTERNAL",
+      "event_name": "procurement.changed",
+      "event_class": "15469991095033308290",
+      "src_dapp_id": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+      "src_account": "cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+      "topics": [],
+      "fields": [
+        {
+          "name": "available",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "kind",
+          "type": "u64",
+          "value": "0"
+        },
+        {
+          "name": "order",
+          "type": "u64",
+          "value": "255"
+        },
+        {
+          "name": "reserved",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "spent",
+          "type": "u128",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "chain_order": "76b0e4d040067000000000000000000000000000000000000000000000000000000000000000000004cf85900",
+      "time": 1796099332,
+      "kind": "EXTERNAL",
+      "event_name": "procurement.changed",
+      "event_class": "15469991095033308290",
+      "src_dapp_id": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+      "src_account": "cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+      "topics": [],
+      "fields": [
+        {
+          "name": "available",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "kind",
+          "type": "u64",
+          "value": "3"
+        },
+        {
+          "name": "order",
+          "type": "u64",
+          "value": "255"
+        },
+        {
+          "name": "reserved",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "spent",
+          "type": "u128",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "chain_order": "76b0e4d050067000000000000000000000000000000000000000000000000000000000000000000004cf85c00",
+      "time": 1796099333,
+      "kind": "EXTERNAL",
+      "event_name": "procurement.changed",
+      "event_class": "15469991095033308290",
+      "src_dapp_id": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+      "src_account": "cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+      "topics": [],
+      "fields": [
+        {
+          "name": "available",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "kind",
+          "type": "u64",
+          "value": "4"
+        },
+        {
+          "name": "order",
+          "type": "u64",
+          "value": "255"
+        },
+        {
+          "name": "reserved",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "spent",
+          "type": "u128",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "chain_order": "76b0e4d0c0067000000000000000000000000000000000000000000000000000000000000000000004cf87000",
+      "time": 1796099340,
+      "kind": "EXTERNAL",
+      "event_name": "procurement.changed",
+      "event_class": "15469991095033308290",
+      "src_dapp_id": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+      "src_account": "cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+      "topics": [],
+      "fields": [
+        {
+          "name": "available",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "kind",
+          "type": "u64",
+          "value": "4"
+        },
+        {
+          "name": "order",
+          "type": "u64",
+          "value": "255"
+        },
+        {
+          "name": "reserved",
+          "type": "u128",
+          "value": "0"
+        },
+        {
+          "name": "spent",
+          "type": "u128",
+          "value": "0"
+        }
+      ]
+    }
+  ],
+  "wallet_callback_events": [
+    {
+      "chain_order": "76b0e4d0c0067000000000000000000000000000000000000000000000000000000000000000000004cf87100",
+      "time": 1796099340,
+      "kind": "EXTERNAL",
+      "event_name": "wallet.callback",
+      "event_class": "11220642207492267559",
+      "src_dapp_id": "bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127",
+      "src_account": "bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127",
+      "topics": [
+        "7ee2f1cda78fb21777e810127f6e8e186d43f0a6b38e33439bf066786d973a36"
+      ],
+      "fields": [
+        {
+          "name": "extra",
+          "type": "data",
+          "value": "020000009f860100000000000000000000000000"
+        },
+        {
+          "name": "status_code",
+          "type": "u64",
+          "value": "0"
+        }
+      ]
+    }
+  ],
+  "remaining_balances": {
+    "factory": {
+      "2": "99678219"
+    },
+    "co_wallet": {
+      "2": "99606204"
+    },
+    "application": {
+      "2": "99482700"
+    }
+  },
+  "financial_settlement_demonstrated": false,
+  "blocker": "currency-0 principal has no documented public Shellnet funding route"
+}

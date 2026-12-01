@@ -1,0 +1,188 @@
+    Blocking waiting for file lock on package cache
+   Compiling avm-contract-sdk v0.1.1 (/root/h2so4-sdk067-build-20261130/avm-bounty-escrow/vendor/avm-contract-sdk)
+   Compiling avm-wallet-gateway v0.1.0 (/root/h2so4-sdk067-build-20261130/avm-bounty-escrow/support/wallet-gateway)
+   Compiling avm-bounty-escrow v0.1.0 (/root/h2so4-sdk067-build-20261130/avm-bounty-escrow/contracts/escrow)
+   Compiling avm-bounty-receiver v0.1.0 (/root/h2so4-sdk067-build-20261130/avm-bounty-escrow/contracts/receiver)
+   Compiling avm-bounty-tests v0.1.0 (/root/h2so4-sdk067-build-20261130/avm-bounty-escrow/tests)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4m 12s
+     Running unittests src/lib.rs (target/debug/deps/avm_bounty_escrow-24b8f2abc5d3b745)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src/lib.rs (target/debug/deps/avm_bounty_receiver-77a2f9a25b2048b8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/debug/deps/avm_bounty_tests-85189e654dae94ef)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/regression.rs (target/debug/deps/regression-063e9746032403ef)
+
+running 35 tests
+test approval_requires_owner_and_submission ... ok
+test approving_an_old_revision_fails ... ok
+test config_and_state_reject_truncation_without_panics ... ok
+test config_rejects_invalid_count_and_amounts ... ok
+test config_rejects_overflow_and_wrong_total ... ok
+test config_rejects_zero_or_alias_destinations ... ok
+test config_rejects_zero_or_duplicate_identities ... ok
+test config_roundtrip_and_state_roundtrip ... ok
+test corruption_of_accounting_or_pending_fields_fails_closed ... ok
+test deadline_is_exclusive_for_submit_and_approve ... ok
+test deployment_envelope_lengths_are_checked ... ok
+test external_callback_impersonation_is_rejected ... ok
+test failed_refund_keeps_unapproved_balance_claimable ... ok
+test failed_transfer_returns_principal_and_can_retry ... ok
+test failure_without_exact_return_cannot_unlock ... ok
+test funding_is_exact_and_once ... ok
+test funding_requires_owner_and_live_deadline ... ok
+test attempt_budget_is_bounded_without_forgetting_old_receipts ... ok
+test init_requires_owner_signature ... ok
+test malformed_arguments_and_attached_value_have_no_effects ... ok
+test old_failure_cannot_settle_a_new_attempt ... ok
+test only_shell_can_be_donated_to_execution_fees ... ok
+test ordinary_internal_message_cannot_impersonate_callback ... ok
+test pay_requires_approval_and_authorization ... ok
+test payout_refuses_insolvent_principal_or_missing_fee_reserve ... ok
+test pending_transfer_blocks_second_payment_and_refund ... ok
+test receiver_binding_is_owner_only_and_immutable ... ok
+test refund_excludes_approved_work_and_allows_late_payment ... ok
+test reserved_config_and_state_bytes_are_canonical ... ok
+test status_is_nonmutating_and_available_while_pending ... ok
+test submit_requires_worker_and_nonzero_hash ... ok
+test successful_callback_settles_once ... ok
+test unfunded_contract_rejects_work_and_refund ... ok
+test wrong_receiver_and_wrong_receipt_are_rejected ... ok
+test generated_action_sequences_preserve_principal_conservation ... ok
+
+test result: ok. 35 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.97s
+
+     Running unittests src/lib.rs (target/debug/deps/avm_contract_sdk-84cc4a9a1f2fdd32)
+
+running 4 tests
+test output::work::checked_sizes_reject_arithmetic_overflow ... ok
+test output::writer_tests::batch_output_preserves_count_mode_and_failed_index_checks ... ok
+test output::writer_tests::direct_message_output_writes_once_without_the_vec_growth_path ... ok
+test output::writer_tests::ten_thousand_wallet_sized_outputs_remove_observed_vec_growth_and_copy ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.90s
+
+     Running tests/canonical_io.rs (target/debug/deps/canonical_io-7968ca17785433b9)
+
+running 3 tests
+test acbi_decode_and_acbo_encode_preserve_indexes_and_statuses ... ok
+test malformed_or_noncanonical_frames_fail_closed ... ok
+test output_bytes_and_error_precedence_are_frozen ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/crypto.rs (target/debug/deps/crypto-6b57884af5975da3)
+
+running 4 tests
+test contract_crypto_public_types_are_safe_and_fixed ... ok
+test native_blake3_fails_explicitly - should panic ... ok
+test native_ed25519_fails_explicitly - should panic ... ok
+test native_sha256_fails_explicitly - should panic ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/deploy_accessors.rs (target/debug/deps/deploy_accessors-9932acd45998f3d5)
+
+running 5 tests
+test code_deploy_init_reads_its_constructor_with_a_nonzero_function_count ... ok
+test constructor_accessors_borrow_only_the_requested_payload_for_both_callers ... ok
+test deploy_accessor_requires_the_deploy_flag ... ok
+test malformed_header_flags_keys_and_lengths_fail_closed ... ok
+test every_truncated_envelope_and_a_trailing_byte_are_rejected ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests/ecc_only.rs (target/debug/deps/ecc_only-bf3d5b9783ae9864)
+
+running 4 tests
+test ecc_only_batch_frame_has_no_unnamed_balance_slot ... ok
+test ecc_only_message_frames_preserve_every_currency_and_wire_field ... ok
+test ecc_only_outbound_bytes_keep_fee_and_each_transferred_ecc_distinct ... ok
+test ecc_only_frames_reject_truncation_duplicate_currency_and_reserved_bytes ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+     Running tests/internal_event_reads.rs (target/debug/deps/internal_event_reads-2e8de54af5b3fc71)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mint_output.rs (target/debug/deps/mint_output-04541c657337f088)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/outbound_event_reads.rs (target/debug/deps/outbound_event_reads-7afeb63a9f3c53ff)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/owner_key.rs (target/debug/deps/owner_key-aadc6d4cbd66f046)
+
+running 4 tests
+test reads_the_key_at_the_declared_offset_including_at_the_end_of_data ... ok
+test an_out_of_range_overflowing_or_zero_slot_is_no_key ... ok
+test set_rejects_a_slot_outside_the_data_and_changes_nothing ... ok
+test set_writes_only_the_slot_and_rotates_the_key ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running unittests src/lib.rs (target/debug/deps/avm_wallet_gateway-a9ac3f47cd0e1149)
+
+running 9 tests
+test tests::child_setup_rejects_other_dapp_and_inline_publication ... ok
+test tests::bootstrap_blocks_application_and_foreign_setup ... ok
+test tests::failed_business_call_does_not_write_gateway ... ok
+test tests::full_wallet_identity ... ok
+test tests::initialize_exactly_once_preserves_owner_and_bindings ... ok
+test tests::patch_offset_cannot_modify_control_header ... ok
+test tests::preserve_owner_and_bindings_on_full_update ... ok
+test tests::reject_duplicate_key_or_wallet ... ok
+test tests::reject_zero_and_capacity ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+   Doc-tests avm_bounty_escrow
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+   Doc-tests avm_bounty_receiver
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests avm_bounty_tests
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests avm_contract_sdk
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests avm_wallet_gateway
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s

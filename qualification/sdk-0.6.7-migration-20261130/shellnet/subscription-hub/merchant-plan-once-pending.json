@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-01T04:32:09.397795+00:00",
+  "command": [
+    "/root/h2so4-sdk067-build-20261130/sdk/bin/avm-local-stand",
+    "network-call",
+    "--endpoint",
+    "http://94.156.178.12:8602",
+    "--bm-endpoint",
+    "http://shellnet.ackinacki.org:80",
+    "--wasmtime-profile",
+    "/mnt/f/H2SO4/avm-sdk067-shellnet-20261130/sdk/avm-sdk-linux-x86_64/profiles/wasmtime-release-profile.v1",
+    "--key",
+    "<private dedicated test key>",
+    "--address",
+    "bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127:bb227c419692e8fe10908044362b77e451c486df609aadf2c32efca45fa6e127",
+    "--acab",
+    "/mnt/f/H2SO4/avm-sdk067-shellnet-20261130/repos/avm-procurement-council/contracts/council/target/avm/contract.acab",
+    "--method",
+    "wallet.send",
+    "--args-json",
+    "\"0x38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e86aa7b639b72a872a0860100000000000000000000000000010000e803000000000000000000000000000064000000\"",
+    "--fuel-fee-shells",
+    "100000",
+    "--nonce",
+    "1796099529395",
+    "--created-at",
+    "1796099529",
+    "--expire-at",
+    "1796099829"
+  ],
+  "no_automatic_retry": true
+}

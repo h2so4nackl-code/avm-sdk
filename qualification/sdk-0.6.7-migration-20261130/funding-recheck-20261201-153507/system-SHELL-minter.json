@@ -1,0 +1,27 @@
+{
+  "name": "system-SHELL-minter",
+  "address": "51f87c509122d9596d67f96e05f84bfdeb506ffa7cd70426a2d9109be3409896:51f87c509122d9596d67f96e05f84bfdeb506ffa7cd70426a2d9109be3409896",
+  "at_utc": "2026-12-01T15:35:10.107124+00:00",
+  "operation": "GET account via pinned official SDK reader; no authentication or submit",
+  "account": {
+    "state": "active",
+    "account_hash": "913c138e119c163a68fe0bc95faedbfc41b53e36e351ff524352add2ca0b77bb",
+    "account_id": "51f87c509122d9596d67f96e05f84bfdeb506ffa7cd70426a2d9109be3409896",
+    "balances": {
+      "2": "253404070345"
+    },
+    "code_hash": "745bbf8184dcae1bfcb940503765fa689b21da5b809dbdd164e5e1994673d16e",
+    "last_trans_lt": 1934116,
+    "storage_bytes": 59,
+    "storage_last_paid": 1796135560,
+    "storage_due_payment": null,
+    "data_bytes": 0,
+    "data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "required_asset_balances": {
+    "0": "0",
+    "1": "0",
+    "7": "0",
+    "9": "0"
+  }
+}

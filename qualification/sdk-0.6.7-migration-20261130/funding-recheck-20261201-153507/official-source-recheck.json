@@ -1,0 +1,39 @@
+{
+  "recorded_at_utc": "2026-12-01 15:38:28 UTC",
+  "official_main_commit": "6adc85f1ff3764e5735e14426f5ffd2b21a8deb2",
+  "latest_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+  "release_published_at": "2026-11-29T00:49:44Z",
+  "network_document_blob_sha": "59cb642d3c169a2dfc858555dbbaa9b807542de0",
+  "network_document_url": "https://github.com/gosh-sh/avm-sdk/blob/main/docs/network.md",
+  "checked_prs": [
+    {
+      "url": "https://github.com/gosh-sh/avm-sdk/pull/28",
+      "comments_seen": 0,
+      "comment_authors": [],
+      "new_funding_instruction_found": false
+    },
+    {
+      "url": "https://github.com/gosh-sh/avm-sdk/pull/29",
+      "comments_seen": 0,
+      "comment_authors": [],
+      "new_funding_instruction_found": false
+    },
+    {
+      "url": "https://github.com/gosh-sh/avm-sdk/pull/32",
+      "comments_seen": 1,
+      "comment_authors": [
+        "h2so4nackl-code"
+      ],
+      "new_funding_instruction_found": false
+    }
+  ],
+  "qualification_pr_comments": 0,
+  "official_minter_policy": {
+    "ecc1": "Owner-key only; no permissionless AVM route documented",
+    "ecc2": "Any key; free test SHELL",
+    "ecc0_ecc7_ecc9": "No supported public AVM mint route demonstrated; live asset existence and IDs require operator confirmation"
+  },
+  "no_install_or_upgrade": true,
+  "no_on_chain_submission": true,
+  "pinned_document_matches_current_main": true
+}

@@ -1,0 +1,369 @@
+{
+  "sdk_release": {
+    "ackinacki_commit": "9771f1638e963cdeface7d00df886621c5cbd94d",
+    "ackinacki_repository": "gosh-sh/acki-nacki",
+    "build_receipt_sha256": "655fe5cf691cbda55ebf28f3ec4c11c63ce0ff16febb305c9a67711740bf46e9",
+    "bundle_version": "0.6.7",
+    "cpu": "x86-64-v3",
+    "guest_version": "0.1.1",
+    "license_scope": {
+      "dependencies": "THIRD-PARTY-NOTICES.json",
+      "guest_and_sdk": "LICENSE.md",
+      "host_tools": "licenses/Acki-Nacki-Node-LICENSE.md"
+    },
+    "platform": {
+      "avm-contract-build": {
+        "minimum_glibc": "2.39",
+        "needed": [
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ]
+      },
+      "avm-local-stand": {
+        "minimum_glibc": "2.34",
+        "needed": [
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ]
+      }
+    },
+    "release_tag": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+    "runtime_lock_sha256": "70843ecaaf8e3b17067e1a01f0e27c3d6c6be13c0ac4891835981ad2974270c4",
+    "rust_toolchain": "1.98.0",
+    "schema": "gosh.avm-sdk.release.v2",
+    "sdk_commit": "6adc85f1ff3764e5735e14426f5ffd2b21a8deb2",
+    "sdk_repository": "gosh-sh/avm-sdk",
+    "target": "x86_64-unknown-linux-gnu",
+    "third_party_notices_sha256": "d056d17143294648aae3e727875a1739fd338a792edfda45edf661e78ade09a3",
+    "wasmtime_profile_sha256": "624bf6badeb1559bebdc50b11cadac4c8aa7cc8636521ffa26276e0759bad4db"
+  },
+  "market_wasm_sha256": "ac58a432e28ae59674d47489fc938a4c4388d523daae74c51fcac25a762da731",
+  "capacity": {},
+  "admin": {},
+  "market_peak_including_deploy_bytes": 196608,
+  "measurements": [
+    {
+      "label": "set_price",
+      "method": "lend.set_price",
+      "status": 0,
+      "wallet_send_fuel": null,
+      "wallet_callback_fuel": null,
+      "market_compute_fuel": 184147,
+      "market_guest_input_bytes": 5098,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "lender_deposit",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 29484,
+      "market_compute_fuel": 217162,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5050,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "supply",
+      "method": "lend.supply",
+      "status": 0,
+      "wallet_send_fuel": 28489,
+      "market_compute_fuel": 233038,
+      "wallet_callback_fuel": 38653,
+      "market_guest_input_bytes": 5046,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "borrower_deposit",
+      "method": "lend.deposit",
+      "status": 0,
+      "wallet_send_fuel": 30193,
+      "market_compute_fuel": 274157,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5090,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "add_collateral",
+      "method": "lend.add_collateral",
+      "status": 0,
+      "wallet_send_fuel": 28522,
+      "market_compute_fuel": 219194,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5066,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "borrow",
+      "method": "lend.borrow",
+      "status": 0,
+      "wallet_send_fuel": 28522,
+      "market_compute_fuel": 289714,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5066,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "remove_rejected",
+      "method": "lend.remove_collateral",
+      "status": 5007,
+      "wallet_send_fuel": 28522,
+      "market_compute_fuel": 236198,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5066,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "repay",
+      "method": "lend.repay",
+      "status": 0,
+      "wallet_send_fuel": 28522,
+      "market_compute_fuel": 359833,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5066,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "remove_collateral",
+      "method": "lend.remove_collateral",
+      "status": 0,
+      "wallet_send_fuel": 28522,
+      "market_compute_fuel": 219188,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5066,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    },
+    {
+      "label": "withdraw_duplicate_rejected",
+      "method": "lend.withdraw",
+      "status": 5005,
+      "wallet_send_fuel": 29202,
+      "market_compute_fuel": 101217,
+      "wallet_callback_fuel": 38686,
+      "market_guest_input_bytes": 5134,
+      "market_peak_linear_memory_bytes": 131072,
+      "market_declared_max_memory_bytes": 196608,
+      "market_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57"
+    }
+  ],
+  "withdrawals": [
+    {
+      "sent_principal": 100000,
+      "returned_principal": 100000,
+      "collateral_balance_at_market_callback": 100000,
+      "label": "withdraw_rejected",
+      "receiver_status": 2202,
+      "market_withdraw_status": 0,
+      "market_callback_status": 0,
+      "market_withdraw_fuel": 248201,
+      "market_callback_fuel": 226083,
+      "receiver_fuel": 26781,
+      "wallet_send_fuel": 29202,
+      "wallet_callback_fuel": 38686,
+      "market_withdraw_peak_bytes": 131072,
+      "market_callback_peak_bytes": 131072,
+      "receiver_peak_bytes": 131072,
+      "event_receipts": [
+        "0000000004000600360000000000000010d2496b0000000000000000000000003924d30f75f36b4d150000000201000021000000020100002d0000000201000039000000620000003d0000000e0000004d00000057000000b3874e9281f7aad5c6e3bf6e59fa776fe93006af736f7c89e2ca95f16a2cadcdb3874e9281f7aad5c6e3bf6e59fa776fe93006af736f7c89e2ca95f16a2cadcdc50543d30dde0af6d1d40955a228cf797e519c4620cbe70740256808d0dc60df6c656e642e616374696f6e0000000000010000000201000001df17d7d78546ac3070acf8cad3666b93238f1994d13d6ce52934910620aecc1400000000000200250000003a0000002400000002000000290000003a000000280000000100010031000000220000003000000001000100350000003a000000340000000100010049000000320000004800000001000100616374696f6e000002000000000000000900000000000000616d6f756e74000004000000000000000000000001000000a08601000000000061757800000000000400000000000000fcffffff00000000686f6c64657200000700000000000000010000000201000001df17d7d78546ac3070acf8cad3666b93238f1994d13d6ce52934910620aecc6f74686572000000070000000000000001000000020100000000000000000000000000000000000000000000000000000000000000000000",
+        "0000000004000600390000000000000010d2496b00000000000000000000000027de5461a3bab79b150000000201000021000000020100002d0000000201000039000000820000003d0000000e0000004d000000270000005eca114fe5224b054294228781a38a7bac2792e5050454428457d07385bf0d205eca114fe5224b054294228781a38a7bac2792e5050454428457d07385bf0d20100adb20a057f3cf1eca72e34b0ba4715eac0c832fcc13c5e54efa821bce3b1677616c6c65742e63616c6c6261636b000100000002010000c50543d30dde0af6d1d40955a228cf797e519c4620cbe70740256808d0dc60df08000000000002000d000000320000000c000000010001001d0000006200000020000000010000006578747261000000070000000000000001000000a2000000020000009f860100000000000000000000000000000000007374617475735f636f646500000000000200000000000000",
+        "00000000040006003c0000000000000010d2496b0000000000000000000000003924d30f75f36b4d150000000201000021000000020100002d0000000201000039000000620000003d0000000e0000004d00000057000000b3874e9281f7aad5c6e3bf6e59fa776fe93006af736f7c89e2ca95f16a2cadcdb3874e9281f7aad5c6e3bf6e59fa776fe93006af736f7c89e2ca95f16a2cadcd8d1057117ba64760a75070864f74cb39b48970ea25432e4675589b1f26a4bceb6c656e642e616374696f6e0000000000010000000201000001df17d7d78546ac3070acf8cad3666b93238f1994d13d6ce52934910620aecc1400000000000200250000003a0000002400000002000000290000003a000000280000000100010031000000220000003000000001000100350000003a000000340000000100010049000000320000004800000001000100616374696f6e000002000000000000000b00000000000000616d6f756e74000004000000000000000000000001000000a08601000000000061757800000000000400000000000000fcffffff00000000686f6c64657200000700000000000000010000000201000001df17d7d78546ac3070acf8cad3666b93238f1994d13d6ce52934910620aecc6f74686572000000070000000000000001000000020100000000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "guest_statuses": [
+        0,
+        0,
+        0,
+        2202,
+        0
+      ]
+    },
+    {
+      "sent_principal": 100000,
+      "returned_principal": 0,
+      "collateral_balance_at_market_callback": 0,
+      "label": "withdraw_retry_accepted",
+      "receiver_status": 0,
+      "market_withdraw_status": 0,
+      "market_callback_status": 0,
+      "market_withdraw_fuel": 248207,
+      "market_callback_fuel": 225083,
+      "receiver_fuel": 34247,
+      "wallet_send_fuel": 29202,
+      "wallet_callback_fuel": 38686,
+      "market_withdraw_peak_bytes": 131072,
+      "market_callback_peak_bytes": 131072,
+      "receiver_peak_bytes": 131072,
+      "event_receipts": [
+        "0000000004000600400000000000000012d2496b0000000000000000000000003924d30f75f36b4d150000000201000021000000020100002d0000000201000039000000620000003d0000000e0000004d00000057000000b3874e9281f7aad5c6e3bf6e59fa776fe93006af736f7c89e2ca95f16a2cadcdb3874e9281f7aad5c6e3bf6e59fa776fe93006af736f7c89e2ca95f16a2cadcdb006e530a8227890a0fadfaa2c8498a450c6e30ff67c7e9b746528782dced9e86c656e642e616374696f6e0000000000010000000201000001df17d7d78546ac3070acf8cad3666b93238f1994d13d6ce52934910620aecc1400000000000200250000003a0000002400000002000000290000003a000000280000000100010031000000220000003000000001000100390000003a00000038000000010001004d000000320000004c00000001000100616374696f6e000002000000000000000900000000000000616d6f756e74000004000000000000000000000001000000a0860100000000006175780000000000040000000000000000000000010000000100000000000000686f6c64657200000700000000000000010000000201000001df17d7d78546ac3070acf8cad3666b93238f1994d13d6ce52934910620aecc6f74686572000000070000000000000001000000020100000000000000000000000000000000000000000000000000000000000000000000",
+        "0000000004000600430000000000000012d2496b00000000000000000000000027de5461a3bab79b150000000201000021000000020100002d0000000201000039000000820000003d0000000e0000004d000000270000005eca114fe5224b054294228781a38a7bac2792e5050454428457d07385bf0d205eca114fe5224b054294228781a38a7bac2792e5050454428457d07385bf0d20e83fda8cb48c0133b957eab6bde78e982944559d75add823109112abecc1173977616c6c65742e63616c6c6261636b000100000002010000b006e530a8227890a0fadfaa2c8498a450c6e30ff67c7e9b746528782dced9e808000000000002000d000000320000000c000000010001001d0000006200000020000000010000006578747261000000070000000000000001000000a2000000020000009f860100000000000000000000000000000000007374617475735f636f646500000000000200000000000000",
+        "0000000004000600460000000000000012d2496b0000000000000000000000003924d30f75f36b4d150000000201000021000000020100002d0000000201000039000000620000003d0000000e0000004d00000057000000b3874e9281f7aad5c6e3bf6e59fa776fe93006af736f7c89e2ca95f16a2cadcdb3874e9281f7aad5c6e3bf6e59fa776fe93006af736f7c89e2ca95f16a2cadcd5cc95e836331b3c9653eda2426686b5f3f6bfa930ef9780c8451a3b1376b79d76c656e642e616374696f6e0000000000010000000201000001df17d7d78546ac3070acf8cad3666b93238f1994d13d6ce52934910620aecc1400000000000200250000003a0000002400000002000000290000003a000000280000000100010031000000220000003000000001000100390000003a00000038000000010001004d000000320000004c00000001000100616374696f6e000002000000000000000a00000000000000616d6f756e74000004000000000000000000000001000000a0860100000000006175780000000000040000000000000000000000010000000100000000000000686f6c64657200000700000000000000010000000201000001df17d7d78546ac3070acf8cad3666b93238f1994d13d6ce52934910620aecc6f74686572000000070000000000000001000000020100000000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "guest_statuses": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "checkpoints": {
+    "supplied": {
+      "occupied_accounts": 1,
+      "available_collateral": 0,
+      "locked_collateral": 0,
+      "available_debt_asset": 0,
+      "debt": 0,
+      "cash": 1000000,
+      "total_locked_collateral": 0,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    },
+    "deposited": {
+      "occupied_accounts": 2,
+      "available_collateral": 100000,
+      "locked_collateral": 0,
+      "available_debt_asset": 100,
+      "debt": 0,
+      "cash": 1000000,
+      "total_locked_collateral": 0,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    },
+    "locked": {
+      "occupied_accounts": 2,
+      "available_collateral": 0,
+      "locked_collateral": 100000,
+      "available_debt_asset": 100,
+      "debt": 0,
+      "cash": 1000000,
+      "total_locked_collateral": 100000,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    },
+    "borrowed": {
+      "occupied_accounts": 2,
+      "available_collateral": 0,
+      "locked_collateral": 100000,
+      "available_debt_asset": 120100,
+      "debt": 120000,
+      "cash": 880000,
+      "total_locked_collateral": 100000,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    },
+    "rejected": {
+      "occupied_accounts": 2,
+      "available_collateral": 0,
+      "locked_collateral": 100000,
+      "available_debt_asset": 120100,
+      "debt": 120000,
+      "cash": 880000,
+      "total_locked_collateral": 100000,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    },
+    "repaid": {
+      "occupied_accounts": 2,
+      "available_collateral": 0,
+      "locked_collateral": 100000,
+      "available_debt_asset": 99,
+      "debt": 0,
+      "cash": 1000001,
+      "total_locked_collateral": 100000,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    },
+    "unlocked": {
+      "occupied_accounts": 2,
+      "available_collateral": 100000,
+      "locked_collateral": 0,
+      "available_debt_asset": 99,
+      "debt": 0,
+      "cash": 1000001,
+      "total_locked_collateral": 0,
+      "lender_shares": 1000000,
+      "pending_payouts": 0
+    },
+    "withdraw_before": {
+      "occupied_accounts": 2,
+      "available_collateral": 100000,
+      "locked_collateral": 0,
+      "available_debt_asset": 99,
+      "debt": 0,
+      "cash": 1000001,
+      "total_locked_collateral": 0,
+      "lender_shares": 1000000,
+      "pending_payouts": 0,
+      "payee_received_count": 0,
+      "payee_last_receipt": "0000000000000000000000000000000000000000000000000000000000000000",
+      "payee_ecc7_balance": 0
+    },
+    "withdraw_rejected": {
+      "occupied_accounts": 2,
+      "available_collateral": 100000,
+      "locked_collateral": 0,
+      "available_debt_asset": 99,
+      "debt": 0,
+      "cash": 1000001,
+      "total_locked_collateral": 0,
+      "lender_shares": 1000000,
+      "pending_payouts": 0,
+      "payee_received_count": 0,
+      "payee_last_receipt": "0000000000000000000000000000000000000000000000000000000000000000",
+      "payee_ecc7_balance": 0
+    },
+    "withdraw_retry_accepted": {
+      "occupied_accounts": 2,
+      "available_collateral": 0,
+      "locked_collateral": 0,
+      "available_debt_asset": 99,
+      "debt": 0,
+      "cash": 1000001,
+      "total_locked_collateral": 0,
+      "lender_shares": 1000000,
+      "pending_payouts": 0,
+      "payee_received_count": 1,
+      "payee_last_receipt": "4c4e4431070000000100000000000000a0860100000000000000000000000000",
+      "payee_ecc7_balance": 100000
+    },
+    "withdraw_duplicate_rejected": {
+      "occupied_accounts": 2,
+      "available_collateral": 0,
+      "locked_collateral": 0,
+      "available_debt_asset": 99,
+      "debt": 0,
+      "cash": 1000001,
+      "total_locked_collateral": 0,
+      "lender_shares": 1000000,
+      "pending_payouts": 0,
+      "payee_received_count": 1,
+      "payee_last_receipt": "4c4e4431070000000100000000000000a0860100000000000000000000000000",
+      "payee_ecc7_balance": 100000
+    }
+  },
+  "replay": {
+    "account_state_root": "fff80def57c2c75dd79094f481d4fcf9f2ec58e754410567715909845c53d297",
+    "registry_root": "b2d2e3c31e83219c55c4e639f94e6c4b7dd3167163eca07025173f2207a70c22",
+    "cumulative_fee_shells": "3320124",
+    "accepted_input_count": 47
+  }
+}

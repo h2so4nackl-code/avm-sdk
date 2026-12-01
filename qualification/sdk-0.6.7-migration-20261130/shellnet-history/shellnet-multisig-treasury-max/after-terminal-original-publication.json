@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-01T04:45:50.979490+00:00",
+  "address": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac:7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac",
+  "account": {
+    "state": "no_code",
+    "account_hash": "61446abcacd9e6b4e95f6fbd8af2f116258541e432206da3e7da3cc9307e0330",
+    "account_id": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac",
+    "balances": {
+      "2": "100000000"
+    },
+    "code_hash": null,
+    "last_trans_lt": 1714505,
+    "storage_bytes": 59,
+    "storage_last_paid": 1796099598,
+    "storage_due_payment": null,
+    "data": ""
+  }
+}

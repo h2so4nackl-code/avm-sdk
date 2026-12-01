@@ -1,0 +1,53 @@
+{
+  "sdk": {
+    "ackinacki_commit": "9771f1638e963cdeface7d00df886621c5cbd94d",
+    "ackinacki_repository": "gosh-sh/acki-nacki",
+    "build_receipt_sha256": "655fe5cf691cbda55ebf28f3ec4c11c63ce0ff16febb305c9a67711740bf46e9",
+    "bundle_version": "0.6.7",
+    "cpu": "x86-64-v3",
+    "guest_version": "0.1.1",
+    "license_scope": {
+      "dependencies": "THIRD-PARTY-NOTICES.json",
+      "guest_and_sdk": "LICENSE.md",
+      "host_tools": "licenses/Acki-Nacki-Node-LICENSE.md"
+    },
+    "platform": {
+      "avm-contract-build": {
+        "minimum_glibc": "2.39",
+        "needed": [
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ]
+      },
+      "avm-local-stand": {
+        "minimum_glibc": "2.34",
+        "needed": [
+          "libgcc_s.so.1",
+          "libc.so.6",
+          "ld-linux-x86-64.so.2"
+        ]
+      }
+    },
+    "release_tag": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+    "runtime_lock_sha256": "70843ecaaf8e3b17067e1a01f0e27c3d6c6be13c0ac4891835981ad2974270c4",
+    "rust_toolchain": "1.98.0",
+    "schema": "gosh.avm-sdk.release.v2",
+    "sdk_commit": "6adc85f1ff3764e5735e14426f5ffd2b21a8deb2",
+    "sdk_repository": "gosh-sh/avm-sdk",
+    "target": "x86_64-unknown-linux-gnu",
+    "third_party_notices_sha256": "d056d17143294648aae3e727875a1739fd338a792edfda45edf661e78ade09a3",
+    "wasmtime_profile_sha256": "624bf6badeb1559bebdc50b11cadac4c8aa7cc8636521ffa26276e0759bad4db"
+  },
+  "network": "Shellnet",
+  "node": "http://94.156.178.12:8602",
+  "reader": "https://shellnet.ackinacki.org",
+  "owner_public_key": "eff8adaf0e68fd60e69b63a5c4623285d638c64dfccdaa3590008baa4f92a4ca",
+  "co_public_key": "2d99b358ceac8b2c43607deb60de0b341cbb9ea9d57a10f1b8a656765031f5a6",
+  "package_owner_public_key": "887401cb6c7875dd325970c642f206ee5e80cbad8203f0bdd795dd24c8f9d94a",
+  "artifacts": {
+    "contract.acab": "42caf8f18dd2c6863bf2f448ff79b60249c0b9598fbf6fccf80d0a866249c371",
+    "contract.descriptor": "41d8840da3c1c33b6893b48490a413bf94b48f6a3212295610b46af8e6bf39b2",
+    "contract.wasm": "70585f12d202105b8b124ba126cde09a8aae18e77e191eb40d9425eb7272f735"
+  }
+}

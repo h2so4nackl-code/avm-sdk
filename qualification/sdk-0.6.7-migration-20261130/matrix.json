@@ -1,0 +1,887 @@
+{
+  "at": "2026-12-01T05:06:31.053220+00:00",
+  "sdk_release": "avm-dev-9771f1638e96-sdk-6adc85f1ff37",
+  "archive_sha256": "3b48dba2e9be22ec2072dc75a26b289724e6facf2f11ea7513e9e89ec23372eb",
+  "full_shellnet_qualification": false,
+  "external_blocker": "NACKL AVM minter is owner-key only and no supported free AVM funding route for configured ECC0/ECC7/ECC9 is demonstrated. Live recheck: dedicated accounts have zero principal assets. Old co-wallet net SHELL credit is confirmed; gross delivery and live fee breakdown remain independently unverified. No retry or real funds.",
+  "projects": [
+    {
+      "project": "bounty-escrow",
+      "branch": "migration/sdk067-shellnet-20261130",
+      "commit": "9c3c127e3a9f83e506f6e4f0a0d67d4efbdfc3dc",
+      "commit_url": "https://github.com/h2so4nackl-code/avm-bounty-escrow/commit/9c3c127e3a9f83e506f6e4f0a0d67d4efbdfc3dc",
+      "native_workspace_exit_code": 0,
+      "native_workspace_passed_including_shared_sdk": 68,
+      "local_guest_status": "PASS",
+      "deployment_builds": [
+        {
+          "project": "bounty-escrow",
+          "contract": "escrow",
+          "exit_code": 0,
+          "log": "bounty-escrow-final-build-escrow.log",
+          "artifacts": {
+            "contract.wasm": "b7a97756b78394692ce8b53849ce48f423e26db91536f4dd093a6bbb9e35382c",
+            "contract.acab": "ea910be2a6dc55939e9d29522af04d790e5edaa2c11d896aeea77bb90c93a4ec",
+            "contract.descriptor": "b8f3ae8dd72593ebf32826f418a43484356e47f0900199ea4aabc42f01cd350e"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        },
+        {
+          "project": "bounty-escrow",
+          "contract": "receiver",
+          "exit_code": 0,
+          "log": "bounty-escrow-final-build-receiver.log",
+          "artifacts": {
+            "contract.wasm": "ebe456f84cfc45724256d562b9962d79593e7e7ad4100ac0a3b70643ce11d6bc",
+            "contract.acab": "21048af2458b3f8361543c8c48d363ec02097ade75c6315f7e2b4af214737bfe",
+            "contract.descriptor": "6604e77d0e7b731b8a8789ecd8a8f899facbefc21254c5f3c7fd6eb50076feca"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        }
+      ],
+      "shellnet_address": null,
+      "shellnet": null,
+      "shellnet_matches_final_build": false,
+      "full_shellnet_financial_qualification": false,
+      "blocker": "Principal NACKL ECC1 minter is owner-only; no public funding route available to this task. No financial Shellnet deploy is claimed."
+    },
+    {
+      "project": "revenue-hub",
+      "branch": "migration/sdk067-shellnet-20261130",
+      "commit": "781127a4f40ad621d5bd87d3e82f731f49721466",
+      "commit_url": "https://github.com/h2so4nackl-code/avm-revenue-hub/commit/781127a4f40ad621d5bd87d3e82f731f49721466",
+      "native_workspace_exit_code": 0,
+      "native_workspace_passed_including_shared_sdk": 113,
+      "local_guest_status": "PASS",
+      "deployment_builds": [
+        {
+          "project": "revenue-hub",
+          "contract": "vault",
+          "exit_code": 0,
+          "log": "revenue-hub-final-build-vault.log",
+          "artifacts": {
+            "contract.wasm": "f9bc66af5d1977ed1f68ccab4154c1d812ed55aeb37a3cfbe5f859716d0ad569",
+            "contract.acab": "23b843cd571b45363c0de0d4b361bae4fdd646fa52d5132d832345863a944a97",
+            "contract.descriptor": "eb38d02d401452eaca135769d1ceb9ea2006a0adca57ae14103047eaf116b6a3"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        },
+        {
+          "project": "revenue-hub",
+          "contract": "receiver",
+          "exit_code": 0,
+          "log": "revenue-hub-final-build-receiver.log",
+          "artifacts": {
+            "contract.wasm": "3760bf4fd0aeeeb02c704088bbc261f95595f15b606546175ac5017f78f3d805",
+            "contract.acab": "326d48918b96a1707b97426a6fa8c36d1d7a9c5ba2885bb24176345b01260566",
+            "contract.descriptor": "325b0ea89c523d3b999938bce4ef252a0140d33cf15e8eea38f568d57d7fb565"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        },
+        {
+          "project": "revenue-hub",
+          "contract": "audit",
+          "exit_code": 0,
+          "log": "revenue-hub-final-build-audit.log",
+          "artifacts": {
+            "contract.wasm": "3e70850c36440d9b9d6111fd9f5a668193c1d5c752c806ca0b6c35d22d10b843",
+            "contract.acab": "524be6b12803437ba44f988d3c5d8fc57f6ec9c6a0e81ce7291985b9628fd84f",
+            "contract.descriptor": "700f00d487f89dd154c623e3302aefec67fa0db4f0af77599e1fbfd3454d34eb"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        }
+      ],
+      "shellnet_address": null,
+      "shellnet": null,
+      "shellnet_matches_final_build": false,
+      "full_shellnet_financial_qualification": false,
+      "blocker": "Principal NACKL ECC1 minter is owner-only; no public funding route available to this task. No financial Shellnet deploy is claimed."
+    },
+    {
+      "project": "vesting-streams",
+      "branch": "migration/sdk067-shellnet-20261130",
+      "commit": "e416c58372a3b2146f2101ad3b0b069f91d6aade",
+      "commit_url": "https://github.com/h2so4nackl-code/avm-vesting-streams/commit/e416c58372a3b2146f2101ad3b0b069f91d6aade",
+      "native_workspace_exit_code": 0,
+      "native_workspace_passed_including_shared_sdk": 94,
+      "local_guest_status": "PASS",
+      "deployment_builds": [
+        {
+          "project": "vesting-streams",
+          "contract": "receiver",
+          "exit_code": 0,
+          "log": "vesting-streams-final-build-receiver.log",
+          "artifacts": {
+            "contract.wasm": "fb22792467489cfbf5db22120b9745af79e6fdf3ccf63911ca6ba19915863678",
+            "contract.acab": "6c3ded56271ea6a0ec31f69d8bd947cf98a05b3b36c58d71fa92de4e251e1182",
+            "contract.descriptor": "fd60943d4fd7e8500b27de722d70b425dac1bb29c42919c47984d85650360109"
+          },
+          "wasm_matches_guest_tested_artifact": true,
+          "guest_validation": [
+            "vesting-final-cli.json"
+          ]
+        },
+        {
+          "project": "vesting-streams",
+          "contract": "vesting",
+          "exit_code": 0,
+          "log": "vesting-streams-callback-optimized-build.log",
+          "artifacts": {
+            "contract.wasm": "cf4490d498318c3530a4579c2106b2fbc76114cdcadf95ac14c8fa3d6a8e91e5",
+            "contract.acab": "07d677881274e86aff0f62ef84a1cc73cbf00769ea637a9b6bc0c052fe13f7a6",
+            "contract.descriptor": "c6f611765470f2326968f972c1bdd767507c5232654cf2dc91d33d94c9abd83b"
+          },
+          "wasm_matches_guest_tested_artifact": true,
+          "guest_validation": [
+            "vesting-final-cli.json"
+          ]
+        }
+      ],
+      "shellnet_address": null,
+      "shellnet": null,
+      "shellnet_matches_final_build": false,
+      "full_shellnet_financial_qualification": false,
+      "blocker": "Principal NACKL ECC1 minter is owner-only; no public funding route available to this task. No financial Shellnet deploy is claimed."
+    },
+    {
+      "project": "procurement-council",
+      "branch": "migration/sdk067-shellnet-20261130",
+      "commit": "afee96510b558e38ed7c18da6885c625325367c3",
+      "commit_url": "https://github.com/h2so4nackl-code/avm-procurement-council/commit/afee96510b558e38ed7c18da6885c625325367c3",
+      "native_workspace_exit_code": 0,
+      "native_workspace_passed_including_shared_sdk": 92,
+      "local_guest_status": "PASS",
+      "deployment_builds": [
+        {
+          "project": "procurement-council",
+          "contract": "receiver",
+          "exit_code": 0,
+          "log": "procurement-council-final-build-receiver.log",
+          "artifacts": {
+            "contract.wasm": "b28655d44d973df8f2b72eb669692af80e183594a355c39e2790003c8cba2052",
+            "contract.acab": "c85279f8d94fe906c693cebbcb602eeafaed194c0d74eb8b86b5920e62da265e",
+            "contract.descriptor": "f822eedb860c87996d503d97701870fc15d83041b72996de72eee8274bd798db"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        },
+        {
+          "project": "procurement-council",
+          "contract": "council",
+          "exit_code": 0,
+          "log": "procurement-council-callback-optimized-build.log",
+          "artifacts": {
+            "contract.wasm": "70585f12d202105b8b124ba126cde09a8aae18e77e191eb40d9425eb7272f735",
+            "contract.acab": "42caf8f18dd2c6863bf2f448ff79b60249c0b9598fbf6fccf80d0a866249c371",
+            "contract.descriptor": "41d8840da3c1c33b6893b48490a413bf94b48f6a3212295610b46af8e6bf39b2"
+          },
+          "wasm_matches_guest_tested_artifact": true,
+          "guest_validation": [
+            "procurement-final-cli.json",
+            "procurement-final-maximum.json"
+          ]
+        }
+      ],
+      "shellnet_address": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150:cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+      "shellnet": {
+        "project": "procurement",
+        "at": "2026-12-01T04:51:01.777085+00:00",
+        "source_directory": "shellnet-procurement-max",
+        "address": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150:cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+        "state": "active",
+        "code_hash": "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009",
+        "expected_code_hash": "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009",
+        "matches_expected_code": true,
+        "matches_final_build": true,
+        "final_build_code_hash": "56fa41b7eb5e68a6ca76249e0c903e450df937ea1d87117f74542605530db009",
+        "balances": {
+          "2": "99482700"
+        },
+        "financial_settlement_demonstrated": false,
+        "events": [
+          {
+            "chain_order": "76b0e4cfe0067000000000000000000000000000000000000000000000000000000000000000000004cf84500",
+            "time": 1796099326,
+            "kind": "EXTERNAL",
+            "event_name": "procurement.changed",
+            "event_class": "15469991095033308290",
+            "src_dapp_id": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+            "src_account": "cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+            "topics": [],
+            "fields": [
+              {
+                "name": "available",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "kind",
+                "type": "u64",
+                "value": "0"
+              },
+              {
+                "name": "order",
+                "type": "u64",
+                "value": "255"
+              },
+              {
+                "name": "reserved",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "spent",
+                "type": "u128",
+                "value": "0"
+              }
+            ]
+          },
+          {
+            "chain_order": "76b0e4d040067000000000000000000000000000000000000000000000000000000000000000000004cf85900",
+            "time": 1796099332,
+            "kind": "EXTERNAL",
+            "event_name": "procurement.changed",
+            "event_class": "15469991095033308290",
+            "src_dapp_id": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+            "src_account": "cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+            "topics": [],
+            "fields": [
+              {
+                "name": "available",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "kind",
+                "type": "u64",
+                "value": "3"
+              },
+              {
+                "name": "order",
+                "type": "u64",
+                "value": "255"
+              },
+              {
+                "name": "reserved",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "spent",
+                "type": "u128",
+                "value": "0"
+              }
+            ]
+          },
+          {
+            "chain_order": "76b0e4d050067000000000000000000000000000000000000000000000000000000000000000000004cf85c00",
+            "time": 1796099333,
+            "kind": "EXTERNAL",
+            "event_name": "procurement.changed",
+            "event_class": "15469991095033308290",
+            "src_dapp_id": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+            "src_account": "cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+            "topics": [],
+            "fields": [
+              {
+                "name": "available",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "kind",
+                "type": "u64",
+                "value": "4"
+              },
+              {
+                "name": "order",
+                "type": "u64",
+                "value": "255"
+              },
+              {
+                "name": "reserved",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "spent",
+                "type": "u128",
+                "value": "0"
+              }
+            ]
+          },
+          {
+            "chain_order": "76b0e4d0c0067000000000000000000000000000000000000000000000000000000000000000000004cf87000",
+            "time": 1796099340,
+            "kind": "EXTERNAL",
+            "event_name": "procurement.changed",
+            "event_class": "15469991095033308290",
+            "src_dapp_id": "754c1bb44f9ca4b349c9ffd4329ab3d299ffbcccf29bac2b0c50bdff5682e150",
+            "src_account": "cd69ca5b82d6458b6b3024d1cb876cfa674581a3b4038969757c46582a238516",
+            "topics": [],
+            "fields": [
+              {
+                "name": "available",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "kind",
+                "type": "u64",
+                "value": "4"
+              },
+              {
+                "name": "order",
+                "type": "u64",
+                "value": "255"
+              },
+              {
+                "name": "reserved",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "spent",
+                "type": "u128",
+                "value": "0"
+              }
+            ]
+          }
+        ],
+        "confirmed_operations": []
+      },
+      "shellnet_matches_final_build": true,
+      "full_shellnet_financial_qualification": false,
+      "blocker": "Governance confirmed on Shellnet. Full order settlement requires documented ECC0 test funding."
+    },
+    {
+      "project": "subscription-hub",
+      "branch": "migration/sdk067-shellnet-20261130",
+      "commit": "339ba163ea9cb7643f6271f1d4c6ae1abd3f512b",
+      "commit_url": "https://github.com/h2so4nackl-code/avm-subscription-hub/commit/339ba163ea9cb7643f6271f1d4c6ae1abd3f512b",
+      "native_workspace_exit_code": 0,
+      "native_workspace_passed_including_shared_sdk": 132,
+      "local_guest_status": "PASS",
+      "deployment_builds": [
+        {
+          "project": "subscription-hub",
+          "contract": "receiver",
+          "exit_code": 0,
+          "log": "subscription-hub-final-build-receiver.log",
+          "artifacts": {
+            "contract.wasm": "e677b95d79285381ab114e90b03826950569a6cf80036f7e07d8ce3181effd48",
+            "contract.acab": "6a172d4cd6f402f96adef33d4efff739004f3067e6722c85d4fc1a8bc44763ca",
+            "contract.descriptor": "5fc696268a843bfe675b5b57bd1d5d93d30d2b9b811674f746fdab7a53e6bc2b"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        },
+        {
+          "project": "subscription-hub",
+          "contract": "hub",
+          "exit_code": 0,
+          "log": "subscription-hub-callback-optimized-build.log",
+          "artifacts": {
+            "contract.wasm": "b349aeef862722cd35bf3f0d342f1f290023545170b4d517c70843d902e55561",
+            "contract.acab": "787ee83137bf52f686ab64ffe8794ac23c54122ab832df6ffd1456dcb949d155",
+            "contract.descriptor": "5de69ae3bec3d6aff50d03179dff4e41d60d6a381891bf946c261d75f13bb4f5"
+          },
+          "wasm_matches_guest_tested_artifact": true,
+          "guest_validation": [
+            "subscription-hub-optimized-cli.json",
+            "subscription-hub-optimized-capacity.json"
+          ]
+        }
+      ],
+      "shellnet_address": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f:9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+      "shellnet": {
+        "project": "subscription-hub",
+        "at": "2026-12-01T04:51:38.897324+00:00",
+        "source_directory": "shellnet-subscription-hub-max",
+        "address": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f:9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+        "state": "active",
+        "code_hash": "5b66dfd8d17ef2420a1c44740a024d86dffe99f616348185d44d9fd3fe408c66",
+        "expected_code_hash": "5b66dfd8d17ef2420a1c44740a024d86dffe99f616348185d44d9fd3fe408c66",
+        "matches_expected_code": true,
+        "matches_final_build": true,
+        "final_build_code_hash": "5b66dfd8d17ef2420a1c44740a024d86dffe99f616348185d44d9fd3fe408c66",
+        "balances": {
+          "2": "99619152"
+        },
+        "financial_settlement_demonstrated": false,
+        "events": [
+          {
+            "chain_order": "76b0e4dc80067000000000000000000000000000000000000000000000000000000000000000000004cfaaa00",
+            "time": 1796099528,
+            "kind": "EXTERNAL",
+            "event_name": "subscriptions.changed",
+            "event_class": "15485229750200963157",
+            "src_dapp_id": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f",
+            "src_account": "9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+            "topics": [],
+            "fields": [
+              {
+                "name": "asset0_liability",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "asset1_liability",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "kind",
+                "type": "u64",
+                "value": "0"
+              },
+              {
+                "name": "subscription",
+                "type": "u64",
+                "value": "0"
+              }
+            ]
+          },
+          {
+            "chain_order": "76b0e4dc90067000000000000000000000000000000000000000000000000000000000000000000004cfaad00",
+            "time": 1796099529,
+            "kind": "EXTERNAL",
+            "event_name": "subscriptions.changed",
+            "event_class": "15485229750200963157",
+            "src_dapp_id": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f",
+            "src_account": "9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+            "topics": [],
+            "fields": [
+              {
+                "name": "asset0_liability",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "asset1_liability",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "kind",
+                "type": "u64",
+                "value": "6"
+              },
+              {
+                "name": "subscription",
+                "type": "u64",
+                "value": "0"
+              }
+            ]
+          },
+          {
+            "chain_order": "76b0e4dc90067000000000000000000000000000000000000000000000000000000000000000000004cfaae00",
+            "time": 1796099529,
+            "kind": "EXTERNAL",
+            "event_name": "subscriptions.changed",
+            "event_class": "15485229750200963157",
+            "src_dapp_id": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f",
+            "src_account": "9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+            "topics": [],
+            "fields": [
+              {
+                "name": "asset0_liability",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "asset1_liability",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "kind",
+                "type": "u64",
+                "value": "6"
+              },
+              {
+                "name": "subscription",
+                "type": "u64",
+                "value": "0"
+              }
+            ]
+          },
+          {
+            "chain_order": "76b0e4dca0067000000000000000000000000000000000000000000000000000000000000000000004cfab000",
+            "time": 1796099530,
+            "kind": "EXTERNAL",
+            "event_name": "subscriptions.changed",
+            "event_class": "15485229750200963157",
+            "src_dapp_id": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f",
+            "src_account": "9db9d33f990ac5a10133404efcd6ae111c64d13505df52b51b5b1b8cba25308e",
+            "topics": [],
+            "fields": [
+              {
+                "name": "asset0_liability",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "asset1_liability",
+                "type": "u128",
+                "value": "0"
+              },
+              {
+                "name": "kind",
+                "type": "u64",
+                "value": "7"
+              },
+              {
+                "name": "subscription",
+                "type": "u64",
+                "value": "0"
+              }
+            ]
+          }
+        ],
+        "application_state": {
+          "deposited": [
+            0,
+            0
+          ],
+          "withdrawn": [
+            0,
+            0
+          ],
+          "fees": [
+            0,
+            0
+          ],
+          "next_id": 1,
+          "attempts": 0,
+          "paused": false,
+          "pending": false,
+          "wallets": [
+            {
+              "owner": "eff8adaf0e68fd60e69b63a5c4623285d638c64dfccdaa3590008baa4f92a4ca",
+              "destination": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f",
+              "credit": [
+                0,
+                0
+              ]
+            }
+          ],
+          "merchants": [
+            {
+              "owner": "2d99b358ceac8b2c43607deb60de0b341cbb9ea9d57a10f1b8a656765031f5a6",
+              "destination": "38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f38045208b76bb87c02625e7fd6ae2373deda6399b3c96cbb13d1d54aa0ac618f",
+              "credit": [
+                0,
+                0
+              ]
+            }
+          ],
+          "plans": [
+            {
+              "merchant": 0,
+              "asset": 0,
+              "version": 1,
+              "price": 1000,
+              "period": 100,
+              "active": true
+            }
+          ],
+          "subs": [],
+          "receipt_count": 0,
+          "liabilities": [
+            0,
+            0
+          ]
+        },
+        "confirmed_operations": [
+          "initialize ECC0/ECC7",
+          "customer wallet open",
+          "merchant registration",
+          "merchant plan created via separate full-address wallet"
+        ]
+      },
+      "shellnet_matches_final_build": true,
+      "full_shellnet_financial_qualification": false,
+      "blocker": "Wallet, merchant and plan creation confirmed on final build. ECC0/ECC7 funding still required for subscription settlement."
+    },
+    {
+      "project": "vault-amm",
+      "branch": "migration/sdk067-shellnet-20261130-vault-amm",
+      "commit": "e243b4d5acc11d01ee3c4787a8b82204a97f9851",
+      "commit_url": "https://github.com/h2so4nackl-code/avm-sdk/commit/e243b4d5acc11d01ee3c4787a8b82204a97f9851",
+      "native_workspace_exit_code": 0,
+      "native_workspace_passed_including_shared_sdk": 67,
+      "local_guest_status": "PASS",
+      "deployment_builds": [
+        {
+          "project": "vault-amm",
+          "contract": "amm",
+          "exit_code": 0,
+          "log": "vault-amm-final-build-amm.log",
+          "artifacts": {
+            "contract.wasm": "57c591f653b562041c6333acd6a209ad6a8c2f552f6ca257b631af75ab78c982",
+            "contract.acab": "5969c043e2d8340aa51f55a8451966dfde3aef15b1889f742677d90e225d903b",
+            "contract.descriptor": "cffe9e66bf0417427fdaf456b7a0679dd10e89cb59781f7d37c709ecc1b4a723"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        },
+        {
+          "project": "vault-amm",
+          "contract": "receiver",
+          "exit_code": 0,
+          "log": "vault-amm-final-build-receiver.log",
+          "artifacts": {
+            "contract.wasm": "1ae2aee9eba88d80063198f7fd15fa2049235ea6bc1b6991fd430b98de37cd9e",
+            "contract.acab": "989268b927fa604beb07fa307b0fcc5eafca4b5afc829afeb31f3b4e0ed7e696",
+            "contract.descriptor": "6f34aa3be1dd9ac7c7fde37a94a2e79726f94502312d7bdd2d160a14ec157092"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        }
+      ],
+      "shellnet_address": "a49c66be280b8fe7a13e9a42df096c696fc16c7539eeda37533214db33ae0574:abd86ff873081508d80238e16259237290734da26ab40d864e00fd80bc631238",
+      "shellnet": {
+        "project": "vault-amm",
+        "at": "2026-12-01T04:51:21.509176+00:00",
+        "source_directory": "shellnet-vault-amm-fresh",
+        "address": "a49c66be280b8fe7a13e9a42df096c696fc16c7539eeda37533214db33ae0574:abd86ff873081508d80238e16259237290734da26ab40d864e00fd80bc631238",
+        "state": "active",
+        "code_hash": "635238c60362700358a93955a8bba742386bb3e4cda01a4bd0d39210720ea835",
+        "expected_code_hash": "635238c60362700358a93955a8bba742386bb3e4cda01a4bd0d39210720ea835",
+        "matches_expected_code": true,
+        "matches_final_build": true,
+        "final_build_code_hash": "635238c60362700358a93955a8bba742386bb3e4cda01a4bd0d39210720ea835",
+        "balances": {
+          "2": "7616454"
+        },
+        "financial_settlement_demonstrated": false,
+        "events": [
+          {
+            "chain_order": "76b0dfba90067000000000000000000000000000000000000000000000000000000000000000000004c01fd00",
+            "time": 1796078505,
+            "kind": "EXTERNAL",
+            "event_name": "amm.params_changed",
+            "event_class": "7617186821251650928",
+            "src_dapp_id": "a49c66be280b8fe7a13e9a42df096c696fc16c7539eeda37533214db33ae0574",
+            "src_account": "abd86ff873081508d80238e16259237290734da26ab40d864e00fd80bc631238",
+            "topics": [
+              "d991342ebfe94a19524fcf821eac422e694733d45dec75c68c2fdc5d78bbe9b0"
+            ],
+            "fields": [
+              {
+                "name": "fee_bps",
+                "type": "u64",
+                "value": "31"
+              },
+              {
+                "name": "paused",
+                "type": "u64",
+                "value": "1"
+              },
+              {
+                "name": "protocol_bps",
+                "type": "u64",
+                "value": "5"
+              }
+            ]
+          }
+        ],
+        "confirmed_operations": [
+          "initialize configured ECC7/ECC9 pair",
+          "set swap fee 31 bps / protocol fee 5 bps and pause"
+        ]
+      },
+      "shellnet_matches_final_build": true,
+      "full_shellnet_financial_qualification": false,
+      "blocker": "Administration confirmed on Shellnet. Full financial lifecycle requires documented ECC7/ECC9 test funding."
+    },
+    {
+      "project": "multisig-treasury",
+      "branch": "migration/sdk067-shellnet-20261130-multisig-treasury",
+      "commit": "5166bd248e5e2d47876045eba04fbb9ea6603f32",
+      "commit_url": "https://github.com/h2so4nackl-code/avm-sdk/commit/5166bd248e5e2d47876045eba04fbb9ea6603f32",
+      "native_workspace_exit_code": 0,
+      "native_workspace_passed_including_shared_sdk": 58,
+      "local_guest_status": "PASS",
+      "deployment_builds": [
+        {
+          "project": "multisig-treasury",
+          "contract": "treasury",
+          "exit_code": 0,
+          "log": "multisig-treasury-final-build-treasury.log",
+          "artifacts": {
+            "contract.wasm": "9c218e3a7793b129f4e8ec5a8db951ee327cb8df3f874b1006041d618e9158dc",
+            "contract.acab": "c4de9314e176d6aaec3ff53f5811f875c715997ffb4942131fcbb4f302ccb57a",
+            "contract.descriptor": "465764c231722010f3fc8e01c78d184d24a3bfe6fdb56b08bac8ead109552ff2"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        },
+        {
+          "project": "multisig-treasury",
+          "contract": "payee",
+          "exit_code": 0,
+          "log": "multisig-treasury-final-build-payee.log",
+          "artifacts": {
+            "contract.wasm": "54e7ab7d52cbcd612d16ca85f7f3a2f990143a638b40c6d4af4f2fca370b1ec3",
+            "contract.acab": "fe53ca44e449fb567359115ef56f0af8accbeb866370d168445444781915518d",
+            "contract.descriptor": "d25c85079b632b4b90e0fc5ec5a38e34243419a55805d78622044d37c195d99b"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        }
+      ],
+      "shellnet_address": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac:93f242cf34d8cb04cfabc71d1b82c0b526589cfe75d300d516569cb7d9fd3baf",
+      "shellnet": {
+        "project": "multisig-treasury",
+        "at": "2026-12-01T04:51:30.356022+00:00",
+        "source_directory": "shellnet-multisig-treasury-max",
+        "address": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac:93f242cf34d8cb04cfabc71d1b82c0b526589cfe75d300d516569cb7d9fd3baf",
+        "state": "active",
+        "code_hash": "747be9bb7cb236e576f86ac37f6df9b3b010d204af4ce6e80f4a6a6d111ea659",
+        "expected_code_hash": "747be9bb7cb236e576f86ac37f6df9b3b010d204af4ce6e80f4a6a6d111ea659",
+        "matches_expected_code": true,
+        "matches_final_build": true,
+        "final_build_code_hash": "747be9bb7cb236e576f86ac37f6df9b3b010d204af4ce6e80f4a6a6d111ea659",
+        "balances": {
+          "2": "100352873"
+        },
+        "financial_settlement_demonstrated": false,
+        "events": [
+          {
+            "chain_order": "76b0e51b80067000000000000000000000000000000000000000000000000000000000000000000004d069600",
+            "time": 1796100536,
+            "kind": "EXTERNAL",
+            "event_name": "msig.unfrozen",
+            "event_class": "13661641438100065713",
+            "src_dapp_id": "7d114f334e4cdfb1af2578a0af17b90906fda1ac68190eae59a5140c1bbd72ac",
+            "src_account": "93f242cf34d8cb04cfabc71d1b82c0b526589cfe75d300d516569cb7d9fd3baf",
+            "topics": [
+              "eff8adaf0e68fd60e69b63a5c4623285d638c64dfccdaa3590008baa4f92a4ca"
+            ],
+            "fields": [
+              {
+                "name": "id",
+                "type": "u64",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "application_state": {
+          "threshold": 2,
+          "frozen": 0,
+          "delay": 60,
+          "ops": 6,
+          "next_id": 2,
+          "owners": [
+            "eff8adaf0e68fd60e69b63a5c4623285d638c64dfccdaa3590008baa4f92a4ca",
+            "2d99b358ceac8b2c43607deb60de0b341cbb9ea9d57a10f1b8a656765031f5a6",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "balances": {
+            "2": 1000000
+          },
+          "policies": {},
+          "proposals": [],
+          "pending": 0
+        },
+        "confirmed_operations": [
+          "deposit 1,000,000 free test SHELL as fee reserve, not payout principal",
+          "freeze",
+          "UNFREEZE proposal",
+          "second independent wallet approval",
+          "real 60-second timelock",
+          "execution and unfrozen state"
+        ]
+      },
+      "shellnet_matches_final_build": true,
+      "full_shellnet_financial_qualification": false,
+      "blocker": "Governance, second-wallet approval, timelock and unfreeze confirmed. Non-SHELL ECC7/ECC9 funding still required for payout settlement."
+    },
+    {
+      "project": "lending-market",
+      "branch": "migration/sdk067-shellnet-20261130-lending-market",
+      "commit": "e379652e8b2cfcbbabd8b05e756b4a0f9e86a1d8",
+      "commit_url": "https://github.com/h2so4nackl-code/avm-sdk/commit/e379652e8b2cfcbbabd8b05e756b4a0f9e86a1d8",
+      "native_workspace_exit_code": 0,
+      "native_workspace_passed_including_shared_sdk": 49,
+      "local_guest_status": "PASS",
+      "deployment_builds": [
+        {
+          "project": "lending-market",
+          "contract": "lending",
+          "exit_code": 0,
+          "log": "lending-market-final-build-lending.log",
+          "artifacts": {
+            "contract.wasm": "ac58a432e28ae59674d47489fc938a4c4388d523daae74c51fcac25a762da731",
+            "contract.acab": "564cf4c072dcb74e20b6f9e5af267736344fb8bc71d9bd311f0b99358e3b467f",
+            "contract.descriptor": "c2e98bdbac04ca6ff45aaac8ff95228e51eb28ee55af6441d78a51d512752c5c"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        },
+        {
+          "project": "lending-market",
+          "contract": "payee",
+          "exit_code": 0,
+          "log": "lending-market-final-build-payee.log",
+          "artifacts": {
+            "contract.wasm": "95d49c01b13238f0173825ce057fc9db98909c56b879396c3e0b4268f1be9baa",
+            "contract.acab": "ece21bd4f0200bf0a7e5bbaed533b29b9af976c894367c1bede5aa07b0205dec",
+            "contract.descriptor": "0587cb6da5d72d4e1e6f849d5a9eaeb17d591e887948f7f0d54a05507955413f"
+          },
+          "wasm_matches_guest_tested_artifact": true
+        }
+      ],
+      "shellnet_address": "ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8:ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8",
+      "shellnet": {
+        "project": "lending",
+        "at": "2026-12-01T04:51:12.123326+00:00",
+        "source_directory": "shellnet-lending-fresh",
+        "address": "ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8:ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8",
+        "state": "active",
+        "code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57",
+        "expected_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57",
+        "matches_expected_code": true,
+        "matches_final_build": true,
+        "final_build_code_hash": "ab7287e766ab663df3b17e60d55fb9c61cf75e42bb75c6ed0280604bce800c57",
+        "balances": {
+          "2": "9784227"
+        },
+        "financial_settlement_demonstrated": false,
+        "events": [
+          {
+            "chain_order": "76b0df75d0067000000000000000000000000000000000000000000000000000000000000000000004bf4f900",
+            "time": 1796077405,
+            "kind": "EXTERNAL",
+            "event_name": "lend.price",
+            "event_class": "10584927390160995185",
+            "src_dapp_id": "ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8",
+            "src_account": "ee681d106d0ccea8a316d5249173f6f75158fadaaf85e75465476604aac398a8",
+            "topics": [
+              "d991342ebfe94a19524fcf821eac422e694733d45dec75c68c2fdc5d78bbe9b0"
+            ],
+            "fields": [
+              {
+                "name": "price",
+                "type": "u128",
+                "value": "2000000000000000000"
+              },
+              {
+                "name": "ts",
+                "type": "u64",
+                "value": "1796077405"
+              }
+            ]
+          }
+        ],
+        "confirmed_operations": []
+      },
+      "shellnet_matches_final_build": true,
+      "full_shellnet_financial_qualification": false,
+      "blocker": "Administration confirmed on Shellnet. Full financial lifecycle requires documented ECC7/ECC9 test funding."
+    }
+  ],
+  "funding_recheck": "funding-recheck-20261201-153507/summary.json",
+  "credit_report_correction": "funding-recheck-20261201-153507/co-wallet-credit-correction.json"
+}
