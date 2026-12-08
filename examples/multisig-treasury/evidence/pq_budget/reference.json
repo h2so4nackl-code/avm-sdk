@@ -1,0 +1,38 @@
+{
+  "call_methods": {
+    "treasury.approve": 1,
+    "treasury.cancel": 1,
+    "treasury.payee.bind": 1,
+    "treasury.payee.reject": 4,
+    "treasury.propose": 19,
+    "wallet.gateway.deploy_child": 2,
+    "wallet.gateway.initialize": 2,
+    "wallet.send": 62
+  },
+  "journey_calls": 92,
+  "max_decoded_hex_args_bytes": 669,
+  "profile_sha256": "624bf6badeb1559bebdc50b11cadac4c8aa7cc8636521ffa26276e0759bad4db",
+  "replay_inputs": 247,
+  "roles": {
+    "payee": {
+      "declared_max_bytes": 524288,
+      "guest_executions": 19,
+      "max_guest_input_bytes": 6954,
+      "max_reported_fuel": 228614,
+      "peak_linear_bytes": 131072
+    },
+    "treasury": {
+      "declared_max_bytes": 524288,
+      "guest_executions": 223,
+      "max_guest_input_bytes": 10139,
+      "max_reported_fuel": 453396,
+      "peak_linear_bytes": 131072
+    }
+  },
+  "schema": 1,
+  "stand_sha256": "6b834e46491d3b080d7411708c093ff2ef5e088d02a3a0a150ac2df4bca143c2",
+  "wasm_sha256": {
+    "payee": "54e7ab7d52cbcd612d16ca85f7f3a2f990143a638b40c6d4af4f2fca370b1ec3",
+    "treasury": "9c218e3a7793b129f4e8ec5a8db951ee327cb8df3f874b1006041d618e9158dc"
+  }
+}
