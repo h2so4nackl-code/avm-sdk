@@ -1,0 +1,45 @@
+name: Treasury PQ budget pilot
+on:
+  push:
+    branches: [pilot/treasury-pq-budget]
+  pull_request:
+    branches: [example/multisig-treasury]
+    paths:
+      - examples/multisig-treasury/**
+      - .github/workflows/treasury-pq-budget.yml
+permissions:
+  contents: read
+jobs:
+  budget:
+    if: github.repository == 'h2so4nackl-code/avm-sdk'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify the official AVM SDK archive
+        working-directory: ${{ runner.temp }}
+        run: |
+          url=https://github.com/gosh-sh/avm-sdk/releases/download/avm-dev-11451d4a83c8-sdk-072352bac1c6/avm-sdk-linux-x86_64.tar.gz
+          curl -fLSs --retry 2 --max-time 180 "$url" -o avm-sdk-linux-x86_64.tar.gz
+          printf '%s  %s\n' 64075ed80d74058a663defe008e5786c05bca86a2d32b19f18cb6a29c0ae8efa avm-sdk-linux-x86_64.tar.gz | sha256sum --check
+          tar --no-same-owner -xzf avm-sdk-linux-x86_64.tar.gz
+      - name: Build and verify the advisory local budget
+        working-directory: examples/multisig-treasury
+        run: |
+          rustup toolchain install 1.99.1 --profile minimal --component clippy --component rustfmt --target wasm32-unknown-unknown
+          sdk="$RUNNER_TEMP/avm-sdk-linux-x86_64"
+          cargo test --workspace --locked
+          for role in treasury payee; do
+            "$sdk/bin/avm-contract-build" build --manifest-path "contracts/$role/Cargo.toml"
+          done
+          python3 -B -m unittest discover -s scripts/pq_budget -v
+          python3 -B scripts/pq_budget/check.py --sdk "$sdk" --out "$RUNNER_TEMP/treasury-pq-budget.json"
+      - name: Upload normalized budget decision
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: treasury-pq-budget
+          path: ${{ runner.temp }}/treasury-pq-budget.json
+          if-no-files-found: ignore
